@@ -1,5 +1,5 @@
 {
-  "basis": "Received public copy; declared-private exclusions described in PUBLICATION_NOTES.md. This ledger and distribution manifest are new. Original scientific seals preserved separately. Unsealed prose now leads with exact replay and keeps accounting assumptions explicit; a historical internal-review verdict is not presented as external peer review.",
+  "basis": "Received public copy; declared-private exclusions described in PUBLICATION_NOTES.md. This ledger and distribution manifest are new. Original scientific seals preserved separately. Unsealed prose now leads with exact replay and keeps accounting assumptions explicit; a historical internal-review verdict is not presented as external peer review. The archive-status DOM attribute no longer uses the animation loader namespace.",
   "files": [
     {
       "path": ".gitignore",
@@ -104,7 +104,7 @@
     {
       "path": "website/dist/index.html",
       "received_sha256": "5eb717b783091ddb84ed22fbb801fd02bb58dbe64f4348e1efba5731807fbf1b",
-      "release_sha256": "a40ff8831ba4de30a6807dc3bc77363fea94eb9a0cfa53765e0a46121d48cd51"
+      "release_sha256": "02f8e90f1ad1c0e97a45aa23d24fc6b597dcd222054c32c40f9a7caac4d58455"
     },
     {
       "path": "website/dist/licenses/Lucide-ISC-MIT.txt",
@@ -144,7 +144,7 @@
     {
       "path": "website/index.html",
       "received_sha256": "8698eacf090aa989ee35e1e7b89eebbaadde6f197612a2c147bbb97d2681d00b",
-      "release_sha256": "b28abef0c147d4f6344d19c4c08f36fde3c01ae49eb5c874280fdde01904c268"
+      "release_sha256": "c452ca3fdd47c829e6a4bf41cfdc9a7edec25571c9e19262280b5f54d18045d9"
     },
     {
       "path": "website/package.json",
