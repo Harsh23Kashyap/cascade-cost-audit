@@ -1,5 +1,5 @@
 {
-  "basis": "Received public copy; declared-private exclusions are described in PUBLICATION_NOTES.md. This ledger and distribution manifest are new. Original scientific seals are preserved separately.",
+  "basis": "Received public copy; declared-private exclusions described in PUBLICATION_NOTES.md. This ledger and distribution manifest are new. Original scientific seals preserved separately. Unsealed prose now leads with exact replay and keeps accounting assumptions explicit; a historical internal-review verdict is not presented as external peer review.",
   "files": [
     {
       "path": ".gitignore",
@@ -10,6 +10,11 @@
       "path": "DATA_AND_LICENSES.md",
       "received_sha256": "db1757496ea0646ef552169cb59c4741b95e456da5837fb9f8019562df4ae3e8",
       "release_sha256": "42c3fc6b055a2a4cde6f7fef13bd06a5db37826080f815a9a108f10328978c60"
+    },
+    {
+      "path": "FINDINGS.md",
+      "received_sha256": "a213a1048ae517cbb6b6be988ad5f7eafd91f5415f186248766e80c61a76a0af",
+      "release_sha256": "43c81031fd5517c5fb0750422402d802a4a19048741733cba97ffba46eabb94a"
     },
     {
       "path": "PUBLICATION_NOTES.md",
@@ -24,7 +29,12 @@
     {
       "path": "README.md",
       "received_sha256": "7aac12b67d17eb6a00002ccc27769ad7c9fb689846699a7f8843ad0e5bfa3c4f",
-      "release_sha256": "bb5b40470f0d41b440288a1a7098fdd9f0d47b9290b1efe1f0c02b84b006c924"
+      "release_sha256": "7c1a73cf1ef65edb3acaf4f9bccc46a03027b2c196fd1dac8cb050ab36053ed8"
+    },
+    {
+      "path": "SUBSTANCE.md",
+      "received_sha256": "ee86b82335102e5180e67d902923e5cbe40031441a4df4627dcf727856622aa0",
+      "release_sha256": "bc70b9341043e71129c2e8218a0dff4145a5fe9705dacb483942ae1ac2dedbae"
     },
     {
       "path": "validate/check_public_replay.py",
@@ -79,7 +89,7 @@
     {
       "path": "website/dist/404.html",
       "received_sha256": "565f2822550bcc7328bcb18bbeba6977b51fd02914c97eb7c9d8b0fa11c2f09f",
-      "release_sha256": "bf38c0def143188d5ea7736d6d9708137514c95b2c0d1a9b6ca3947ff5ced068"
+      "release_sha256": "678376888bf3d1a496c554905b86d54de8dc4ce1847ecb70d5b8131fc1f145fc"
     },
     {
       "path": "website/dist/assets/main-CORTQcuR.css",
@@ -94,7 +104,7 @@
     {
       "path": "website/dist/index.html",
       "received_sha256": "5eb717b783091ddb84ed22fbb801fd02bb58dbe64f4348e1efba5731807fbf1b",
-      "release_sha256": "111ff1aa6168942245957eb8d76b67ac211a718c715112e31bf0b2a38b7adb76"
+      "release_sha256": "a40ff8831ba4de30a6807dc3bc77363fea94eb9a0cfa53765e0a46121d48cd51"
     },
     {
       "path": "website/dist/licenses/Lucide-ISC-MIT.txt",
@@ -134,7 +144,7 @@
     {
       "path": "website/index.html",
       "received_sha256": "8698eacf090aa989ee35e1e7b89eebbaadde6f197612a2c147bbb97d2681d00b",
-      "release_sha256": "fb0c33033f3b3f3ec62920d749df7d4ad5917080a14b61ec197a55b7bd9b23d4"
+      "release_sha256": "b28abef0c147d4f6344d19c4c08f36fde3c01ae49eb5c874280fdde01904c268"
     },
     {
       "path": "website/package.json",

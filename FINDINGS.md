@@ -1,8 +1,8 @@
 # Findings
 
-Paper: Kolawole, Dennis, Talwalkar, Smith, "Agreement-Based Cascading for Efficient Inference" (ABC), TMLR 2025, arXiv 2407.02348v4. Released code and results: github.com/stevenkolawole/Agreement-Based-Cascading at commit 4c44c61 (MIT). Fix round 1 (14 Dec) rewrote this file after a ten-model panel review; the first version's sealed sentences that changed are listed under Errata. The AMENDMENT-6 regeneration result was added after that run finished at 09:21 the same day.
+Paper: Kolawole, Dennis, Talwalkar, Smith, "Agreement-Based Cascading for Efficient Inference" (ABC), TMLR 2025, arXiv 2407.02348v4. Released code and results: github.com/stevenkolawole/Agreement-Based-Cascading at commit 4c44c61 (MIT). Fix round 1 (14 Dec) rewrote this file after an internal review; the first version's sealed sentences that changed are listed under Errata. The AMENDMENT-6 regeneration result was added after that run finished at 09:21 the same day.
 
-## The cost bug and the exact replay
+## Exact released-table replay and an accounting-code check
 
 - Exact replay (B1, released-output replay): from the released CSVs, FrugalGPT 3-level on OVERRULING costs 1.6132 USD and ABC 3-level 0.0624 USD, a ratio of 25.86, the top of the abstract's "2-25x reduction in average price per token/request". Across all 32 released comparisons (4 tasks, 4 baselines, 2 depths) the ratios run from 0.94 to 25.86, and 30 of 32 favour ABC, as in the paper.
 - The bug (actual local execution): in `base_cascade._process_in_parallel`, `zip(models, tokens_list)` is passed to `len(list(items))` before `executor.map`, which empties the iterator, so the ensemble tier's cost list is `[]` and every ensemble tier is priced at 0 USD. A 10-line test (tests/test_cost_path.py) shows the zip version returns `[]` and the list version `[1, 2, 3]`.
