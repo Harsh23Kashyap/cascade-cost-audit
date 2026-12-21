@@ -1,0 +1,10 @@
+{
+ "label": "amendment-6",
+ "sealed_at": "2026-12-14T04:09:31+0530",
+ "files": {
+  "AMENDMENT-6.md": "1f35249f0f9970ba3d1944e647dbefc84b6d2509732a09187dde94f08b98b667",
+  "private/run_chain_6.sh": "e65d71f1a57622fa52076f185771ede7560faf260579a6331b67fd9855e80d73",
+  "scripts/compare_a6.py": "e461bb048081bb68a540e4eacf68657c29e8be58f1695607551b2324ef11b2ad",
+  "scripts/regen_a6.py": "cef37ced2f64a3fbb7ee2017eb17fbef3548100d893733c9f3676928c7bc7ca5"
+ }
+}

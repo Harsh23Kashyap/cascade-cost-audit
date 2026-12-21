@@ -1,0 +1,245 @@
+{
+ "released_ordering": {
+  "comparisons": 32,
+  "abc_not_cheaper": [
+   [
+    "coqa",
+    3,
+    "MoT-LLM Cascade",
+    0.9394686640233042
+   ],
+   [
+    "headlines",
+    3,
+    "MoT-LLM Cascade",
+    0.9952802263439171
+   ]
+  ]
+ },
+ "cohort": {
+  "overruling|FrugalGPT|2": {
+   "n": 960,
+   "w": 0.23442478155263263,
+   "delta_sd_worst_case": 0.01933637565933231,
+   "point": 0.8214281997672158,
+   "worst_case_ci95_tau1": [
+    0.8214281997672158,
+    0.8214281997672158
+   ],
+   "released": 3.1036981924084066,
+   "tau_for_ratio_1": 0.7571571394337036,
+   "tau_for_half_headline": -0.27352319587015667,
+   "tau_for_released": 0.0
+  },
+  "overruling|FrugalGPT|3": {
+   "n": 960,
+   "w": 0.23442478155263263,
+   "delta_sd_worst_case": 0.01933637565933231,
+   "point": 2.761945566673219,
+   "worst_case_ci95_tau1": [
+    2.5716618080618887,
+    2.982638532087819
+   ],
+   "released": 25.859277710988223,
+   "tau_for_ratio_1": 2.9726364688166687,
+   "tau_for_half_headline": 0.11957187362739856,
+   "tau_for_released": 0.0
+  },
+  "overruling|AutoMix_T|2": {
+   "n": 960,
+   "w": 0.23442478155263263,
+   "delta_sd_worst_case": 0.01933637565933231,
+   "point": 3.0272579079707658,
+   "worst_case_ci95_tau1": [
+    3.0272579079707658,
+    3.0272579079707658
+   ],
+   "released": 11.438242441135527,
+   "tau_for_ratio_1": 3.756902875120838,
+   "tau_for_half_headline": -0.04152429906527379,
+   "tau_for_released": 0.0
+  },
+  "overruling|AutoMix_T|3": {
+   "n": 960,
+   "w": 0.23442478155263263,
+   "delta_sd_worst_case": 0.01933637565933231,
+   "point": 1.675118366991067,
+   "worst_case_ci95_tau1": [
+    1.559711378947538,
+    1.8089685211333193
+   ],
+   "released": 15.683636771659884,
+   "tau_for_ratio_1": 1.7558480447322076,
+   "tau_for_half_headline": 0.025466040364872565,
+   "tau_for_released": 0.0
+  },
+  "overruling|AutoMix_P|2": {
+   "n": 960,
+   "w": 0.23442478155263263,
+   "delta_sd_worst_case": 0.01933637565933231,
+   "point": 1.8946527957804187,
+   "worst_case_ci95_tau1": [
+    1.8946527957804187,
+    1.8946527957804187
+   ],
+   "released": 7.158788143834935,
+   "tau_for_ratio_1": 2.216653714963582,
+   "tau_for_half_headline": -0.16064643055462074,
+   "tau_for_released": 0.0
+  },
+  "overruling|AutoMix_P|3": {
+   "n": 960,
+   "w": 0.23442478155263263,
+   "delta_sd_worst_case": 0.01933637565933231,
+   "point": 1.1054189542098736,
+   "worst_case_ci95_tau1": [
+    1.0292613079530648,
+    1.1937473376413879
+   ],
+   "released": 10.349710026448681,
+   "tau_for_ratio_1": 1.1180248002618798,
+   "tau_for_half_headline": -0.023862903523010483,
+   "tau_for_released": 0.0
+  },
+  "overruling|MoT-LLM Cascade|2": {
+   "n": 960,
+   "w": 0.23442478155263263,
+   "delta_sd_worst_case": 0.01933637565933231,
+   "point": 0.6928607587091568,
+   "worst_case_ci95_tau1": [
+    0.6928607587091568,
+    0.6928607587091568
+   ],
+   "released": 2.6179168002824063,
+   "tau_for_ratio_1": 0.582316066422581,
+   "tau_for_half_headline": -0.2870453206196634,
+   "tau_for_released": 0.0
+  },
+  "overruling|MoT-LLM Cascade|3": {
+   "n": 960,
+   "w": 0.23442478155263263,
+   "delta_sd_worst_case": 0.01933637565933231,
+   "point": 0.4094128181503506,
+   "worst_case_ci95_tau1": [
+    0.38120639337452045,
+    0.44212690564237234
+   ],
+   "released": 3.833210867997116,
+   "tau_for_ratio_1": 0.33879125725093945,
+   "tau_for_half_headline": -0.08412845209307548,
+   "tau_for_released": 0.0
+  },
+  "headlines|FrugalGPT|2": {
+   "n": 1000,
+   "w": 0.3806990974515554,
+   "delta_sd_worst_case": 0.021714847208816668,
+   "point": 0.7748568482451689,
+   "worst_case_ci95_tau1": [
+    0.7748568482451689,
+    0.7748568482451689
+   ],
+   "released": 2.0678601403100396,
+   "tau_for_ratio_1": 0.6399355266651309,
+   "tau_for_half_headline": -0.5034295577946495,
+   "tau_for_released": 0.0
+  },
+  "headlines|FrugalGPT|3": {
+   "n": 1000,
+   "w": 0.3806990974515554,
+   "delta_sd_worst_case": 0.021714847208816668,
+   "point": 1.4137971800574567,
+   "worst_case_ci95_tau1": [
+    1.3473742262146327,
+    1.4871087781326826
+   ],
+   "released": 4.706537692549525,
+   "tau_for_ratio_1": 1.5914684189727246,
+   "tau_for_half_headline": -0.27307741638294436,
+   "tau_for_released": 0.0
+  },
+  "headlines|AutoMix_T|2": {
+   "n": 1000,
+   "w": 0.3806990974515554,
+   "delta_sd_worst_case": 0.021714847208816668,
+   "point": 3.727466051853325,
+   "worst_case_ci95_tau1": [
+    3.727466051853325,
+    3.727466051853325
+   ],
+   "released": 9.947487062213474,
+   "tau_for_ratio_1": 5.361952028497483,
+   "tau_for_half_headline": -0.1382310657735859,
+   "tau_for_released": 0.0
+  },
+  "headlines|AutoMix_T|3": {
+   "n": 1000,
+   "w": 0.3806990974515554,
+   "delta_sd_worst_case": 0.021714847208816668,
+   "point": 6.3238319692800165,
+   "worst_case_ci95_tau1": [
+    6.026725987651031,
+    6.651750453038967
+   ],
+   "released": 21.052067400188555,
+   "tau_for_ratio_1": 8.609714685124892,
+   "tau_for_half_headline": 0.2697103845568985,
+   "tau_for_released": 0.0
+  },
+  "headlines|AutoMix_P|2": {
+   "n": 1000,
+   "w": 0.3806990974515554,
+   "delta_sd_worst_case": 0.021714847208816668,
+   "point": 3.6657086689886613,
+   "worst_case_ci95_tau1": [
+    3.6657086689886613,
+    3.6657086689886613
+   ],
+   "released": 9.782675160912063,
+   "tau_for_ratio_1": 5.263185357770943,
+   "tau_for_half_headline": -0.14586963272846146,
+   "tau_for_released": 0.0
+  },
+  "headlines|AutoMix_P|3": {
+   "n": 1000,
+   "w": 0.3806990974515554,
+   "delta_sd_worst_case": 0.021714847208816668,
+   "point": 3.6806113106208773,
+   "worst_case_ci95_tau1": [
+    3.5076889999477077,
+    3.871467185057126
+   ],
+   "released": 12.252772964476605,
+   "tau_for_ratio_1": 4.831579841972784,
+   "tau_for_half_headline": -0.02248875257783538,
+   "tau_for_released": 0.0
+  },
+  "headlines|MoT-LLM Cascade|2": {
+   "n": 1000,
+   "w": 0.3806990974515554,
+   "delta_sd_worst_case": 0.021714847208816668,
+   "point": 0.7646456942702584,
+   "worst_case_ci95_tau1": [
+    0.7646456942702584,
+    0.7646456942702584
+   ],
+   "released": 2.0406096380539056,
+   "tau_for_ratio_1": 0.6236051441975305,
+   "tau_for_half_headline": -0.5046925417441932,
+   "tau_for_released": 1.0133497107268372e-16
+  },
+  "headlines|MoT-LLM Cascade|3": {
+   "n": 1000,
+   "w": 0.3806990974515554,
+   "delta_sd_worst_case": 0.021714847208816668,
+   "point": 0.29897229540931175,
+   "worst_case_ci95_tau1": [
+    0.28492599282901604,
+    0.3144753230471123
+   ],
+   "released": 0.9952802263439171,
+   "tau_for_ratio_1": -0.0020265194479078975,
+   "tau_for_half_headline": -0.39631755083156245,
+   "tau_for_released": 0.0
+  }
+ }
+}

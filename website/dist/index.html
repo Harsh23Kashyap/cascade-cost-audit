@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="en" data-type="product" data-radius="soft" data-buttons="pill" data-motion>
+<head>
+  <link rel="preload" as="font" type="font/woff2" href="assets/bricolage-grotesque-latin-wght-normal-CSj8YlpE.woff2" crossorigin="">
+  <link rel="preload" as="font" type="font/woff2" href="assets/figtree-latin-wght-normal-D_ZTVpCC.woff2" crossorigin="">
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>ABC cost recount: a reproduction study of agreement-based cascading</title>
+<meta name="description" content="What agreement-based cascading set out to do, what its released code and results reproduce, and how its costs compare when every tier of the cascade is billed.">
+<meta name="site-kind" content="tech">
+<meta name="page-type" content="product">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ABC cost recount: a reproduction study of agreement-based cascading">
+<meta property="og:description" content="The released code and results, replayed, and the cascade's cost recounted with every tier billed.">
+<meta property="og:image" content="https://harsh-cascade-cost-audit.dhruv249983.chatgpt.siteshare.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A reproduction study of agreement-based cascading: the released cost ratios, replayed and recounted">
+<meta property="og:url" content="https://harsh-cascade-cost-audit.dhruv249983.chatgpt.site">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://harsh-cascade-cost-audit.dhruv249983.chatgpt.site">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f3f5f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151916" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="/kit/system.css">
+<link rel="stylesheet" href="/kit/motion/motion.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="/kit/motion/motion.js">
+<link rel="modulepreload" href="/kit/system.js">
+<link rel="modulepreload" href="/kit/moments/moments.js">
+<link rel="modulepreload" href="/kit/moments/lib.js">
+<link rel="modulepreload" href="/kit/moments/word-highlight/moment.js">
+  <script type="module" crossorigin src="/assets/main-CUhbhx8L.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/main-CORTQcuR.css">
+</head>
+<body>
+<!-- type: product (site-kind tech)
+     deal: hero split (photo dealt first, no photograph exists of the subject), nav nav-split, close close-type,
+     footer footer-dark, rhythm brand-band (the checks section), buttons pill, mark initial, grounds flat
+     moments: word-highlight in #accounting, the one statement of what the recount adds -->
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="#top"><span class="mark mark--initial" aria-hidden="true">A</span>ABC recount</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item"><a class="nav__link" href="#paper">Paper</a></div>
+      <div class="nav__item"><a class="nav__link" href="#reproduction">Reproduction</a></div>
+      <div class="nav__item"><a class="nav__link" href="#dominance">Dominance</a></div>
+      <div class="nav__item"><a class="nav__link" href="#recount">Recount</a></div>
+      <div class="nav__item"><a class="nav__link" href="#limits">Limits</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#compare">Compare cascade costs</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--split" data-enter aria-labelledby="hero-h">
+    <div class="wrap">
+      <div class="hero-text grid hero-split">
+        <div class="hero-copy span-6">
+          <h1 id="hero-h">ABC’s savings, with every tier billed</h1>
+          <p class="t-lead" data-enter-media>We replayed ABC’s released prices and checked its billing code. Under the study’s full-cost assumptions, 6 of 8 configurations are matched or beaten on cost and released score.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="#compare">Compare cascade costs<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+            <a class="btn btn--secondary" href="#reproduction">Read the cost test</a>
+          </div>
+          <dl class="hero-facts">
+            <div><dt>Tasks in the released results</dt><dd>4</dd></div>
+            <div><dt>Comparisons recounted</dt><dd>32</dd></div>
+            <div><dt>Local tier-1 calls</dt><dd>17,640</dd></div>
+          </dl>
+        </div>
+        <div class="hero-visual span-6 start-7">
+          <div class="bill ui ui-bill" role="group" aria-labelledby="bill-h">
+            <p class="bill__head" id="bill-h">OVERRULING, 3 levels, 960 test rows, as released</p>
+            <dl class="bill__rows">
+              <div><dt>FrugalGPT</dt><dd>1.6132 USD</dd></div>
+              <div><dt>ABC</dt><dd>0.0624 USD</dd></div>
+            </dl>
+            <dl class="bill__totals">
+              <div><dt>Price ratio, replayed from the released CSVs</dt><dd class="bill__fig bill__fig--released">25.86</dd></div>
+            </dl>
+            <p class="bill__note">The top of the paper's 2 to 25 times range, reproduced to the last digit. The study below asks what the same comparison costs when every tier is paid for.</p>
+          </div>
+          <div class="found ui ui-found" role="group" aria-labelledby="found-h">
+            <p class="found__head" id="found-h">What the recount finds</p>
+            <dl class="found__rows">
+              <div class="found__phone"><dt>OVERRULING, 3 levels: FrugalGPT over ABC, replayed</dt><dd><span class="found__fig found__fig--released">25.86</span></dd></div>
+              <div><dt><span class="found__long">With every tier billed, ABC configurations that another released configuration matches or beats on cost and released score</span><span class="found__short">ABC configurations beaten, every tier billed</span></dt><dd><span class="found__fig">6 of 8</span><span class="found__was">2 of 8 as released</span></dd></div>
+              <div><dt><span class="found__long">Control: the released ensemble code on a mock API with no network, 34 calls, reports the cost of tier 2 alone</span><span class="found__short">Mock API control, 34 calls: tier 2 alone</span></dt><dd><span class="found__fig">0.00352 USD</span><span class="found__was">0.00488 with tier 1</span></dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="paper" aria-labelledby="paper-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="paper-h">How agreement-based cascading works</h2>
+      </div>
+      <div class="grid grid--top">
+        <div class="span-6 prose">
+          <p>Each query goes first to tier 1, where three small open models answer it in parallel. When all three give the same answer, the cascade stops there. When they disagree, the query moves to tier 2, three larger models, and from there to one large model at tier 3.</p>
+          <p>The paper prices this on Together's API for four tasks: GSM8K, CoQA, OVERRULING and HEADLINES. It compares ABC with FrugalGPT, AutoMix and MoT-LLM Cascade at 2 and 3 levels, and its abstract reports a 2 to 25 times reduction in average price per request.</p>
+          <p class="t-small">Diagram: the 3-level cascade as the paper runs it, with the OVERRULING deferral figures.</p>
+        </div>
+        <figure class="span-6 start-7 diagram">
+          <div class="scroll-region fig-scroll" role="region" aria-label="Cascade diagram, scrolls sideways on small screens" tabindex="0"><svg viewBox="0 0 600 460" role="img" aria-labelledby="casc-t casc-d">
+            <title id="casc-t">The 3-level cascade</title>
+            <desc id="casc-d">Tier 1 holds Llama 3 8B, Llama 3.1 8B and Gemma 2 9B. If all three agree the answer is returned. Otherwise the query goes to tier 2, Llama 3.1 70B, Gemma 2 27B and Qwen 2 72B, then to tier 3, Llama 3.1 405B. On OVERRULING the released costs imply a cost-weighted share of 0.234 past tier 1; the local tier-1 copies send on 0.116 to 0.124 of rows.</desc>
+            <g class="d-tier">
+              <rect x="8" y="8" width="380" height="112" rx="12"/>
+              <text x="28" y="40" class="d-h">Tier 1, every row</text>
+              <rect x="28" y="56" width="108" height="44" rx="8" class="d-chip"/><text x="82" y="83" class="d-c">Llama 3 8B</text>
+              <rect x="146" y="56" width="108" height="44" rx="8" class="d-chip"/><text x="200" y="83" class="d-c">Llama 3.1 8B</text>
+              <rect x="264" y="56" width="108" height="44" rx="8" class="d-chip"/><text x="318" y="83" class="d-c">Gemma 2 9B</text>
+            </g>
+            <path d="M388 64 H468" class="d-line"/><text x="476" y="58" class="d-s">all three agree</text><text x="476" y="78" class="d-a">answer</text>
+            <path d="M198 120 V168" class="d-line d-line--defer"/>
+            <text x="212" y="142" class="d-s">cost-weighted share 0.234 (released)</text>
+            <text x="212" y="160" class="d-s">row rate 0.116 to 0.124 (our runs)</text>
+            <g class="d-tier">
+              <rect x="8" y="176" width="380" height="112" rx="12"/>
+              <text x="28" y="208" class="d-h">Tier 2, rows tier 1 sends on</text>
+              <rect x="28" y="224" width="108" height="44" rx="8" class="d-chip"/><text x="82" y="251" class="d-c">Llama 3.1 70B</text>
+              <rect x="146" y="224" width="108" height="44" rx="8" class="d-chip"/><text x="200" y="251" class="d-c">Gemma 2 27B</text>
+              <rect x="264" y="224" width="108" height="44" rx="8" class="d-chip"/><text x="318" y="251" class="d-c">Qwen 2 72B</text>
+            </g>
+            <path d="M388 232 H468" class="d-line"/><text x="476" y="226" class="d-s">all three agree</text><text x="476" y="246" class="d-a">answer</text>
+            <path d="M198 288 V336" class="d-line d-line--defer"/>
+            <g class="d-tier">
+              <rect x="8" y="344" width="380" height="96" rx="12"/>
+              <text x="28" y="376" class="d-h">Tier 3, the rest</text>
+              <rect x="28" y="388" width="226" height="40" rx="8" class="d-chip"/><text x="141" y="413" class="d-c">Llama 3.1 405B</text>
+            </g>
+            <path d="M388 392 H468" class="d-line"/><text x="476" y="398" class="d-a">answer</text>
+          </svg></div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="reproduction" aria-labelledby="repro-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="repro-h">What we reproduced from the released code and results</h2>
+      </div>
+      <div class="grid grid--top">
+        <div class="span-6 repro-list">
+          <div>
+            <h3 class="t-card">Ensemble tier, priced at 0 USD</h3>
+            <p>In the released code, len(list(items)) reads the zip of models and token counts to its end before executor.map runs, so the ensemble tier's cost list is empty. On a mock API with no network, the unmodified code reports 0.00352 USD, the tier-2 cost alone; with list(items) it reports 0.00488 USD, tier 1 (0.00136) plus tier 2, over the same 34 calls.</p>
+            <p class="ev">Actual local execution</p>
+          </div>
+          <div>
+            <h3 class="t-card">Price ratio at 3 levels, replayed exactly</h3>
+            <p>From the released CSVs, FrugalGPT at 3 levels costs 1.6132 USD and ABC 0.0624 USD on OVERRULING, a ratio of 25.86.</p>
+            <p class="ev">Released-output replay</p>
+          </div>
+          <div>
+            <h3 class="t-card">Costs at 2 and 3 levels in the released CSVs</h3>
+            <p>ABC at 3 levels on OVERRULING (0.0624 USD) costs less than ABC at 2 levels (0.0916 USD) and less than its three tier-1 models run once each on the same 960 rows (0.254 USD). That is consistent with the path above having produced the CSVs; only the authors can confirm it.</p>
+            <p class="ev">Released-output replay</p>
+          </div>
+        </div>
+        <figure class="span-6 start-7 code-card ui ui-code">
+          <p class="code-card__file">src/methods/base_cascade.py, commit 4c44c61 (MIT)</p>
+<pre class="code-card__code" tabindex="0" aria-label="Excerpt of the released cost code"><code>cost_list = self._process_in_parallel(
+    zip(models, tokens_list), ...)
+
+def _process_in_parallel(self, items, func):
+    with ThreadPoolExecutor(
+            max_workers=len(list(items))) as ex:
+        results = list(ex.map(func, items))
+    return results</code></pre>
+          <p class="code-card__file">tests/test_cost_path.py, the same call on a zip and on a list</p>
+<pre class="code-card__code" tabindex="0" aria-label="Result of the cost path test"><code>on a zip:   _process_in_parallel returns an empty list
+on a list:  _process_in_parallel returns 1, 2, 3</code></pre>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section statement" id="accounting" data-moment="word-highlight" aria-labelledby="accounting-h">
+    <div class="wrap">
+      <p class="t-label">What the recount adds</p>
+      <h2 class="mo-wh__text" id="accounting-h">The released cost counts only the last single-model tier a row reaches. The recount also bills the three tier-1 models on <strong>every row</strong> and the three tier-2 models on every row they see.</h2>
+      <div class="grid two-bills" role="group" aria-label="The hero comparison, OVERRULING at 3 levels against FrugalGPT at 1.6132 USD, under both counts">
+        <div class="tb span-6">
+          <p class="tb__head">As released</p>
+          <dl>
+            <div class="tb__extra"><dt>Tiers billed on a row</dt><dd>the last one it reaches</dd></div>
+            <div><dt>ABC cost, 960 rows</dt><dd>0.0624 USD</dd></div>
+            <div class="tb__ratio"><dt>FrugalGPT cost over ABC cost</dt><dd class="tb__fig tb__fig--released">25.86</dd></div>
+          </dl>
+          <p class="tb__note">Replayed from the released CSVs.</p>
+          <a class="btn btn--secondary tb__act" href="#reproduction">See the cost line in the code</a>
+        </div>
+        <div class="tb span-6 start-7">
+          <p class="tb__head">Every tier billed</p>
+          <dl>
+            <div class="tb__extra"><dt>Tiers billed on a row</dt><dd>every one it passes</dd></div>
+            <div><dt>ABC cost, 960 rows</dt><dd>0.5841 USD</dd></div>
+            <div class="tb__ratio"><dt>FrugalGPT cost over ABC cost</dt><dd class="tb__fig">2.76</dd></div>
+          </dl>
+          <p class="tb__note">Reconstructed at tau = 1 with the released deferral share; the conditional interval 2.67 to 2.86 covers tier-1 seed drift only.</p>
+          <a class="btn btn--secondary tb__act" href="#compare">Open this case in the recount tool</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section g2" id="dominance" aria-labelledby="dom-h">
+    <div class="wrap">
+      <div class="group">
+      <div class="section-head">
+        <h2 id="dom-h">Which of the 8 ABC configurations another configuration beats</h2>
+        <p>A configuration is beaten when another costs no more and scores no lower, one of the two strictly. As released, 2 of the 8 ABC configurations (4 tasks, 2 depths) are beaten. With every tier billed, 6 of 8 are; at the cheapest price this study allows, 3 of 8 are. Accuracy is one released value per configuration, so it has no interval.</p>
+      </div>
+<!-- dominance-defs:start -->
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false"><defs>
+<g id="dmp-0">
+<text x="8" y="28" class="dm-task">OVERRULING, accuracy</text>
+<rect x="64" y="44" width="220" height="160" class="dm-plot"/>
+<rect x="172.7" y="73.7" width="111.3" height="130.3" class="dm-zone"/>
+<text x="64.0" y="222" class="dm-tick">0</text>
+<text x="174.0" y="222" class="dm-tick">0.4</text>
+<text x="284.0" y="222" class="dm-tick">0.8</text>
+<text x="58" y="207.7" class="dm-tick dm-tick--y">0.945</text>
+<path d="M64 203.7 H284" class="dm-grid"/>
+<text x="58" y="170.6" class="dm-tick dm-tick--y">0.950</text>
+<path d="M64 166.6 H284" class="dm-grid"/>
+<text x="58" y="133.4" class="dm-tick dm-tick--y">0.955</text>
+<path d="M64 129.4 H284" class="dm-grid"/>
+<text x="58" y="96.3" class="dm-tick dm-tick--y">0.960</text>
+<path d="M64 92.3 H284" class="dm-grid"/>
+<text x="58" y="59.1" class="dm-tick dm-tick--y">0.965</text>
+<path d="M64 55.1 H284" class="dm-grid"/>
+<text x="174.0" y="240" class="dm-axis">USD for the test set</text>
+<rect x="167.7" y="68.7" width="10" height="10" class="dm-beat"/>
+<text x="163.7" y="65.7" class="dm-lab" text-anchor="end">Qwen2 72B</text>
+<path d="M89.2 174.3 H152.1" class="dm-move"/>
+<circle cx="89.2" cy="174.3" r="5" class="dm-released"/>
+<circle cx="159.1" cy="174.3" r="6" class="dm-billed"/>
+<text x="159.1" y="195.3" class="dm-lab" text-anchor="middle">2 levels</text>
+<path d="M81.2 89.2 H217.6" class="dm-move"/>
+<circle cx="81.2" cy="89.2" r="5" class="dm-released"/>
+<circle cx="224.6" cy="89.2" r="6" class="dm-billed dm-billed--beaten"/>
+<text x="224.6" y="110.2" class="dm-lab" text-anchor="middle">3 levels</text>
+</g>
+<g id="dmp-1">
+<text x="8" y="28" class="dm-task">HEADLINES, accuracy</text>
+<rect x="64" y="44" width="220" height="160" class="dm-plot"/>
+<rect x="140.1" y="68.6" width="143.9" height="135.4" class="dm-zone"/>
+<rect x="133.7" y="142.5" width="150.3" height="61.5" class="dm-zone"/>
+<rect x="143.0" y="111.7" width="141.0" height="92.3" class="dm-zone"/>
+<text x="64.0" y="222" class="dm-tick">0</text>
+<text x="174.0" y="222" class="dm-tick">0.3</text>
+<text x="284.0" y="222" class="dm-tick">0.6</text>
+<text x="58" y="171.1" class="dm-tick dm-tick--y">0.620</text>
+<path d="M64 167.1 H284" class="dm-grid"/>
+<text x="58" y="109.5" class="dm-tick dm-tick--y">0.630</text>
+<path d="M64 105.5 H284" class="dm-grid"/>
+<text x="58" y="48.0" class="dm-tick dm-tick--y">0.640</text>
+<path d="M64 44.0 H284" class="dm-grid"/>
+<text x="174.0" y="240" class="dm-axis">USD for the test set</text>
+<rect x="135.1" y="63.6" width="10" height="10" class="dm-beat"/>
+<text x="149.1" y="60.6" class="dm-lab" text-anchor="start">Qwen2 72B</text>
+<rect x="128.7" y="137.5" width="10" height="10" class="dm-beat"/>
+<text x="142.7" y="134.5" class="dm-lab" text-anchor="start">Gemma 2 27B</text>
+<rect x="138.0" y="106.7" width="10" height="10" class="dm-beat"/>
+<text x="152.0" y="103.7" class="dm-lab" text-anchor="start">Llama 3.1 70B</text>
+<path d="M94.1 179.4 H137.3" class="dm-move"/>
+<circle cx="94.1" cy="179.4" r="5" class="dm-released"/>
+<circle cx="144.3" cy="179.4" r="6" class="dm-billed dm-billed--beaten"/>
+<text x="144.3" y="200.4" class="dm-lab" text-anchor="middle">2 levels</text>
+<path d="M122.3 117.8 H251.1" class="dm-move"/>
+<circle cx="122.3" cy="117.8" r="5" class="dm-released"/>
+<circle cx="258.1" cy="117.8" r="6" class="dm-billed dm-billed--beaten"/>
+<text x="258.1" y="138.8" class="dm-lab" text-anchor="middle">3 levels</text>
+</g>
+<g id="dmp-2">
+<text x="8" y="28" class="dm-task">GSM8K, accuracy</text>
+<rect x="64" y="44" width="220" height="160" class="dm-plot"/>
+<rect x="124.4" y="167.1" width="159.6" height="36.9" class="dm-zone"/>
+<text x="64.0" y="222" class="dm-tick">0</text>
+<text x="174.0" y="222" class="dm-tick">1.25</text>
+<text x="284.0" y="222" class="dm-tick">2.5</text>
+<text x="58" y="189.5" class="dm-tick dm-tick--y">0.930</text>
+<path d="M64 185.5 H284" class="dm-grid"/>
+<text x="58" y="128.0" class="dm-tick dm-tick--y">0.940</text>
+<path d="M64 124.0 H284" class="dm-grid"/>
+<text x="58" y="66.5" class="dm-tick dm-tick--y">0.950</text>
+<path d="M64 62.5 H284" class="dm-grid"/>
+<text x="174.0" y="240" class="dm-axis">USD for the test set</text>
+<rect x="119.4" y="162.1" width="10" height="10" class="dm-beat"/>
+<text x="133.4" y="159.1" class="dm-lab" text-anchor="start">Llama 3.1 70B</text>
+<path d="M91.5 179.4 H126.5" class="dm-move"/>
+<circle cx="91.5" cy="179.4" r="5" class="dm-released"/>
+<circle cx="133.5" cy="179.4" r="6" class="dm-billed dm-billed--beaten"/>
+<text x="133.5" y="200.4" class="dm-lab" text-anchor="middle">2 levels</text>
+<path d="M117.8 68.6 H238.7" class="dm-move"/>
+<circle cx="117.8" cy="68.6" r="5" class="dm-released"/>
+<circle cx="245.7" cy="68.6" r="6" class="dm-billed"/>
+<text x="245.7" y="89.6" class="dm-lab" text-anchor="middle">3 levels</text>
+</g>
+<g id="dmp-3">
+<text x="8" y="28" class="dm-task">CoQA, macro F1</text>
+<rect x="64" y="44" width="220" height="160" class="dm-plot"/>
+<rect x="116.5" y="65.2" width="167.5" height="138.8" class="dm-zone"/>
+<rect x="206.3" y="149.5" width="77.7" height="54.5" class="dm-zone"/>
+<text x="64.0" y="222" class="dm-tick">0</text>
+<text x="174.0" y="222" class="dm-tick">1.5</text>
+<text x="284.0" y="222" class="dm-tick">3</text>
+<text x="58" y="194.5" class="dm-tick dm-tick--y">0.510</text>
+<path d="M64 190.5 H284" class="dm-grid"/>
+<text x="58" y="156.3" class="dm-tick dm-tick--y">0.520</text>
+<path d="M64 152.3 H284" class="dm-grid"/>
+<text x="58" y="118.0" class="dm-tick dm-tick--y">0.530</text>
+<path d="M64 114.0 H284" class="dm-grid"/>
+<text x="58" y="79.8" class="dm-tick dm-tick--y">0.540</text>
+<path d="M64 75.8 H284" class="dm-grid"/>
+<text x="174.0" y="240" class="dm-axis">USD for the test set</text>
+<rect x="111.5" y="60.2" width="10" height="10" class="dm-beat"/>
+<text x="125.5" y="57.2" class="dm-lab" text-anchor="start">Gemma 2 27B</text>
+<rect x="201.3" y="144.5" width="10" height="10" class="dm-beat"/>
+<text x="197.3" y="141.5" class="dm-lab" text-anchor="end">AutoMix+P, 3 levels</text>
+<path d="M86.4 182.8 H117.3" class="dm-move"/>
+<circle cx="86.4" cy="182.8" r="5" class="dm-released"/>
+<circle cx="124.3" cy="182.8" r="6" class="dm-billed dm-billed--beaten"/>
+<text x="124.3" y="203.8" class="dm-lab" text-anchor="middle">2 levels</text>
+<path d="M136.5 149.7 H233.1" class="dm-move"/>
+<circle cx="136.5" cy="149.7" r="5" class="dm-released"/>
+<circle cx="240.1" cy="149.7" r="6" class="dm-billed dm-billed--beaten"/>
+<text x="240.1" y="170.7" class="dm-lab" text-anchor="middle">3 levels</text>
+</g>
+</defs></svg>
+<!-- dominance-defs:end -->
+      <figure class="dom">
+        <div class="dom__wide">
+<!-- dominance-chart:start -->
+<svg viewBox="0 0 1240 302" role="img" aria-labelledby="dom-wide-t dom-wide-d">
+<title id="dom-wide-t">Cost and accuracy of the 8 ABC configurations, as released and with every tier billed</title>
+<desc id="dom-wide-d">Qwen2 72B alone 0.395 USD at 0.963. OVERRULING ABC 2 levels, accuracy 0.949: 0.092 USD as released, 0.346 USD with every tier billed, not beaten. OVERRULING ABC 3 levels, accuracy 0.960: 0.062 USD as released, 0.584 USD with every tier billed, beaten. Qwen2 72B alone 0.207 USD at 0.636. Gemma 2 27B alone 0.190 USD at 0.624. Llama 3.1 70B alone 0.216 USD at 0.629. HEADLINES ABC 2 levels, accuracy 0.618: 0.082 USD as released, 0.219 USD with every tier billed, beaten. HEADLINES ABC 3 levels, accuracy 0.628: 0.159 USD as released, 0.529 USD with every tier billed, beaten. Llama 3.1 70B alone 0.687 USD at 0.933. GSM8K ABC 2 levels, accuracy 0.931: 0.313 USD as released, 0.789 USD with every tier billed, beaten. GSM8K ABC 3 levels, accuracy 0.949: 0.611 USD as released, 2.065 USD with every tier billed, not beaten. Gemma 2 27B alone 0.716 USD at 0.543. AutoMix+P, 3 levels 1.940 USD at 0.521. CoQA ABC 2 levels, macro F1 0.512: 0.306 USD as released, 0.822 USD with every tier billed, beaten. CoQA ABC 3 levels, macro F1 0.521: 0.989 USD as released, 2.401 USD with every tier billed, beaten.</desc>
+<use href="#dmp-0" x="0" y="0"/>
+<use href="#dmp-1" x="300" y="0"/>
+<use href="#dmp-2" x="600" y="0"/>
+<use href="#dmp-3" x="900" y="0"/>
+<circle cx="14" cy="290" r="5" class="dm-released"/><text x="26" y="294" class="dm-key">ABC as released</text>
+<circle cx="150" cy="290" r="6" class="dm-billed"/><text x="162" y="294" class="dm-key">every tier billed</text>
+<rect x="290" y="285" width="10" height="10" class="dm-beat"/><text x="306" y="294" class="dm-key">beats it</text>
+<rect x="380" y="283" width="14" height="14" class="dm-zone"/><text x="400" y="294" class="dm-key">costs no less, scores no higher</text>
+</svg>
+<!-- dominance-chart:end -->
+        </div>
+        <div class="scroll-region fig-scroll dom__two" role="region" aria-label="Cost and accuracy chart, scrolls sideways on small screens" tabindex="0">
+<!-- dominance-chart-2:start -->
+<svg viewBox="0 0 640 564" role="img" aria-labelledby="dom-two-t dom-two-d">
+<title id="dom-two-t">Cost and accuracy of the 8 ABC configurations, as released and with every tier billed</title>
+<desc id="dom-two-d">Qwen2 72B alone 0.395 USD at 0.963. OVERRULING ABC 2 levels, accuracy 0.949: 0.092 USD as released, 0.346 USD with every tier billed, not beaten. OVERRULING ABC 3 levels, accuracy 0.960: 0.062 USD as released, 0.584 USD with every tier billed, beaten. Qwen2 72B alone 0.207 USD at 0.636. Gemma 2 27B alone 0.190 USD at 0.624. Llama 3.1 70B alone 0.216 USD at 0.629. HEADLINES ABC 2 levels, accuracy 0.618: 0.082 USD as released, 0.219 USD with every tier billed, beaten. HEADLINES ABC 3 levels, accuracy 0.628: 0.159 USD as released, 0.529 USD with every tier billed, beaten. Llama 3.1 70B alone 0.687 USD at 0.933. GSM8K ABC 2 levels, accuracy 0.931: 0.313 USD as released, 0.789 USD with every tier billed, beaten. GSM8K ABC 3 levels, accuracy 0.949: 0.611 USD as released, 2.065 USD with every tier billed, not beaten. Gemma 2 27B alone 0.716 USD at 0.543. AutoMix+P, 3 levels 1.940 USD at 0.521. CoQA ABC 2 levels, macro F1 0.512: 0.306 USD as released, 0.822 USD with every tier billed, beaten. CoQA ABC 3 levels, macro F1 0.521: 0.989 USD as released, 2.401 USD with every tier billed, beaten.</desc>
+<use href="#dmp-0" x="0" y="0"/>
+<use href="#dmp-1" x="300" y="0"/>
+<use href="#dmp-2" x="0" y="262"/>
+<use href="#dmp-3" x="300" y="262"/>
+<circle cx="14" cy="552" r="5" class="dm-released"/><text x="26" y="556" class="dm-key">ABC as released</text>
+<circle cx="150" cy="552" r="6" class="dm-billed"/><text x="162" y="556" class="dm-key">every tier billed</text>
+<rect x="290" y="547" width="10" height="10" class="dm-beat"/><text x="306" y="556" class="dm-key">beats it</text>
+<rect x="380" y="545" width="14" height="14" class="dm-zone"/><text x="400" y="556" class="dm-key">costs no less, scores no higher</text>
+</svg>
+<!-- dominance-chart-2:end -->
+        </div>
+      </figure>
+      </div>
+      <div class="group">
+      <p class="dom__note">On GSM8K, ABC at 2 levels costs 0.789 USD with every tier billed, at accuracy 0.931, while its own tier-2 model, Llama 3.1 70B, run alone costs 0.687 USD at 0.933. The cheapest price moves every token count 30% lower and, at 3 levels, sets the tier-2 share to 0. Released-output replay.</p>
+      <div class="ui ui-table dom__table scroll-region" role="region" aria-label="Table of the 8 ABC configurations, scrolls sideways on small screens" tabindex="0">
+<!-- dominance-table:start -->
+<table class="dtable">
+<caption class="sr-only">The 8 ABC configurations under three price rules</caption>
+<thead><tr><th scope="col">Configuration</th><th scope="col">Accuracy</th><th scope="col">As released, USD</th><th scope="col">Every tier billed, USD</th><th scope="col">Cheapest allowed, USD</th></tr></thead><tbody>
+<tr><th scope="row">GSM8K, 2 levels</th><td data-label="Accuracy">0.931</td><td data-label="As released, USD">0.313 <span class="muted">not beaten</span></td><td data-label="Every tier billed, USD"><strong>0.789</strong> <span class="tb-by">beaten by Llama 3.1 70B alone, 0.687 at 0.933</span></td><td data-label="Cheapest allowed, USD">0.646 <span class="muted">not beaten</span></td></tr>
+<tr><th scope="row">GSM8K, 3 levels</th><td data-label="Accuracy">0.949</td><td data-label="As released, USD">0.611 <span class="muted">not beaten</span></td><td data-label="Every tier billed, USD">2.065 <span class="muted">not beaten</span></td><td data-label="Cheapest allowed, USD">0.945 <span class="muted">not beaten</span></td></tr>
+<tr><th scope="row">CoQA, 2 levels</th><td data-label="Accuracy">0.512 <span class="muted">macro F1</span></td><td data-label="As released, USD">0.306 <span class="muted">not beaten</span></td><td data-label="Every tier billed, USD"><strong>0.822</strong> <span class="tb-by">beaten by Gemma 2 27B alone, 0.716 at 0.543</span></td><td data-label="Cheapest allowed, USD">0.667 <span class="muted">not beaten</span></td></tr>
+<tr><th scope="row">CoQA, 3 levels</th><td data-label="Accuracy">0.521 <span class="muted">macro F1</span></td><td data-label="As released, USD"><strong>0.989</strong> <span class="tb-by">beaten by Gemma 2 27B alone, 0.716 at 0.543</span></td><td data-label="Every tier billed, USD"><strong>2.401</strong> <span class="tb-by">beaten by Gemma 2 27B alone, 0.716 at 0.543; AutoMix+P, 3 levels, 1.940 at 0.521</span></td><td data-label="Cheapest allowed, USD"><strong>1.350</strong> <span class="tb-by">beaten by Gemma 2 27B alone, 0.716 at 0.543</span></td></tr>
+<tr><th scope="row">HEADLINES, 2 levels</th><td data-label="Accuracy">0.618</td><td data-label="As released, USD">0.082 <span class="muted">not beaten</span></td><td data-label="Every tier billed, USD"><strong>0.219</strong> <span class="tb-by">beaten by Qwen2 72B alone, 0.207 at 0.636; Gemma 2 27B alone, 0.190 at 0.624; Llama 3.1 70B alone, 0.216 at 0.629</span></td><td data-label="Cheapest allowed, USD">0.178 <span class="muted">not beaten</span></td></tr>
+<tr><th scope="row">HEADLINES, 3 levels</th><td data-label="Accuracy">0.628</td><td data-label="As released, USD">0.159 <span class="muted">not beaten</span></td><td data-label="Every tier billed, USD"><strong>0.529</strong> <span class="tb-by">beaten by Qwen2 72B alone, 0.207 at 0.636; Llama 3.1 70B alone, 0.216 at 0.629</span></td><td data-label="Cheapest allowed, USD"><strong>0.255</strong> <span class="tb-by">beaten by Qwen2 72B alone, 0.207 at 0.636; Llama 3.1 70B alone, 0.216 at 0.629</span></td></tr>
+<tr><th scope="row">OVERRULING, 2 levels</th><td data-label="Accuracy">0.949</td><td data-label="As released, USD"><strong>0.092</strong> <span class="tb-by">beaten by ABC, 3 levels, 0.062 at 0.960</span></td><td data-label="Every tier billed, USD">0.346 <span class="muted">not beaten</span></td><td data-label="Cheapest allowed, USD"><strong>0.270</strong> <span class="tb-by">beaten by ABC, 3 levels, 0.240 at 0.960</span></td></tr>
+<tr><th scope="row">OVERRULING, 3 levels</th><td data-label="Accuracy">0.960</td><td data-label="As released, USD">0.062 <span class="muted">not beaten</span></td><td data-label="Every tier billed, USD"><strong>0.584</strong> <span class="tb-by">beaten by Qwen2 72B alone, 0.395 at 0.963</span></td><td data-label="Cheapest allowed, USD">0.240 <span class="muted">not beaten</span></td></tr>
+</tbody></table>
+<!-- dominance-table:end -->
+      </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="recount" aria-labelledby="recount-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="recount-h">OVERRULING at 3 levels, reconstructed with every tier billed</h2>
+      </div>
+      <div class="grid grid--top">
+        <div class="span-6 prose">
+          <p class="t-stat">2.76 <span class="t-lead muted">against 25.86 released</span></p>
+          <p>Rebuilt from released numbers on 960 OVERRULING rows, with token counts as released (tau 1), the cost-weighted share w = 0.234 and average tier-2 tokens on deferred rows. Local tier-1 seed drift alone gives a conditional interval of 2.67 to 2.86 (3 models, 3 generation seeds each). Moving every token count 30% either way gives 2.18 to 3.77.</p>
+          <p>Without the share assumption, a tier-2 share from 0 to 1 gives 1.11 to 5.09; ABC stays cheaper up to a share of 1.137 at tau 1 and 0.823 at tau 1.3.</p>
+          <p>w is released ABC 2-level cost over the Llama 3.1 70B single-run cost, so it equals a row rate only if deferred rows carry average tokens. Our local copies defer 0.116, 0.124 and 0.122 of rows per seed; at their mean, 0.120, the ratio is 3.55.</p>
+          <p class="ev">Point: released-output replay. Interval: actual local execution.</p>
+        </div>
+        <figure class="span-6 start-7 strip">
+          <div class="scroll-region fig-scroll" role="region" aria-label="Ratio strip chart, scrolls sideways on small screens" tabindex="0">
+<!-- strip:start -->
+<svg viewBox="0 0 600 324" role="img" aria-labelledby="strip-t strip-d">
+<title id="strip-t">The OVERRULING 3-level ratio on a log axis</title>
+<desc id="strip-d">Released ratio 25.86. Reconstruction with every tier billed 2.76, conditional interval 2.67 to 2.86, tokens moved 30% either way 2.18 to 3.77. Tier-2 share from 0 to 1: 1.11 to 5.09. At the local row deferral rate: 3.55. The parity line sits at 1.</desc>
+<rect x="130" y="24" width="450" height="220" class="s-cheap"/>
+<text x="572" y="44" class="s-zone" text-anchor="end">ABC cheaper</text>
+<path d="M130 24 V244" class="s-parity"/>
+<path d="M40 244 H580" class="s-axis"/>
+<g class="s-ticks"><path d="M40 244 v6 M130 244 v6 M220 244 v6 M310 244 v6 M400 244 v6 M490 244 v6 M580 244 v6"/><text x="40" y="270">0.5</text><text x="130" y="270">1</text><text x="220" y="270">2</text><text x="310" y="270">4</text><text x="400" y="270">8</text><text x="490" y="270">16</text><text x="580" y="270">32</text></g>
+<text x="310" y="294" class="s-lab" text-anchor="middle">Baseline cost over ABC cost (log scale; above 1, ABC is cheaper)</text>
+<text x="142" y="56" class="s-row">Released</text>
+<circle cx="552.3" cy="76" r="8" class="s-released"/>
+<text x="536.3" y="81" class="s-val" text-anchor="end">25.86</text>
+<text x="142" y="112" class="s-row">Every tier billed, reconstructed</text>
+<rect x="231.2" y="124" width="71.1" height="16" rx="4" class="s-band"/>
+<path d="M257.5 132 H266.4" class="s-ci"/>
+<circle cx="261.8" cy="132" r="7" class="s-point"/>
+<text x="314.3" y="137" class="s-val">2.76</text>
+<text x="142" y="168" class="s-row">Tier-2 share from 0 to 1</text>
+<path d="M143.6 186 H341.3" class="s-ci s-ci--pre"/>
+<path d="M143.6 178 v16 M341.3 178 v16" class="s-ci s-ci--pre"/>
+<text x="353.3" y="191" class="s-val">1.11 to 5.09</text>
+<text x="142" y="218" class="s-row">At the local row rate</text>
+<circle cx="294.5" cy="232" r="6" class="s-local"/>
+<text x="306.5" y="237" class="s-val">3.55</text>
+<text x="40" y="318" class="s-key">Dark bar: conditional interval. Band: token counts 30% either way. Bracket: share 0 to 1.</text>
+</svg>
+<!-- strip:end -->
+          </div>
+          <div class="scroll-region fig-scroll defer" role="region" aria-label="Deferral share chart, scrolls sideways on small screens" tabindex="0">
+<!-- deferral:start -->
+<svg viewBox="0 0 600 150" role="img" aria-labelledby="defer-t defer-d">
+<title id="defer-t">OVERRULING: the cost-weighted share and the local row deferral rate</title>
+<desc id="defer-d">Cost-weighted share w implied by the released costs 0.234. Local tier-1 row deferral rate, one bar per seed: 0.116, 0.124, 0.122.</desc>
+<text x="40" y="18" class="s-row">OVERRULING rows past tier 1</text>
+<text x="40" y="48" class="s-key">Share w, released</text>
+<rect x="200" y="36" width="187.2" height="16" rx="4" class="b-bar b-bar--ochre"/>
+<text x="396.2" y="49" class="s-val">0.234</text>
+<text x="40" y="88" class="s-key">Row rate, 3 seeds</text>
+<rect x="200" y="68" width="92.8" height="10" rx="3" class="b-bar"/>
+<rect x="200" y="82" width="99.2" height="10" rx="3" class="b-bar"/>
+<rect x="200" y="96" width="97.6" height="10" rx="3" class="b-bar"/>
+<text x="308.2" y="92" class="s-val">0.116 to 0.124</text>
+<path d="M200 116 H520" class="s-axis"/>
+<g class="s-ticks"><text x="200" y="136">0</text><text x="360" y="136">0.2</text><text x="520" y="136">0.4</text></g>
+</svg>
+<!-- deferral:end -->
+          </div>
+          <div class="strip-list">
+            <p class="ledger__head">The two charts as values</p>
+            <dl>
+              <div><dt>Released</dt><dd>25.86</dd></div>
+              <div><dt>Every tier billed, reconstructed</dt><dd>2.76, interval 2.67 to 2.86, tokens 30% either way 2.18 to 3.77</dd></div>
+              <div><dt>Tier-2 share from 0 to 1</dt><dd>1.11 to 5.09</dd></div>
+              <div><dt>At the local row rate</dt><dd>3.55</dd></div>
+              <div><dt>Share w, released</dt><dd>0.234</dd></div>
+              <div><dt>Row rate, 3 seeds</dt><dd>0.116 to 0.124</dd></div>
+            </dl>
+          </div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="all" aria-labelledby="all-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="all-h">All 32 released comparisons, recounted</h2>
+        <p>Released ratios run from 0.94 to 25.86; billed, from 0.30 to 6.32. Of the 16 OVERRULING and HEADLINES conditional intervals, 10 lie above 1. At the released share, ABC is dearer than FrugalGPT at 2 levels on both tasks; on OVERRULING that crosses parity inside the 30% token band.</p>
+      </div>
+      <p id="status" class="data-status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+      <div id="error" class="data-error" hidden>
+        <p>The saved results could not be loaded. Check the connection and press Retry; nothing on this page is computed live.</p>
+        <button id="retry" class="btn btn--secondary" type="button">Retry</button>
+      </div>
+      <figure class="drop" id="drop" aria-label="Drop chart of the 32 comparisons: for every comparison, a ring at the released ratio and a dot at the ratio with every tier billed, on a log axis with the parity line at 1">
+        <div class="scroll-region drop__scroll" role="region" aria-label="Drop chart, scrolls sideways on small screens" tabindex="0">
+          <div id="drop-chart" class="drop__chart"></div>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section g2" id="compare" aria-labelledby="compare-h">
+    <div class="wrap">
+      <div class="group">
+      <div class="section-head">
+        <h2 id="compare-h">Recount one comparison</h2>
+        <p>Choose one comparison and read its recount; below, see whether another configuration beats ABC there, pin it beside a second case and download the recount.</p>
+      </div>
+      <p class="data-status data-status--app" data-app-wait>The comparison tool appears once the saved results load.</p>
+      <div id="app" class="app" hidden>
+        <div class="grid grid--top">
+          <div class="app__controls span-6" role="group" aria-label="Choose a comparison">
+            <fieldset class="seg" id="task-set">
+              <legend>Task</legend>
+            </fieldset>
+            <div class="field">
+              <label for="baseline">Baseline cascade</label>
+              <select id="baseline" name="baseline"></select>
+            </div>
+            <fieldset class="seg" id="depth-set">
+              <legend>Cascade depth</legend>
+            </fieldset>
+            <div class="app__play">
+              <button class="btn btn--secondary" type="button" id="play"><span class="ic" aria-hidden="true"></span>Play the 16 measured cases</button>
+              <button class="btn btn--secondary" type="button" id="pause" disabled><span class="ic" aria-hidden="true"></span>Pause</button>
+              <p class="t-small muted" id="playstate" role="status">Playback idle</p>
+            </div>
+          </div>
+          <div class="app__case ui ui-case span-6 start-7" aria-live="polite">
+            <h3 class="t-card" id="case-title">Selected comparison</h3>
+            <dl class="case__rows" id="case-rows"></dl>
+            <div id="case-mini" class="case__mini"></div>
+            <p class="ev" id="case-label"></p>
+          </div>
+        </div>
+      </div>
+      </div>
+      <div class="group">
+      <div id="app-2" class="app" hidden>
+        <h3 class="t-card app__h">Compare and download the selected ABC comparison</h3>
+        <div class="grid grid--top">
+          <div class="case__dom ui ui-dom span-6">
+            <p class="case__dom-h">Does another configuration beat ABC here?</p>
+            <p id="case-dom"></p>
+            <div id="case-dom-chart" class="case__domchart"></div>
+            <p class="t-small muted">Ring: as released. Dot: every tier billed. Small dot: the cheapest allowed price. Square: a configuration that beats it.</p>
+          </div>
+          <div class="app__side span-6 start-7">
+            <div class="case__compare" id="case-compare"></div>
+            <div class="btn-row app__actions">
+              <button class="btn btn--secondary" type="button" id="pin">Pin this case</button>
+              <button class="btn btn--primary" type="button" id="export"><span class="ic" aria-hidden="true"></span>Download this recount</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section g2" id="agreement" aria-labelledby="agree-h">
+    <div class="wrap">
+      <div class="group">
+      <div class="section-head">
+        <h2 id="agree-h">Tier-1 agreement and accuracy on OVERRULING and HEADLINES</h2>
+        <p>One row under one seed is one call. When the three local tier-1 models agree, how often is the shared answer right, and how often is the majority right when they do not?</p>
+      </div>
+      <div class="grid grid--top">
+        <div class="span-6 prose">
+          <p>On OVERRULING a unanimous answer is correct on 0.976 of 2,533 calls (95% interval 0.966 to 0.986), and the majority on 0.755 of 347 calls without agreement (0.688 to 0.819); the most common label alone covers 0.521 of rows.</p>
+          <p>On HEADLINES a unanimous answer is correct on 0.644 of 2,315 calls (0.610 to 0.677). On the 685 calls without agreement, with three-way ties broken by a fixed model order, the majority is correct on 295 (0.431, 0.377 to 0.484); chance on three classes is 0.333. The first rule broke 26 ties by hash order (294, 288 and 290 in three interpreters); the fixed rule gives 295 in all three. On the regenerated blocks the fixed rule again gives 295, while the first rule gave 290 and then 294 in a clean rerun, the one field that rerun did not match.</p>
+          <p class="ev">Actual local execution; strata are descriptive, from one cohort</p>
+        </div>
+        <figure class="span-6 start-7 bars">
+          <div class="scroll-region fig-scroll bars__wide" role="region" aria-label="Agreement bar chart, scrolls sideways on small screens" tabindex="0"><svg viewBox="0 0 600 330" role="img" aria-labelledby="bars-t bars-d">
+            <title id="bars-t">Accuracy of tier-1 answers by agreement</title>
+            <desc id="bars-d">OVERRULING: unanimous 0.976 of 2,533 calls, interval 0.966 to 0.986; majority when not unanimous 0.755 of 347, interval 0.688 to 0.819; most common label 0.521. HEADLINES: unanimous 0.644 of 2,315, interval 0.610 to 0.677; majority 0.431 of 685 with the fixed tie rule, interval 0.377 to 0.484; chance 0.333.</desc>
+            <path d="M295 20 V280" class="b-grid"/><path d="M390 20 V280" class="b-grid"/><path d="M485 20 V280" class="b-grid"/><path d="M580 20 V280" class="b-grid"/>
+            <path d="M200 280 H580" class="s-axis"/>
+            <g class="s-ticks"><text x="200" y="302">0</text><text x="295" y="302">0.25</text><text x="390" y="302">0.5</text><text x="485" y="302">0.75</text><text x="580" y="302">1</text></g>
+            <text x="390" y="326" class="s-lab" text-anchor="middle">Share of calls whose answer is correct</text>
+            <text x="16" y="34" class="b-task">OVERRULING</text>
+            <text x="16" y="66" class="s-row">Three agree</text>
+            <rect x="200" y="52" width="370.9" height="20" rx="4" class="b-bar"/>
+            <path d="M567.1 62 H574.6" class="b-ci"/>
+            <text x="16" y="106" class="s-row">Majority, when not</text>
+            <rect x="200" y="92" width="286.9" height="20" rx="4" class="b-bar b-bar--soft"/>
+            <path d="M461.4 102 H511.3" class="b-ci"/>
+            <path d="M398 44 V120" class="b-base"/>
+            <text x="16" y="160" class="b-task">HEADLINES</text>
+            <text x="16" y="192" class="s-row">Three agree</text>
+            <rect x="200" y="178" width="244.7" height="20" rx="4" class="b-bar"/>
+            <path d="M431.8 188 H457.3" class="b-ci"/>
+            <text x="16" y="232" class="s-row">Majority, when not</text>
+            <rect x="200" y="218" width="163.8" height="20" rx="4" class="b-bar b-bar--soft"/>
+            <path d="M343.3 228 H383.9" class="b-ci"/>
+            <path d="M326.5 170 V246" class="b-base"/>
+            <text x="16" y="268" class="b-note">dashed: most common label (OVERRULING), chance on three classes (HEADLINES)</text>
+          </svg></div>
+          <svg class="bars__narrow" viewBox="0 0 342 352" role="img" aria-labelledby="bars-n-t bars-n-d">
+            <title id="bars-n-t">Accuracy of tier-1 answers by agreement</title>
+            <desc id="bars-n-d">OVERRULING: unanimous 0.976, interval 0.966 to 0.986; majority when not unanimous 0.755, interval 0.688 to 0.819; most common label 0.521. HEADLINES: unanimous 0.644, interval 0.610 to 0.677; majority 0.431 with the fixed tie rule, interval 0.377 to 0.484; chance 0.333.</desc>
+            <path d="M93.5 28 V264" class="b-grid"/><path d="M171.0 28 V264" class="b-grid"/><path d="M248.5 28 V264" class="b-grid"/><path d="M326.0 28 V264" class="b-grid"/>
+            <path d="M16 264 H326" class="s-axis"/>
+            <g class="s-ticks"><text x="16.0" y="284">0</text><text x="93.5" y="284">0.25</text><text x="171.0" y="284">0.5</text><text x="248.5" y="284">0.75</text><text x="326.0" y="284">1</text></g>
+            <text x="171" y="306" class="s-lab" text-anchor="middle">Share of calls whose answer is correct</text>
+            <text x="16" y="18" class="b-task">OVERRULING</text>
+            <text x="16" y="44" class="s-row">Three agree</text>
+            <rect x="16" y="52" width="302.6" height="16" rx="4" class="b-bar"/><path d="M315.5 60 H321.7" class="b-ci"/>
+            <text x="16" y="90" class="s-row">Majority, when not</text>
+            <rect x="16" y="98" width="234.1" height="16" rx="4" class="b-bar b-bar--soft"/><path d="M229.3 106 H269.9" class="b-ci"/>
+            <path d="M177.5 30 V120" class="b-base"/>
+            <text x="16" y="148" class="b-task">HEADLINES</text>
+            <text x="16" y="174" class="s-row">Three agree</text>
+            <rect x="16" y="182" width="199.6" height="16" rx="4" class="b-bar"/><path d="M205.1 190 H225.9" class="b-ci"/>
+            <text x="16" y="220" class="s-row">Majority, when not</text>
+            <rect x="16" y="228" width="133.6" height="16" rx="4" class="b-bar b-bar--soft"/><path d="M132.9 236 H166.0" class="b-ci"/>
+            <path d="M119.2 178 V202 M119.2 224 V248" class="b-base"/>
+            <text x="16" y="330" class="b-note">dashed: most common label (OVERRULING),</text>
+            <text x="16" y="348" class="b-note">chance on three classes (HEADLINES)</text>
+          </svg>
+        </figure>
+      </div>
+      </div>
+      <div class="group">
+      <h3 class="t-card diag-h" id="diag-h">Per-model and per-seed diagnostics of the 18 local tier-1 blocks</h3>
+      <div class="ui ui-table dom__table scroll-region" role="region" aria-labelledby="diag-h" tabindex="0">
+<!-- diagnostics-table:start -->
+<table class="dtable dtable--diag">
+<caption class="sr-only">Per-model and per-seed diagnostics of the 18 local tier-1 blocks</caption>
+<thead><tr><th scope="col">Block</th><th scope="col">Rows</th><th scope="col">Accuracy, seeds 11, 12, 13</th><th scope="col">Empty answers</th><th scope="col">Truncated</th><th scope="col">Mean completion tokens</th></tr></thead><tbody>
+<tr><th scope="row">OVERRULING, Llama 3 8B</th><td data-label="Rows">960</td><td data-label="Accuracy, seeds 11, 12, 13">0.941, 0.938, 0.935</td><td data-label="Empty answers">0.000, 0.000, 0.000</td><td data-label="Truncated">0.000, 0.000, 0.000</td><td data-label="Mean completion tokens">5.00, 5.00, 5.00</td></tr>
+<tr><th scope="row">OVERRULING, Llama 3.1 8B</th><td data-label="Rows">960</td><td data-label="Accuracy, seeds 11, 12, 13">0.893, 0.882, 0.889</td><td data-label="Empty answers">0.000, 0.001, 0.000</td><td data-label="Truncated">0.000, 0.000, 0.000</td><td data-label="Mean completion tokens">5.00, 5.02, 5.00</td></tr>
+<tr><th scope="row">OVERRULING, Gemma 2 9B</th><td data-label="Rows">960</td><td data-label="Accuracy, seeds 11, 12, 13">0.960, 0.961, 0.964</td><td data-label="Empty answers">0.000, 0.000, 0.000</td><td data-label="Truncated">0.000, 0.000, 0.000</td><td data-label="Mean completion tokens">7.00, 7.00, 7.00</td></tr>
+<tr><th scope="row">HEADLINES, Llama 3 8B</th><td data-label="Rows">1,000</td><td data-label="Accuracy, seeds 11, 12, 13">0.583, 0.573, 0.581</td><td data-label="Empty answers">0.001, 0.003, 0.001</td><td data-label="Truncated">0.000, 0.000, 0.000</td><td data-label="Mean completion tokens">4.00, 4.00, 4.00</td></tr>
+<tr><th scope="row">HEADLINES, Llama 3.1 8B</th><td data-label="Rows">1,000</td><td data-label="Accuracy, seeds 11, 12, 13">0.567, 0.579, 0.587</td><td data-label="Empty answers">0.002, 0.001, 0.001</td><td data-label="Truncated">0.000, 0.000, 0.000</td><td data-label="Mean completion tokens">4.02, 4.24, 4.11</td></tr>
+<tr><th scope="row">HEADLINES, Gemma 2 9B</th><td data-label="Rows">1,000</td><td data-label="Accuracy, seeds 11, 12, 13">0.611, 0.610, 0.609</td><td data-label="Empty answers">0.003, 0.001, 0.002</td><td data-label="Truncated">0.000, 0.000, 0.000</td><td data-label="Mean completion tokens">6.00, 6.00, 6.00</td></tr>
+</tbody></table>
+<!-- diagnostics-table:end -->
+      </div>
+      <p class="t-small muted diag-note">No call reached the 512-token cap. Seeds 11, 12 and 13 are the three generation seeds. Actual local execution.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-brand" id="checks" aria-labelledby="checks-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="checks-h">Checks on this reproduction study</h2>
+      </div>
+      <div class="grid verify-cols">
+        <div class="span-3">
+          <h3 class="t-card">Dominance study, second implementation</h3>
+          <p>Written without importing the analysis code, it passed 793 of 793 checks and rejected 20 of 20 planted corruptions.</p>
+          <p class="ev">Separately implemented local validation</p>
+        </div>
+        <div class="span-3">
+          <h3 class="t-card">Recount study, second implementation</h3>
+          <p>It passed 393 of 393 checks, rejected 13 of 13 planted corruptions and gives the conditional interval as 2.6746 to 2.8543 on its own resampling stream.</p>
+          <p class="ev">Separately implemented local validation</p>
+        </div>
+        <div class="span-3">
+          <h3 class="t-card">Both studies, clean reruns</h3>
+          <p>In fresh environments the recount matched on 386 of 386 fields and the controls on 286 of 286; the dominance output matched on 826 of 826, all at 1e-9.</p>
+          <p class="ev">Clean rerun</p>
+        </div>
+        <div class="span-3">
+          <h3 class="t-card">Tier-1 regeneration, 18 of 18 blocks</h3>
+          <p>All 17,640 local calls ran again in a fresh environment with the same seeds. Agreement is 1.0 in every block (floor 0.98); the conditional interval returns as 2.6734 to 2.8563, a change of 0.0 (tolerance 0.05). The saved second-implementation record reports 883 of 883 checks passed; the extracted-archive audit below has a different status.</p>
+          <p class="ev">Clean rerun</p>
+        </div>
+      </div>
+      <div class="section-head" data-ui="current-archive-status">
+        <h3>Current extracted-archive check</h3>
+        <p>The retained audit passes 865 of 883 A6 checks. The other 18 compare copied file modification times with the recorded generation window and remain failed. No timestamps were rewritten. This release runs no new generation; the public viewer verifies aggregates, while raw-output validation requires the complete original inputs. <a href="verification/current-a6-status.json">Read the current check status</a>.</p>
+      </div>
+      <div class="ledger ui ui-ledger">
+        <p class="ledger__head">The 20 planted corruptions the second dominance analysis had to reject, by kind</p>
+        <ul class="ledger__rows">
+          <li><span>Order changed: two rows of a block, two dominance entries, two threshold entries</span><span>rejected</span></li>
+          <li><span>A value changed: a released accuracy or cost, a reported cost, parity share, tie count, interval end, diagnostic or token count</span><span>rejected</span></li>
+          <li><span>A member added or removed: a block's last row, a cohort id, a dominator, a frontier member, a released model</span><span>rejected</span></li>
+          <li><span>A label or flag flipped: a HEADLINES label, a raw answer, a robust flag, the hash-check values</span><span>rejected</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="limits" aria-labelledby="limits-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="limits-h">Study methods, limits and sources</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>What ran here and what is held fixed</summary>
+          <p>Tier 1 ran as local 4-bit copies through Ollama, 3 seeds each, on the 960 OVERRULING rows and the first 1,000 HEADLINES test rows. Tiers 2 and 3 were not run: their token drift is borrowed from tier 1, and their tokens on deferred rows are taken as average. Baseline costs and the released share stay as released; GSM8K and CoQA have point ratios only. No paid API was called.</p>
+        </details>
+        <details open>
+          <summary>What the cost test covers</summary>
+          <p>Only ABC's cost path ran on the mock API; the FrugalGPT, AutoMix and MoT branches were read, not run. On the mock both versions of ABC make the same 34 calls with the same answers, so the fix changes the cost total only.</p>
+        </details>
+        <details open>
+          <summary>When the analysis plan was sealed</summary>
+          <p>The plan was hash-sealed on this laptop after the released numbers and the 2.76 point were known. It fixed the analysis before the local runs; it is not a test that could have failed.</p>
+        </details>
+        <details open>
+          <summary>Other points in the released code</summary>
+          <p>The released OVERRULING split is unseeded, so the 960 rows here need not be the paper's 960. The API runs use a fixed unanimity threshold, where Appendix B describes one estimated from samples, and the CoQA score is macro F1 over answer strings.</p>
+        </details>
+        <details open>
+          <summary>Evidence labels on this page</summary>
+          <p>Released-output replay: recomputed from the released CSVs. Actual local execution: run here. Separately implemented local validation: a second implementation. Clean rerun: repeated in a fresh environment.</p>
+        </details>
+        <details open>
+          <summary>Sources and licences</summary>
+          <p>Paper: Agreement-Based Cascading for Efficient Inference, TMLR 2025, arXiv 2407.02348. Code and results: github.com/stevenkolawole/Agreement-Based-Cascading at commit 4c44c61, MIT licence. Fonts: Bricolage Grotesque and Figtree, SIL Open Font License. Icons: Lucide, ISC. Page system: tasteskill, MIT.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Compare cascade costs</h2>
+        <p>Pick any of the 32 comparisons and download its recount, with the data hash and the claim ids a checker reads.</p>
+      </div>
+      <a class="btn btn--primary btn--xl btn--wide" href="#compare">Compare cascade costs<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <p class="footer__mark">ABC recount</p>
+          <p class="footer__lede">An independent study of Agreement-Based Cascading for Efficient Inference; not affiliated with or endorsed by its authors.</p>
+        </div>
+        <div class="span-2 start-7 footer__col"><h3>Study</h3><ul><li><a href="#paper">Paper</a></li><li><a href="#reproduction">Reproduction</a></li><li><a href="#dominance">Dominance</a></li></ul></div>
+        <div class="span-2 start-9 footer__col"><h3>Data</h3><ul><li><a href="#recount">Recount</a></li><li><a href="#all">All comparisons</a></li><li><a href="#agreement">Agreement</a></li></ul></div>
+        <div class="span-2 start-11 footer__col"><h3>Notes</h3><ul><li><a href="#checks">Checks</a></li><li><a href="#limits">Limits</a></li><li><a href="https://github.com/Harsh23Kashyap/cascade-cost-audit">Code and evidence</a></li><li><a href="https://github.com/Harsh23Kashyap/cascade-cost-audit/archive/refs/heads/main.zip">Download source</a></li><li><a href="licenses/NOTICE.txt">Third-party notices</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>Study and website by Harsh Kashyap.</span>
+        <span>Released-table costs, not current provider quotes. Fonts via Fontsource; icons via Lucide.</span>
+      </div>
+    </div>
+  </div>
+</footer>
+<script type="module" src="/kit/system.js"></script>
+<script type="module" src="/kit/motion/motion.js"></script>
+</body>
+</html>

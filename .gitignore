@@ -1,0 +1,16 @@
+node_modules/
+.venv*/
+__pycache__/
+.pytest_cache/
+.DS_Store
+._*
+private/
+.env
+.env.*
+results/**/raw/
+results/**/workspace/
+results/**/receipts/
+results/**/*.jsonl
+results/**/*.log
+results/regen-a6/rerun-generation.json
+results/regen-a6/run-record.json

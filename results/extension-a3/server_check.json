@@ -1,0 +1,12 @@
+{
+ "first": "results/extension-a2/raw/attempt-1/overruling__gemma-2-9b-it__seed12.jsonl",
+ "second": "results/extension-a3/raw/attempt-1/overruling__gemma-2-9b-it__seed12.jsonl",
+ "rows_first": 795,
+ "rows_second": 960,
+ "rows_compared": 795,
+ "answer_agree": 795,
+ "content_identical": 795,
+ "eval_count_equal": 795,
+ "answer_agree_share": 1.0,
+ "content_identical_share": 1.0
+}

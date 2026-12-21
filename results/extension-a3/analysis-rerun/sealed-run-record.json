@@ -1,0 +1,26 @@
+{
+ "ran": true,
+ "exit_code": 0,
+ "outputs": [
+  "results/extension-a3/analysis-rerun/analysis.json",
+  "results/extension-a2/raw/attempt-1/overruling__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl",
+  "results/extension-a2/raw/attempt-1/overruling__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl",
+  "results/extension-a2/raw/attempt-1/overruling__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl",
+  "results/extension-a1/raw/attempt-1/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl",
+  "results/extension-a1/raw/attempt-1/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl",
+  "results/extension-a1/raw/attempt-1/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl",
+  "results/extension-a2/raw/attempt-1/overruling__gemma-2-9b-it__seed11.jsonl",
+  "results/extension-a3/raw/attempt-1/overruling__gemma-2-9b-it__seed12.jsonl",
+  "results/extension-a3/raw/attempt-1/overruling__gemma-2-9b-it__seed13.jsonl",
+  "results/extension-a2/raw/attempt-1/headlines__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl",
+  "results/extension-a2/raw/attempt-1/headlines__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl",
+  "results/extension-a2/raw/attempt-1/headlines__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl",
+  "results/extension-a1/raw/attempt-1/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl",
+  "results/extension-a1/raw/attempt-1/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl",
+  "results/extension-a1/raw/attempt-1/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl",
+  "results/extension-a3/raw/attempt-1/headlines__gemma-2-9b-it__seed11.jsonl",
+  "results/extension-a3/raw/attempt-1/headlines__gemma-2-9b-it__seed12.jsonl",
+  "results/extension-a3/raw/attempt-1/headlines__gemma-2-9b-it__seed13.jsonl"
+ ],
+ "seal_checked": true
+}

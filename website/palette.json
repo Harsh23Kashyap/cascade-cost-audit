@@ -1,0 +1,214 @@
+{
+ "pairs": [
+  {
+   "name": "light body text on paper",
+   "fg": "#1c1f1b",
+   "bg": "#f3f5f1",
+   "kind": "text"
+  },
+  {
+   "name": "light body text on band",
+   "fg": "#1c1f1b",
+   "bg": "#dfe8ef",
+   "kind": "text"
+  },
+  {
+   "name": "light muted text on paper",
+   "fg": "#50564d",
+   "bg": "#f3f5f1",
+   "kind": "text"
+  },
+  {
+   "name": "light muted text on band",
+   "fg": "#50564d",
+   "bg": "#dfe8ef",
+   "kind": "text"
+  },
+  {
+   "name": "light link and accent text on paper",
+   "fg": "#4e554a",
+   "bg": "#f3f5f1",
+   "kind": "text"
+  },
+  {
+   "name": "light accent text on band",
+   "fg": "#4e554a",
+   "bg": "#dfe8ef",
+   "kind": "text"
+  },
+  {
+   "name": "light primary button label",
+   "fg": "#f3f5f1",
+   "bg": "#4e554a",
+   "kind": "text"
+  },
+  {
+   "name": "light brand band text",
+   "fg": "#f3f5f1",
+   "bg": "#4e554a",
+   "kind": "text"
+  },
+  {
+   "name": "light released figure on band",
+   "fg": "#8a5a12",
+   "bg": "#dfe8ef",
+   "kind": "large-text"
+  },
+  {
+   "name": "light released mark on band",
+   "fg": "#8a5a12",
+   "bg": "#dfe8ef",
+   "kind": "ui"
+  },
+  {
+   "name": "light released mark on paper",
+   "fg": "#8a5a12",
+   "bg": "#f3f5f1",
+   "kind": "ui"
+  },
+  {
+   "name": "light axis and input border on paper",
+   "fg": "#71776e",
+   "bg": "#f3f5f1",
+   "kind": "ui"
+  },
+  {
+   "name": "light input border on band",
+   "fg": "#71776e",
+   "bg": "#dfe8ef",
+   "kind": "ui"
+  },
+  {
+   "name": "light focus ring on paper",
+   "fg": "#4e554a",
+   "bg": "#f3f5f1",
+   "kind": "ui"
+  },
+  {
+   "name": "light error text",
+   "fg": "#9a3b30",
+   "bg": "#f3f5f1",
+   "kind": "text"
+  },
+  {
+   "name": "light footer text",
+   "fg": "#eef1ec",
+   "bg": "#20251f",
+   "kind": "text"
+  },
+  {
+   "name": "light footer muted",
+   "fg": "#b3bbae",
+   "bg": "#20251f",
+   "kind": "text"
+  },
+  {
+   "name": "light footer button label",
+   "fg": "#20251f",
+   "bg": "#c9d3c1",
+   "kind": "text"
+  },
+  {
+   "name": "dark body text on paper",
+   "fg": "#e8ece6",
+   "bg": "#151916",
+   "kind": "text"
+  },
+  {
+   "name": "dark body text on band",
+   "fg": "#e8ece6",
+   "bg": "#1d272e",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted text on paper",
+   "fg": "#a9b1a5",
+   "bg": "#151916",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted text on band",
+   "fg": "#a9b1a5",
+   "bg": "#1d272e",
+   "kind": "text"
+  },
+  {
+   "name": "dark link and accent text on paper",
+   "fg": "#b4bfac",
+   "bg": "#151916",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent text on band",
+   "fg": "#b4bfac",
+   "bg": "#1d272e",
+   "kind": "text"
+  },
+  {
+   "name": "dark primary button label",
+   "fg": "#151916",
+   "bg": "#b4bfac",
+   "kind": "text"
+  },
+  {
+   "name": "dark brand band text",
+   "fg": "#151916",
+   "bg": "#b4bfac",
+   "kind": "text"
+  },
+  {
+   "name": "dark released figure on band",
+   "fg": "#d9a75a",
+   "bg": "#1d272e",
+   "kind": "text"
+  },
+  {
+   "name": "dark released mark on paper",
+   "fg": "#d9a75a",
+   "bg": "#151916",
+   "kind": "ui"
+  },
+  {
+   "name": "dark axis and input border on paper",
+   "fg": "#6b7368",
+   "bg": "#151916",
+   "kind": "ui"
+  },
+  {
+   "name": "dark input border on band",
+   "fg": "#6b7368",
+   "bg": "#1d272e",
+   "kind": "ui"
+  },
+  {
+   "name": "dark focus ring on paper",
+   "fg": "#b4bfac",
+   "bg": "#151916",
+   "kind": "ui"
+  },
+  {
+   "name": "dark error text",
+   "fg": "#e39a8f",
+   "bg": "#151916",
+   "kind": "text"
+  },
+  {
+   "name": "dark footer text",
+   "fg": "#e8ece6",
+   "bg": "#0f1210",
+   "kind": "text"
+  },
+  {
+   "name": "dark footer muted",
+   "fg": "#a9b1a5",
+   "bg": "#0f1210",
+   "kind": "text"
+  },
+  {
+   "name": "dark footer button label",
+   "fg": "#151916",
+   "bg": "#b4bfac",
+   "kind": "text"
+  }
+ ]
+}

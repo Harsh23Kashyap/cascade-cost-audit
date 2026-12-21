@@ -1,0 +1,8 @@
+{
+ "first": "results/extension-a3/analysis.json",
+ "rerun": "results/extension-a3/analysis-rerun/analysis.json",
+ "tolerance": 1e-09,
+ "max_abs_float_diff": 0.0,
+ "mismatches": [],
+ "identical_within_tolerance": true
+}

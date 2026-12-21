@@ -1,0 +1,9 @@
+{
+ "label": "amendment-5",
+ "sealed_at": "2026-12-14T04:08:48+0530",
+ "files": {
+  "AMENDMENT-5.md": "fe5506898696d9f02d27fe82022ab58068a9395d4e02bfc9d1e6406ff04205e6",
+  "scripts/dominance_a5.py": "a4de39bf3a48aba18542be9282b2172a1886ac4d4a2f209b1d3e5bc34d3e0142",
+  "tests/test_a5_dominance.py": "0d7142dd333781ee759bcac953380bcc1046d8ea29940c7848e0b61018e8a957"
+ }
+}

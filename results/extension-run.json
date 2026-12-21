@@ -1,0 +1,45 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && PRT_SHARED_MODEL=1 PRT_HEAVY_GB=8 python3 -m prt heavy -- /usr/bin/env -i HOME=~ PATH=/usr/bin:/bin TOGETHER_NO_BANNER=1 HF_HUB_OFFLINE=1 ./.venv/bin/python ./scripts/run_extension_a3.py --model google/gemma-2-9b-it --attempt <n> (attempts 1 to 3, AMENDMENT-3), then /usr/bin/env -i HOME=~ PATH=/usr/bin:/bin TOGETHER_NO_BANNER=1 HF_HUB_OFFLINE=1 ./.venv/bin/python ./scripts/analyze_extension_a3.py",
+ "started": "2026-12-09T09:10:41+0530",
+ "finished": "2026-12-14T00:50:59+05:30",
+ "exit_code": 0,
+ "outputs": [
+  "results/extension-a3/analysis.json",
+  "results/extension-a3/sealed-run-record.json",
+  "results/extension-a3/server_check.json",
+  "results/extension-a2/raw/attempt-1/overruling__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl",
+  "results/extension-a2/raw/attempt-1/overruling__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl",
+  "results/extension-a2/raw/attempt-1/overruling__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl",
+  "results/extension-a1/raw/attempt-1/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl",
+  "results/extension-a1/raw/attempt-1/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl",
+  "results/extension-a1/raw/attempt-1/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl",
+  "results/extension-a2/raw/attempt-1/overruling__gemma-2-9b-it__seed11.jsonl",
+  "results/extension-a3/raw/attempt-1/overruling__gemma-2-9b-it__seed12.jsonl",
+  "results/extension-a3/raw/attempt-1/overruling__gemma-2-9b-it__seed13.jsonl",
+  "results/extension-a2/raw/attempt-1/headlines__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl",
+  "results/extension-a2/raw/attempt-1/headlines__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl",
+  "results/extension-a2/raw/attempt-1/headlines__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl",
+  "results/extension-a1/raw/attempt-1/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl",
+  "results/extension-a1/raw/attempt-1/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl",
+  "results/extension-a1/raw/attempt-1/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl",
+  "results/extension-a3/raw/attempt-1/headlines__gemma-2-9b-it__seed11.jsonl",
+  "results/extension-a3/raw/attempt-1/headlines__gemma-2-9b-it__seed12.jsonl",
+  "results/extension-a3/raw/attempt-1/headlines__gemma-2-9b-it__seed13.jsonl",
+  "results/extension-a1/progress.jsonl",
+  "results/extension-a2/progress.jsonl",
+  "results/extension-a3/progress.jsonl"
+ ],
+ "receipts": 18,
+ "launches": [
+  "2026-12-09T09:10:41+0530",
+  "2026-12-09T13:27:20+0530",
+  "2026-12-13T21:24:18+0530"
+ ],
+ "seal_checked": true,
+ "amendments": [
+  "AMENDMENT-1.md",
+  "AMENDMENT-2.md",
+  "AMENDMENT-3.md"
+ ]
+}

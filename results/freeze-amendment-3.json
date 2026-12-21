@@ -1,0 +1,13 @@
+{
+ "label": "amendment-3",
+ "sealed_at": "2026-12-13T21:24:09+0530",
+ "files": {
+  "AMENDMENT-3.md": "daed5e37a6edba3a5c1d25e0bbc021a9f221ae520c4d14ffecf008780f8c6b71",
+  "private/run_chain_5.sh": "b69b505e1a792c0e12073dd64b8e772d86589e985f45482bd6e720d452de3df7",
+  "scripts/a3_shared.py": "979aeae5e01ed2f61a42b0704313cd4223b5e4a1fe6f9d0b4172fd0a2e7fb255",
+  "scripts/analyze_extension_a3.py": "7260e5823fabf1c2046491faff52958185aa398a70e15330f58af0e95945dd04",
+  "scripts/run_extension_a3.py": "72c8051d9183de1b58af97bcad803949b018f38bb9177e9907d2d3226c1dbd33",
+  "scripts/tier1_block_a3.py": "95939ddb03f72bcd279e28916fc8c91d6f2c18f3a589b3d6f9e1ad0690913b50",
+  "tests/test_a3_shared.py": "cd85f4163db2df5075298d448bd95f2415fcb71e38a6eaf22a641489779499ec"
+ }
+}

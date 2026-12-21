@@ -1,0 +1,9 @@
+{
+ "slug": "study-295",
+ "institution": "Carnegie Mellon University",
+ "area": "machine learning: efficient LLM inference cascades",
+ "accent": "#4e554a",
+ "type_pairing": "Bricolage Grotesque headings / Figtree text and figures",
+ "archetype": "bill-recount split: question and paper on the left, the per-tier cost bill on the right",
+ "signature": "32-comparison drop chart: each released cost ratio joined to its complete-accounting ratio on a log axis with the parity line at 1"
+}

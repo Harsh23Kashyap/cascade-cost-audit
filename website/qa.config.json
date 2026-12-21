@@ -1,0 +1,152 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": [
+    "abc-recount-prefs"
+  ],
+  "steps": [
+    {
+      "name": "choose the HEADLINES task",
+      "actions": [
+        {
+          "click": "#task-set input[value=headlines]"
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#case-title",
+            "HEADLINES, FrugalGPT, 3 levels"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "choose 2 levels",
+      "actions": [
+        {
+          "click": "#depth-set input[value='2']"
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#case-title",
+            "HEADLINES, FrugalGPT, 2 levels"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "choose a baseline",
+      "actions": [
+        {
+          "select": [
+            "#baseline",
+            "MoT-LLM Cascade"
+          ]
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#case-title",
+            "MoT-LLM Cascade, 2 levels"
+          ]
+        },
+        {
+          "text": [
+            "#case-rows",
+            "0.76"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pin and compare two cases",
+      "actions": [
+        {
+          "click": "#pin"
+        },
+        {
+          "click": "#task-set input[value=overruling]"
+        }
+      ],
+      "expect": [
+        {
+          "visible": "#case-compare table"
+        },
+        {
+          "count": [
+            "#case-compare tbody tr, #case-compare table > tr",
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "name": "a point-replay case shows no interval",
+      "actions": [
+        {
+          "click": "#task-set input[value=gsm8k]"
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#case-rows",
+            "point replay only"
+          ]
+        },
+        {
+          "text": [
+            "#case-dom",
+            "beaten by Llama 3.1 70B alone"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "a 3-level case shows the share bracket",
+      "actions": [
+        {
+          "click": "#depth-set input[value='3']"
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#case-rows",
+            "Tier-2 share from 0 to 1"
+          ]
+        }
+      ]
+    }
+  ],
+  "motion": {
+    "reducedExpect": [
+      {
+        "hidden": "#play"
+      }
+    ],
+    "play": "#play",
+    "pausedExpect": [
+      {
+        "text": [
+          "#playstate",
+          "paused"
+        ]
+      }
+    ]
+  },
+  "colorSchemes": [
+    "dark"
+  ],
+  "export": {
+    "trigger": "#export",
+    "checker": "python3 website/tools/check_export.py {file}"
+  },
+  "minTabStops": 8
+}

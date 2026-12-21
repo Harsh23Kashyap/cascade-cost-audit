@@ -1,0 +1,14 @@
+{
+ "record": "results/rerun-a6.json",
+ "disposition": "non-match reported",
+ "written": "2026-12-14, fix round 1, validator and rerunner stage; results/rerun-a6.json is unchanged",
+ "differences": [
+  "results/regen-a6/analysis.json /tasks/headlines/agreement_accuracy/not_unanimous_majority/accuracy: 0.4233576642335766 (290 of 685) in the package, 0.4291970802919708 (294 of 685) in the clean rerun",
+  "the same field's 95% interval ends move by 0.0073 and 0.0074"
+ ],
+ "cause": "the sealed analysis breaks three-way ties with max(set(votes), key=votes.count), which follows string hash order, and compare_a6.py ran without a fixed PYTHONHASHSEED in both runs. On the regenerated blocks the sealed rule gives 294, 288, 290, 294 and 290 of 685 under PYTHONHASHSEED 0 to 4 (validate/validate_a5.py tie_counts), and the deterministic AMENDMENT-5 order rule gives 295 under every seed. This is the dependence that AMENDMENT-5 and claim C25 already report.",
+ "unaffected": "every cost field, every complete-accounting interval, the primary endpoint (2.6734, 2.8563), compare.json (384 fields), rerun-generation.json and run-record.json match at 1e-9; the second implementation rerun matched on 222 of 222 recomputed fields with identical checks and corruption results",
+ "affected_claims": ["C25"],
+ "claim_effect": "no reported value changes: C12 reports the deterministic rule (295 of 685), and C25 states that the sealed rule's value varies with the hash seed; this rerun is one more instance of it",
+ "retried": false
+}

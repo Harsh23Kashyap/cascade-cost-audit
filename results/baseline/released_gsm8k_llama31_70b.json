@@ -1,0 +1,11 @@
+{
+ "source": "github.com/stevenkolawole/Agreement-Based-Cascading at commit 4c44c6110a92aef067df0006253b7ae20dea3ae4, results/single_models_gsm8k.csv (MIT)",
+ "csv_sha256": "2fd4e67624b379f11106c2d9ebb9185af705eedf5096a778a1b580a8760e816d",
+ "matches_b1b2_csv_sha256": true,
+ "row": {
+  "model": "Meta-Llama-3.1-70B-Instruct-Turbo",
+  "accuracy": 0.933,
+  "cost": 0.68691216
+ },
+ "note": "Copied by the final verifier so claim C16 has in-package evidence; the value is the released single-model cost, unchanged."
+}

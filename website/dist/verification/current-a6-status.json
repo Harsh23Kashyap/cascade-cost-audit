@@ -1,0 +1,83 @@
+{
+  "scope": "Existing fresh validation over the extracted original archive; no new model generation for this publication",
+  "passed": false,
+  "checks_passed": 865,
+  "checks_total": 883,
+  "retained_failures": [
+    {
+      "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: file written inside the chain-6 window",
+      "detail": "1797806363.3472414"
+    },
+    {
+      "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: file written inside the chain-6 window",
+      "detail": "1797806363.3476515"
+    },
+    {
+      "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: file written inside the chain-6 window",
+      "detail": "1797806363.3480592"
+    },
+    {
+      "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: file written inside the chain-6 window",
+      "detail": "1797806363.342682"
+    },
+    {
+      "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: file written inside the chain-6 window",
+      "detail": "1797806363.3430328"
+    },
+    {
+      "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: file written inside the chain-6 window",
+      "detail": "1797806363.3454928"
+    },
+    {
+      "name": "overruling gemma-2-9b-it seed 11: file written inside the chain-6 window",
+      "detail": "1797806363.3405106"
+    },
+    {
+      "name": "overruling gemma-2-9b-it seed 12: file written inside the chain-6 window",
+      "detail": "1797806363.340848"
+    },
+    {
+      "name": "overruling gemma-2-9b-it seed 13: file written inside the chain-6 window",
+      "detail": "1797806363.3412056"
+    },
+    {
+      "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: file written inside the chain-6 window",
+      "detail": "1797806363.3459382"
+    },
+    {
+      "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: file written inside the chain-6 window",
+      "detail": "1797806363.346371"
+    },
+    {
+      "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: file written inside the chain-6 window",
+      "detail": "1797806363.3468242"
+    },
+    {
+      "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: file written inside the chain-6 window",
+      "detail": "1797806363.3415856"
+    },
+    {
+      "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: file written inside the chain-6 window",
+      "detail": "1797806363.341945"
+    },
+    {
+      "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: file written inside the chain-6 window",
+      "detail": "1797806363.3423207"
+    },
+    {
+      "name": "headlines gemma-2-9b-it seed 11: file written inside the chain-6 window",
+      "detail": "1797806363.339485"
+    },
+    {
+      "name": "headlines gemma-2-9b-it seed 12: file written inside the chain-6 window",
+      "detail": "1797806363.3398302"
+    },
+    {
+      "name": "headlines gemma-2-9b-it seed 13: file written inside the chain-6 window",
+      "detail": "1797806363.3401647"
+    }
+  ],
+  "timestamps_rewritten": false,
+  "historical_saved_validator_record_passed": true,
+  "public_release_excludes_raw_dataset_labels_and_model_output_rows": true
+}

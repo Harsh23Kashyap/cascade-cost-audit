@@ -1,0 +1,375 @@
+{
+ "b1": {
+  "headline_ratio": 25.859277710988223,
+  "headline_costs": {
+   "FrugalGPT 3-level": 1.6132310400000003,
+   "CoE 3-level": 0.062384999999999996
+  },
+  "released_ratio_range": [
+   0.9394686640233042,
+   25.859277710988223
+  ],
+  "complete_ratio_range": [
+   0.29897229540931175,
+   6.3238319692800165
+  ],
+  "table": [
+   {
+    "task": "gsm8k",
+    "level": 2,
+    "baseline": "FrugalGPT",
+    "released_ratio": 1.4255465510983432,
+    "complete_ratio": 0.5653156280241982,
+    "abc_released_cost": 0.31298080000000017,
+    "abc_complete_cost": 0.7892382200000004,
+    "baseline_cost": 0.4461687000000006
+   },
+   {
+    "task": "gsm8k",
+    "level": 2,
+    "baseline": "AutoMix_T",
+    "released_ratio": 4.86145392944231,
+    "complete_ratio": 1.9278611975988664,
+    "abc_released_cost": 0.31298080000000017,
+    "abc_complete_cost": 0.7892382200000004,
+    "baseline_cost": 1.5215417399999984
+   },
+   {
+    "task": "gsm8k",
+    "level": 2,
+    "baseline": "AutoMix_P",
+    "released_ratio": 4.81168391160097,
+    "complete_ratio": 1.9081243683307696,
+    "abc_released_cost": 0.31298080000000017,
+    "abc_complete_cost": 0.7892382200000004,
+    "baseline_cost": 1.5059646800000017
+   },
+   {
+    "task": "gsm8k",
+    "level": 2,
+    "baseline": "MoT-LLM Cascade",
+    "released_ratio": 2.3208947641516673,
+    "complete_ratio": 0.9203754729465586,
+    "abc_released_cost": 0.31298080000000017,
+    "abc_complete_cost": 0.7892382200000004,
+    "baseline_cost": 0.7263955000000005
+   },
+   {
+    "task": "gsm8k",
+    "level": 3,
+    "baseline": "FrugalGPT",
+    "released_ratio": 4.485991410129501,
+    "complete_ratio": 1.3279323342525662,
+    "abc_released_cost": 0.6111850000000002,
+    "abc_complete_cost": 2.0646915428437254,
+    "baseline_cost": 2.7417706600000002
+   },
+   {
+    "task": "gsm8k",
+    "level": 3,
+    "baseline": "AutoMix_T",
+    "released_ratio": 11.930198057871156,
+    "complete_ratio": 3.5315483929174385,
+    "abc_released_cost": 0.6111850000000002,
+    "abc_complete_cost": 2.0646915428437254,
+    "baseline_cost": 7.2915580999999845
+   },
+   {
+    "task": "gsm8k",
+    "level": 3,
+    "baseline": "AutoMix_P",
+    "released_ratio": 11.21683706242792,
+    "complete_ratio": 3.3203809952927688,
+    "abc_released_cost": 0.6111850000000002,
+    "abc_complete_cost": 2.0646915428437254,
+    "baseline_cost": 6.855562560000011
+   },
+   {
+    "task": "gsm8k",
+    "level": 3,
+    "baseline": "MoT-LLM Cascade",
+    "released_ratio": 1.4327220399715297,
+    "complete_ratio": 0.4241109152769351,
+    "abc_released_cost": 0.6111850000000002,
+    "abc_complete_cost": 2.0646915428437254,
+    "baseline_cost": 0.8756582199999997
+   },
+   {
+    "task": "coqa",
+    "level": 2,
+    "baseline": "FrugalGPT",
+    "released_ratio": 2.139725452651068,
+    "complete_ratio": 0.7961935885835746,
+    "abc_released_cost": 0.3057454399999999,
+    "abc_complete_cost": 0.8216736599999999,
+    "baseline_cost": 0.6542112999999998
+   },
+   {
+    "task": "coqa",
+    "level": 2,
+    "baseline": "AutoMix_T",
+    "released_ratio": 4.110623726718545,
+    "complete_ratio": 1.5295664461241234,
+    "abc_released_cost": 0.3057454399999999,
+    "abc_complete_cost": 0.8216736599999999,
+    "baseline_cost": 1.256804460000001
+   },
+   {
+    "task": "coqa",
+    "level": 2,
+    "baseline": "AutoMix_P",
+    "released_ratio": 4.028820904082826,
+    "complete_ratio": 1.4991275490077185,
+    "abc_released_cost": 0.3057454399999999,
+    "abc_complete_cost": 0.8216736599999999,
+    "baseline_cost": 1.2317936200000013
+   },
+   {
+    "task": "coqa",
+    "level": 2,
+    "baseline": "MoT-LLM Cascade",
+    "released_ratio": 2.495687654409497,
+    "complete_ratio": 0.9286474145952295,
+    "abc_released_cost": 0.3057454399999999,
+    "abc_complete_cost": 0.8216736599999999,
+    "baseline_cost": 0.7630451199999995
+   },
+   {
+    "task": "coqa",
+    "level": 3,
+    "baseline": "FrugalGPT",
+    "released_ratio": 3.5374950032367667,
+    "complete_ratio": 1.4563897875887106,
+    "abc_released_cost": 0.9886399999999999,
+    "abc_complete_cost": 2.4013551109764086,
+    "baseline_cost": 3.4973090599999965
+   },
+   {
+    "task": "coqa",
+    "level": 3,
+    "baseline": "AutoMix_T",
+    "released_ratio": 2.067404211846578,
+    "complete_ratio": 0.8511521226733219,
+    "abc_released_cost": 0.9886399999999999,
+    "abc_complete_cost": 2.4013551109764086,
+    "baseline_cost": 2.0439185000000006
+   },
+   {
+    "task": "coqa",
+    "level": 3,
+    "baseline": "AutoMix_P",
+    "released_ratio": 1.9623563885742032,
+    "complete_ratio": 0.8079038419316316,
+    "abc_released_cost": 0.9886399999999999,
+    "abc_complete_cost": 2.4013551109764086,
+    "baseline_cost": 1.9400640200000001
+   },
+   {
+    "task": "coqa",
+    "level": 3,
+    "baseline": "MoT-LLM Cascade",
+    "released_ratio": 0.9394686640233042,
+    "complete_ratio": 0.3867800708668798,
+    "abc_released_cost": 0.9886399999999999,
+    "abc_complete_cost": 2.4013551109764086,
+    "baseline_cost": 0.9287962999999994
+   },
+   {
+    "task": "headlines",
+    "level": 2,
+    "baseline": "FrugalGPT",
+    "released_ratio": 2.0678601403100396,
+    "complete_ratio": 0.7748568482451689,
+    "abc_released_cost": 0.08206968000000006,
+    "abc_complete_cost": 0.21901932000000013,
+    "baseline_cost": 0.16970862000000017
+   },
+   {
+    "task": "headlines",
+    "level": 2,
+    "baseline": "AutoMix_T",
+    "released_ratio": 9.947487062213474,
+    "complete_ratio": 3.727466051853325,
+    "abc_released_cost": 0.08206968000000006,
+    "abc_complete_cost": 0.21901932000000013,
+    "baseline_cost": 0.8163870800000005
+   },
+   {
+    "task": "headlines",
+    "level": 2,
+    "baseline": "AutoMix_P",
+    "released_ratio": 9.782675160912063,
+    "complete_ratio": 3.6657086689886613,
+    "abc_released_cost": 0.08206968000000006,
+    "abc_complete_cost": 0.21901932000000013,
+    "baseline_cost": 0.8028610200000021
+   },
+   {
+    "task": "headlines",
+    "level": 2,
+    "baseline": "MoT-LLM Cascade",
+    "released_ratio": 2.0406096380539056,
+    "complete_ratio": 0.7646456942702584,
+    "abc_released_cost": 0.08206968000000006,
+    "abc_complete_cost": 0.21901932000000013,
+    "baseline_cost": 0.16747218
+   },
+   {
+    "task": "headlines",
+    "level": 3,
+    "baseline": "FrugalGPT",
+    "released_ratio": 4.706537692549525,
+    "complete_ratio": 1.4137971800574567,
+    "abc_released_cost": 0.15904999999999994,
+    "abc_complete_cost": 0.5294782240049309,
+    "baseline_cost": 0.7485748200000018
+   },
+   {
+    "task": "headlines",
+    "level": 3,
+    "baseline": "AutoMix_T",
+    "released_ratio": 21.052067400188555,
+    "complete_ratio": 6.3238319692800165,
+    "abc_released_cost": 0.15904999999999994,
+    "abc_complete_cost": 0.5294782240049309,
+    "baseline_cost": 3.3483313199999882
+   },
+   {
+    "task": "headlines",
+    "level": 3,
+    "baseline": "AutoMix_P",
+    "released_ratio": 12.252772964476605,
+    "complete_ratio": 3.6806113106208773,
+    "abc_released_cost": 0.15904999999999994,
+    "abc_complete_cost": 0.5294782240049309,
+    "baseline_cost": 1.9488035400000034
+   },
+   {
+    "task": "headlines",
+    "level": 3,
+    "baseline": "MoT-LLM Cascade",
+    "released_ratio": 0.9952802263439171,
+    "complete_ratio": 0.29897229540931175,
+    "abc_released_cost": 0.15904999999999994,
+    "abc_complete_cost": 0.5294782240049309,
+    "baseline_cost": 0.15829931999999997
+   },
+   {
+    "task": "overruling",
+    "level": 2,
+    "baseline": "FrugalGPT",
+    "released_ratio": 3.1036981924084066,
+    "complete_ratio": 0.8214281997672158,
+    "abc_released_cost": 0.09155608,
+    "abc_complete_cost": 0.34593704000000014,
+    "baseline_cost": 0.28416243999999946
+   },
+   {
+    "task": "overruling",
+    "level": 2,
+    "baseline": "AutoMix_T",
+    "released_ratio": 11.438242441135527,
+    "complete_ratio": 3.0272579079707658,
+    "abc_released_cost": 0.09155608,
+    "abc_complete_cost": 0.34593704000000014,
+    "baseline_cost": 1.0472406399999996
+   },
+   {
+    "task": "overruling",
+    "level": 2,
+    "baseline": "AutoMix_P",
+    "released_ratio": 7.158788143834935,
+    "complete_ratio": 1.8946527957804187,
+    "abc_released_cost": 0.09155608,
+    "abc_complete_cost": 0.34593704000000014,
+    "baseline_cost": 0.6554305800000028
+   },
+   {
+    "task": "overruling",
+    "level": 2,
+    "baseline": "MoT-LLM Cascade",
+    "released_ratio": 2.6179168002824063,
+    "complete_ratio": 0.6928607587091568,
+    "abc_released_cost": 0.09155608,
+    "abc_complete_cost": 0.34593704000000014,
+    "baseline_cost": 0.23968620000000002
+   },
+   {
+    "task": "overruling",
+    "level": 3,
+    "baseline": "FrugalGPT",
+    "released_ratio": 25.859277710988223,
+    "complete_ratio": 2.761945566673219,
+    "abc_released_cost": 0.062384999999999996,
+    "abc_complete_cost": 0.5840922643320402,
+    "baseline_cost": 1.6132310400000003
+   },
+   {
+    "task": "overruling",
+    "level": 3,
+    "baseline": "AutoMix_T",
+    "released_ratio": 15.683636771659884,
+    "complete_ratio": 1.675118366991067,
+    "abc_released_cost": 0.062384999999999996,
+    "abc_complete_cost": 0.5840922643320402,
+    "baseline_cost": 0.9784236800000018
+   },
+   {
+    "task": "overruling",
+    "level": 3,
+    "baseline": "AutoMix_P",
+    "released_ratio": 10.349710026448681,
+    "complete_ratio": 1.1054189542098736,
+    "abc_released_cost": 0.062384999999999996,
+    "abc_complete_cost": 0.5840922643320402,
+    "baseline_cost": 0.645666660000001
+   },
+   {
+    "task": "overruling",
+    "level": 3,
+    "baseline": "MoT-LLM Cascade",
+    "released_ratio": 3.833210867997116,
+    "complete_ratio": 0.4094128181503506,
+    "abc_released_cost": 0.062384999999999996,
+    "abc_complete_cost": 0.5840922643320402,
+    "baseline_cost": 0.2391348600000001
+   }
+  ],
+  "csv_sha256": {
+   "gsm8k": "2fd4e67624b379f11106c2d9ebb9185af705eedf5096a778a1b580a8760e816d",
+   "coqa": "adc0f58e9de4af75f3f01fcfcf3ae894555f402147d6a2041017895b65eaa0c2",
+   "headlines": "90b4aaa7e21107c53d5e961cdc9e2ec560050b0ee4a5ab750792b8e14d36863e",
+   "overruling": "7a29f59e250245b7aa94d22a633fcef610f244062768fae6590eb715718f661c"
+  }
+ },
+ "b2": {
+  "upstream": {
+   "patched": false,
+   "reported_cost": 0.00352,
+   "accuracy": 1.0,
+   "complete_cost": 0.004880000000000001,
+   "tier1_cost": 0.00136,
+   "tier2_cost": 0.00352,
+   "calls": 34,
+   "total_tokens": 10000
+  },
+  "patched": {
+   "patched": true,
+   "reported_cost": 0.00488,
+   "accuracy": 1.0,
+   "complete_cost": 0.004880000000000001,
+   "tier1_cost": 0.00136,
+   "tier2_cost": 0.00352,
+   "calls": 34,
+   "total_tokens": 10000
+  },
+  "zip_vs_list": {
+   "zip": [],
+   "list": [
+    1,
+    2,
+    3
+   ]
+  }
+ }
+}

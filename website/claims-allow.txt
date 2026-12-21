@@ -1,0 +1,9 @@
+# structural numbers on the page that are not measurements
+# publication year of the paper (TMLR 2025)
+2025
+# arXiv identifier of the paper
+2407.02348
+# generation seed ids of the local tier-1 runs (labels, not measurements)
+11
+12
+13

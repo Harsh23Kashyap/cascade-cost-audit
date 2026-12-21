@@ -1,0 +1,136 @@
+{
+ "label": "clean rerun",
+ "scope": "analysis and controls; the 18 generation blocks were not regenerated (see not_rerun)",
+ "environment": "fresh venv from environment/uv.lock (uv sync --frozen --no-cache, Python 3.12) in results/rerun-1/workspace; HF offline, fresh HF_HOME, no bytecode, pytest cache off; inputs copied, producer scripts run unchanged as subprocesses",
+ "commands": [
+  {
+   "cmd": "uv sync --frozen --python 3.12 --no-cache",
+   "cwd": "results/rerun-1/workspace/environment",
+   "exit_code": 0,
+   "seconds": 54.5,
+   "log": "results/rerun-1/logs/uv-sync.log"
+  },
+  {
+   "cmd": "./results/rerun-1/workspace/.venv/bin/python -m pytest -q -p no:cacheprovider tests",
+   "cwd": "results/rerun-1/workspace",
+   "exit_code": 0,
+   "seconds": 121.6,
+   "log": "results/rerun-1/logs/pytest.log"
+  },
+  {
+   "cmd": "./results/rerun-1/workspace/.venv/bin/python scripts/run_baseline.py --part b1b2",
+   "cwd": "results/rerun-1/workspace",
+   "exit_code": 0,
+   "seconds": 4.9,
+   "log": "results/rerun-1/logs/b1b2.log"
+  },
+  {
+   "cmd": "./results/rerun-1/workspace/.venv/bin/python scripts/analyze_extension_a3.py --command clean rerun (AMENDMENT-4)",
+   "cwd": "results/rerun-1/workspace",
+   "exit_code": 0,
+   "seconds": 12.3,
+   "log": "results/rerun-1/logs/analysis.log"
+  },
+  {
+   "cmd": "./results/rerun-1/workspace/.venv/bin/python validate/validate_abc.py --out results/rerun-validation.json",
+   "cwd": "results/rerun-1/workspace",
+   "exit_code": 0,
+   "seconds": 17.3,
+   "log": "results/rerun-1/logs/validator.log"
+  }
+ ],
+ "compared": [
+  "results/extension-a3/analysis.json",
+  "results/baseline/b1b2.json",
+  "results/extension-a3/server_check.json",
+  "results/extension-validation.json#/recomputed/primary_ci95"
+ ],
+ "comparisons": [
+  {
+   "file": "results/extension-a3/analysis.json",
+   "fields_compared": 386,
+   "tolerance": 1e-09,
+   "differences": 0
+  },
+  {
+   "file": "results/baseline/b1b2.json",
+   "fields_compared": 286,
+   "tolerance": 1e-09,
+   "differences": 0
+  },
+  {
+   "file": "results/extension-a3/server_check.json",
+   "fields_compared": 10,
+   "tolerance": 0.0,
+   "differences": 0
+  },
+  {
+   "file": "results/extension-validation.json (validator rerun)",
+   "passed": true,
+   "primary_ci95_identical": true
+  }
+ ],
+ "excluded_fields": [
+  "command",
+  "finished",
+  "launches",
+  "receipts",
+  "sealed_at",
+  "seconds",
+  "started"
+ ],
+ "tolerances": {
+  "results/extension-a3/analysis.json": 1e-09,
+  "results/baseline/b1b2.json": 1e-09,
+  "results/extension-a3/server_check.json": 0.0,
+  "protocol": "analysis rerun from the same blocks: identical output, compared to 1e-9"
+ },
+ "matched": true,
+ "differences": [],
+ "input_sha256": {
+  "results/extension-a1/raw/attempt-1/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl": "37872441fd465dc397eed322f22ef9aa37cdbdea266e591465fe9423d3f6629a",
+  "results/extension-a1/raw/attempt-1/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl": "7e5e64cacca05dec05e3fa1b88c25787862bafa775ceae6d10180a1eabafe18d",
+  "results/extension-a1/raw/attempt-1/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl": "cd7c02c1d8b7db72690a655e0e43f9e72c3ffe1281c2b71be993f74517a0d779",
+  "results/extension-a1/raw/attempt-1/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl": "6faa7175a34fef48f4cb05e736593da86a93d065410f4f8f055eb592a63fd25e",
+  "results/extension-a1/raw/attempt-1/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl": "12f3761e0835c24b11433553a45683300b4b3a918767eed7689c684bc16ee189",
+  "results/extension-a1/raw/attempt-1/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl": "68a74666cab84017e5e4271feb244f525e2bc989658effc3fdcdef32b659b705",
+  "results/extension-a2/raw/attempt-1/headlines__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl": "fc2ae48798a12f57582156760f2d08fcb2d4af1cb7a049da17b5f2beeb13759b",
+  "results/extension-a2/raw/attempt-1/headlines__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl": "73e6462af841b9f544ed7c6e735c92fefd6054f92532ec166d82c024565221a2",
+  "results/extension-a2/raw/attempt-1/headlines__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl": "c318bebc163a91b2ca8b6251a211a9da19d5cd44703c5a7ee6073e3f27f55230",
+  "results/extension-a2/raw/attempt-1/overruling__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl": "ba878e143ef500b17109968da0ae2b4f343a4607e1b9b4bb7fbe1d9958a2eed7",
+  "results/extension-a2/raw/attempt-1/overruling__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl": "4dcf7def2717419fa2ba177940a5669fb44db6c776ee430c854e5e582542696f",
+  "results/extension-a2/raw/attempt-1/overruling__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl": "45b900955d67e221a19d6c649511309049f07fd806186a0d5f244b91021b845b",
+  "results/extension-a2/raw/attempt-1/overruling__gemma-2-9b-it__seed11.jsonl": "5d2e95e1c95479294ea1b392fdd3247589f277467c340cd170ebb19c7517f907",
+  "results/extension-a2/raw/attempt-1/overruling__gemma-2-9b-it__seed12.jsonl": "d48f9e4e76f160c752ad6aaaef3a00876620c34b7dcf8d113db0bea099a11477",
+  "results/extension-a3/raw/attempt-1/headlines__gemma-2-9b-it__seed11.jsonl": "566ced3e0e0b6ce750f8251a6cc5947287fcbaa2491f9b0d5bdf31260d4f1ef0",
+  "results/extension-a3/raw/attempt-1/headlines__gemma-2-9b-it__seed12.jsonl": "c2cd5bb0ab162600b31986de715094f4032807d734c19620833239efaf660faa",
+  "results/extension-a3/raw/attempt-1/headlines__gemma-2-9b-it__seed13.jsonl": "6a53451990910b2959865c12dd84175210f6b808a782cf055a11a55ac05cabe9",
+  "results/extension-a3/raw/attempt-1/overruling__gemma-2-9b-it__seed12.jsonl": "051cb2cfb60afc7c325e03d0e63154e547d900c8ce0c378d5b9de0ced46b92c3",
+  "results/extension-a3/raw/attempt-1/overruling__gemma-2-9b-it__seed13.jsonl": "75feece1b54adca7d9c4471a0f3c6f7cd911fe920ffb80be51398f7272f92c51"
+ },
+ "first_run_receipt_returncodes": {
+  "results/extension-a1/receipts/attempt-1__headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl.receipt.json.gz": 0,
+  "results/extension-a1/receipts/attempt-1__headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl.receipt.json.gz": 0,
+  "results/extension-a1/receipts/attempt-1__headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl.receipt.json.gz": 0,
+  "results/extension-a1/receipts/attempt-1__overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl.receipt.json.gz": 0,
+  "results/extension-a1/receipts/attempt-1__overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl.receipt.json.gz": 0,
+  "results/extension-a1/receipts/attempt-1__overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl.receipt.json.gz": 0,
+  "results/extension-a2/receipts/attempt-1__headlines__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl.receipt.json.gz": 0,
+  "results/extension-a2/receipts/attempt-1__headlines__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl.receipt.json.gz": 0,
+  "results/extension-a2/receipts/attempt-1__headlines__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl.receipt.json.gz": 0,
+  "results/extension-a2/receipts/attempt-1__overruling__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl.receipt.json.gz": 0,
+  "results/extension-a2/receipts/attempt-1__overruling__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl.receipt.json.gz": 0,
+  "results/extension-a2/receipts/attempt-1__overruling__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl.receipt.json.gz": 0,
+  "results/extension-a2/receipts/attempt-1__overruling__gemma-2-9b-it__seed11.jsonl.receipt.json.gz": 0,
+  "results/extension-a3/receipts/attempt-1__headlines__gemma-2-9b-it__seed11.jsonl.receipt.json.gz": 0,
+  "results/extension-a3/receipts/attempt-1__headlines__gemma-2-9b-it__seed12.jsonl.receipt.json.gz": 0,
+  "results/extension-a3/receipts/attempt-1__headlines__gemma-2-9b-it__seed13.jsonl.receipt.json.gz": 0,
+  "results/extension-a3/receipts/attempt-1__overruling__gemma-2-9b-it__seed12.jsonl.receipt.json.gz": 0,
+  "results/extension-a3/receipts/attempt-1__overruling__gemma-2-9b-it__seed13.jsonl.receipt.json.gz": 0
+ },
+ "not_rerun": {
+  "what": "clean rerun of all 18 tier-1 generation blocks (protocol tolerance: per-block answer agreement at least 0.98, primary interval endpoints within 0.05)",
+  "why": "about 7 to 9 hours of shared-server time at the measured 1.4 to 6.4 s per call, and Llama 3 8B and Llama 3.1 8B must be pulled again (about 4.9 GB each) with 12 GiB free, under the 12 GB disk floor",
+  "prior_descriptive_evidence": "results/extension-a3/server_check.json: two separate Gemma 2 9B processes gave identical text on 795 of 795 OVERRULING seed 12 rows"
+ }
+}

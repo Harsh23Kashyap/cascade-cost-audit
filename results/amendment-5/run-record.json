@@ -1,0 +1,14 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && PRT_HEAVY_GB=2 python3 -m prt heavy -- /usr/bin/env -i HOME=~ PATH=/usr/bin:/bin HF_HUB_OFFLINE=1 ./.venv/bin/python ./scripts/dominance_a5.py --driver",
+ "started": "2026-12-14T04:08:57+05:30",
+ "finished": "2026-12-14T04:09:01+05:30",
+ "exit_code": 0,
+ "outputs": [
+  "results/amendment-5/dominance.json"
+ ],
+ "receipts": 1,
+ "seal_checked": true,
+ "amendment": "AMENDMENT-5.md",
+ "seconds": 3.308
+}

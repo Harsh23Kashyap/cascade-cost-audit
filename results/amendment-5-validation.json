@@ -1,0 +1,4390 @@
+{
+ "validator": "validate/validate_a5.py",
+ "label": "second implementation of AMENDMENT-5",
+ "amendment": "AMENDMENT-5.md",
+ "inputs": {
+  "results/extension-a2/raw/attempt-1/overruling__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl": "ba878e143ef500b17109968da0ae2b4f343a4607e1b9b4bb7fbe1d9958a2eed7",
+  "results/extension-a2/raw/attempt-1/overruling__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl": "4dcf7def2717419fa2ba177940a5669fb44db6c776ee430c854e5e582542696f",
+  "results/extension-a2/raw/attempt-1/overruling__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl": "45b900955d67e221a19d6c649511309049f07fd806186a0d5f244b91021b845b",
+  "results/extension-a1/raw/attempt-1/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl": "6faa7175a34fef48f4cb05e736593da86a93d065410f4f8f055eb592a63fd25e",
+  "results/extension-a1/raw/attempt-1/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl": "12f3761e0835c24b11433553a45683300b4b3a918767eed7689c684bc16ee189",
+  "results/extension-a1/raw/attempt-1/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl": "68a74666cab84017e5e4271feb244f525e2bc989658effc3fdcdef32b659b705",
+  "results/extension-a2/raw/attempt-1/overruling__gemma-2-9b-it__seed11.jsonl": "5d2e95e1c95479294ea1b392fdd3247589f277467c340cd170ebb19c7517f907",
+  "results/extension-a3/raw/attempt-1/overruling__gemma-2-9b-it__seed12.jsonl": "051cb2cfb60afc7c325e03d0e63154e547d900c8ce0c378d5b9de0ced46b92c3",
+  "results/extension-a3/raw/attempt-1/overruling__gemma-2-9b-it__seed13.jsonl": "75feece1b54adca7d9c4471a0f3c6f7cd911fe920ffb80be51398f7272f92c51",
+  "results/extension-a2/raw/attempt-1/headlines__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl": "fc2ae48798a12f57582156760f2d08fcb2d4af1cb7a049da17b5f2beeb13759b",
+  "results/extension-a2/raw/attempt-1/headlines__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl": "73e6462af841b9f544ed7c6e735c92fefd6054f92532ec166d82c024565221a2",
+  "results/extension-a2/raw/attempt-1/headlines__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl": "c318bebc163a91b2ca8b6251a211a9da19d5cd44703c5a7ee6073e3f27f55230",
+  "results/extension-a1/raw/attempt-1/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl": "37872441fd465dc397eed322f22ef9aa37cdbdea266e591465fe9423d3f6629a",
+  "results/extension-a1/raw/attempt-1/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl": "7e5e64cacca05dec05e3fa1b88c25787862bafa775ceae6d10180a1eabafe18d",
+  "results/extension-a1/raw/attempt-1/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl": "cd7c02c1d8b7db72690a655e0e43f9e72c3ffe1281c2b71be993f74517a0d779",
+  "results/extension-a3/raw/attempt-1/headlines__gemma-2-9b-it__seed11.jsonl": "566ced3e0e0b6ce750f8251a6cc5947287fcbaa2491f9b0d5bdf31260d4f1ef0",
+  "results/extension-a3/raw/attempt-1/headlines__gemma-2-9b-it__seed12.jsonl": "c2cd5bb0ab162600b31986de715094f4032807d734c19620833239efaf660faa",
+  "results/extension-a3/raw/attempt-1/headlines__gemma-2-9b-it__seed13.jsonl": "6a53451990910b2959865c12dd84175210f6b808a782cf055a11a55ac05cabe9",
+  "results/amendment-5/dominance.json": "797ffe6736b31e844f5a031ed5092a679d1371e025235fb869547154ae7689d2",
+  "results/extension-a3/analysis.json": "7ee3eb09908391ec24be082202109553a0155af4fd09743ab97ee540af08c999",
+  "../../cache/src/stevenkolawole__Agreement-Based-Cascading/results/single_models_gsm8k.csv": "2fd4e67624b379f11106c2d9ebb9185af705eedf5096a778a1b580a8760e816d",
+  "../../cache/src/stevenkolawole__Agreement-Based-Cascading/results/single_models_coqa.csv": "adc0f58e9de4af75f3f01fcfcf3ae894555f402147d6a2041017895b65eaa0c2",
+  "../../cache/src/stevenkolawole__Agreement-Based-Cascading/results/single_models_headlines.csv": "90b4aaa7e21107c53d5e961cdc9e2ec560050b0ee4a5ab750792b8e14d36863e",
+  "../../cache/src/stevenkolawole__Agreement-Based-Cascading/results/single_models_overruling.csv": "7a29f59e250245b7aa94d22a633fcef610f244062768fae6590eb715718f661c"
+ },
+ "tolerances": {
+  "deterministic values": 1e-09,
+  "bootstrap interval ends": "AMENDMENT-4 rule: 10% of the reported width plus 1e-4 x point",
+  "counts and lists": "exact"
+ },
+ "passed": true,
+ "n_checks": 793,
+ "n_checks_ok": 793,
+ "checks": [
+  {
+   "name": "released csv sha256 results/single_models_gsm8k.csv",
+   "ok": true,
+   "detail": "2fd4e67624b379f1"
+  },
+  {
+   "name": "released csv sha256 results/single_models_coqa.csv",
+   "ok": true,
+   "detail": "adc0f58e9de4af75"
+  },
+  {
+   "name": "released csv sha256 results/single_models_headlines.csv",
+   "ok": true,
+   "detail": "90b4aaa7e21107c5"
+  },
+  {
+   "name": "released csv sha256 results/single_models_overruling.csv",
+   "ok": true,
+   "detail": "7a29f59e250245b7"
+  },
+  {
+   "name": "dataset sha256 overruling.csv",
+   "ok": true,
+   "detail": "17a083b8375d7a80"
+  },
+  {
+   "name": "dataset sha256 headlines-test.parquet",
+   "ok": true,
+   "detail": "bd12846a29dcd91c"
+  },
+  {
+   "name": "seal intact results/freeze.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "seal intact results/freeze-amendment-1.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "seal intact results/freeze-amendment-2.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "seal intact results/freeze-amendment-3.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "seal intact results/freeze-amendment-4.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "seal intact results/freeze-amendment-5.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "seal intact results/freeze-amendment-6.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "OVERRULING source rows 2,400 and test split 960",
+   "ok": true,
+   "detail": "2400"
+  },
+  {
+   "name": "released csv gsm8k: 7 singles, 4 baselines and ABC at 2 and 3 levels present",
+   "ok": true,
+   "detail": "['AutoMix_P 2-level', 'AutoMix_P 3-level', 'AutoMix_T 2-level', 'AutoMix_T 3-level', 'CoE 2-level', 'CoE 3-level', 'FrugalGPT 2-level', 'FrugalGPT 3-level', 'Meta-Llama-3-8B-Instruct-Lite', 'Meta-Llama-3.1-405B-Instruct-Turbo', 'Meta-Llama-3.1-70B-Instruct-Turbo', 'Meta-Llama-3.1-8B-Instruct-Turbo', 'MoT-LLM Cascade 2-level', 'MoT-LLM Cascade 3-level', 'Qwen2-72B-Instruct', 'gemma-2-27b-it', 'gemm"
+  },
+  {
+   "name": "released csv coqa: 7 singles, 4 baselines and ABC at 2 and 3 levels present",
+   "ok": true,
+   "detail": "['AutoMix_P 2-level', 'AutoMix_P 3-level', 'AutoMix_T 2-level', 'AutoMix_T 3-level', 'CoE 2-level', 'CoE 3-level', 'FrugalGPT 2-level', 'FrugalGPT 3-level', 'Meta-Llama-3-8B-Instruct-Lite', 'Meta-Llama-3.1-405B-Instruct-Turbo', 'Meta-Llama-3.1-70B-Instruct-Turbo', 'Meta-Llama-3.1-8B-Instruct-Turbo', 'MoT-LLM Cascade 2-level', 'MoT-LLM Cascade 3-level', 'Qwen2-72B-Instruct', 'gemma-2-27b-it', 'gemm"
+  },
+  {
+   "name": "released csv headlines: 7 singles, 4 baselines and ABC at 2 and 3 levels present",
+   "ok": true,
+   "detail": "['AutoMix_P 2-level', 'AutoMix_P 3-level', 'AutoMix_T 2-level', 'AutoMix_T 3-level', 'CoE 2-level', 'CoE 3-level', 'FrugalGPT 2-level', 'FrugalGPT 3-level', 'Meta-Llama-3-8B-Instruct-Lite', 'Meta-Llama-3.1-405B-Instruct-Turbo', 'Meta-Llama-3.1-70B-Instruct-Turbo', 'Meta-Llama-3.1-8B-Instruct-Turbo', 'MoT-LLM Cascade 2-level', 'MoT-LLM Cascade 3-level', 'Qwen2-72B-Instruct', 'gemma-2-27b-it', 'gemm"
+  },
+  {
+   "name": "released csv overruling: 7 singles, 4 baselines and ABC at 2 and 3 levels present",
+   "ok": true,
+   "detail": "['AutoMix_P 2-level', 'AutoMix_P 3-level', 'AutoMix_T 2-level', 'AutoMix_T 3-level', 'CoE 2-level', 'CoE 3-level', 'FrugalGPT 2-level', 'FrugalGPT 3-level', 'Meta-Llama-3-8B-Instruct-Lite', 'Meta-Llama-3.1-405B-Instruct-Turbo', 'Meta-Llama-3.1-70B-Instruct-Turbo', 'Meta-Llama-3.1-8B-Instruct-Turbo', 'MoT-LLM Cascade 2-level', 'MoT-LLM Cascade 3-level', 'Qwen2-72B-Instruct', 'gemma-2-27b-it', 'gemm"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling: prompt sha256 identical across seeds per model and row",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines: prompt sha256 identical across seeds per model and row",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "dominance.json lists the blocks the validator found",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dominance: 8 ABC configurations in task and depth order",
+   "ok": true,
+   "detail": "[('gsm8k', 2), ('gsm8k', 3), ('coqa', 2), ('coqa', 3), ('headlines', 2), ('headlines', 3), ('overruling', 2), ('overruling', 3)]"
+  },
+  {
+   "name": "dominance gsm8k 2-level: ABC accuracy",
+   "ok": true,
+   "detail": "recomputed 0.931 reported 0.931 tol 1e-09"
+  },
+  {
+   "name": "dominance gsm8k 2-level: ABC cost released",
+   "ok": true,
+   "detail": "recomputed 0.31298080000000017 reported 0.31298080000000017 tol 1e-09"
+  },
+  {
+   "name": "dominance gsm8k 2-level: dominated_by released",
+   "ok": true,
+   "detail": "recomputed [] reported []"
+  },
+  {
+   "name": "dominance gsm8k 2-level: dominated flag released",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "dominance gsm8k 2-level: ABC cost complete",
+   "ok": true,
+   "detail": "recomputed 0.7892382200000004 reported 0.7892382200000004 tol 1e-09"
+  },
+  {
+   "name": "dominance gsm8k 2-level: dominated_by complete",
+   "ok": true,
+   "detail": "recomputed ['Meta-Llama-3.1-70B-Instruct-Turbo'] reported ['Meta-Llama-3.1-70B-Instruct-Turbo']"
+  },
+  {
+   "name": "dominance gsm8k 2-level: complete dominator Meta-Llama-3.1-70B-Instruct-Turbo values",
+   "ok": true,
+   "detail": "recomputed {'cost': 0.68691216, 'accuracy': 0.933, 'cost_saving': 0.10232606000000044, 'accuracy_gain': 0.0020000000000000018} reported {'config': 'Meta-Llama-3.1-70B-Instruct-Turbo', 'cost': 0.68691216, 'accuracy': 0.933, 'cost_saving': 0.10232606000000044, 'accuracy_gain': 0.0020000000000000018}"
+  },
+  {
+   "name": "dominance gsm8k 2-level: dominated flag complete",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "dominance gsm8k 2-level: ABC cost cheapest_complete",
+   "ok": true,
+   "detail": "recomputed 0.6463609940000004 reported 0.6463609940000004 tol 1e-09"
+  },
+  {
+   "name": "dominance gsm8k 2-level: dominated_by cheapest_complete",
+   "ok": true,
+   "detail": "recomputed [] reported []"
+  },
+  {
+   "name": "dominance gsm8k 2-level: dominated flag cheapest_complete",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "dominance gsm8k 2-level: robust flag",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "dominance gsm8k 2-level: dominates (complete price)",
+   "ok": true,
+   "detail": "['AutoMix_P 2-level', 'AutoMix_P 3-level', 'MoT-LLM Cascade 3-level'] vs ['AutoMix_P 2-level', 'AutoMix_P 3-level', 'MoT-LLM Cascade 3-level']"
+  },
+  {
+   "name": "dominance gsm8k 3-level: ABC accuracy",
+   "ok": true,
+   "detail": "recomputed 0.949 reported 0.949 tol 1e-09"
+  },
+  {
+   "name": "dominance gsm8k 3-level: ABC cost released",
+   "ok": true,
+   "detail": "recomputed 0.6111850000000002 reported 0.6111850000000002 tol 1e-09"
+  },
+  {
+   "name": "dominance gsm8k 3-level: dominated_by released",
+   "ok": true,
+   "detail": "recomputed [] reported []"
+  },
+  {
+   "name": "dominance gsm8k 3-level: dominated flag released",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "dominance gsm8k 3-level: ABC cost complete",
+   "ok": true,
+   "detail": "recomputed 2.0646915428437254 reported 2.0646915428437254 tol 1e-09"
+  },
+  {
+   "name": "dominance gsm8k 3-level: dominated_by complete",
+   "ok": true,
+   "detail": "recomputed [] reported []"
+  },
+  {
+   "name": "dominance gsm8k 3-level: dominated flag complete",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "dominance gsm8k 3-level: ABC cost cheapest_complete",
+   "ok": true,
+   "detail": "recomputed 0.9445651940000004 reported 0.9445651940000004 tol 1e-09"
+  },
+  {
+   "name": "dominance gsm8k 3-level: dominated_by cheapest_complete",
+   "ok": true,
+   "detail": "recomputed [] reported []"
+  },
+  {
+   "name": "dominance gsm8k 3-level: dominated flag cheapest_complete",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "dominance gsm8k 3-level: robust flag",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "dominance gsm8k 3-level: dominates (complete price)",
+   "ok": true,
+   "detail": "['AutoMix_P 3-level', 'AutoMix_T 3-level', 'FrugalGPT 3-level', 'Meta-Llama-3.1-405B-Instruct-Turbo'] vs ['Meta-Llama-3.1-405B-Instruct-Turbo', 'FrugalGPT 3-level', 'AutoMix_T 3-level', 'AutoMix_P 3-level']"
+  },
+  {
+   "name": "dominance coqa 2-level: ABC accuracy",
+   "ok": true,
+   "detail": "recomputed 0.5120090110009465 reported 0.5120090110009465 tol 1e-09"
+  },
+  {
+   "name": "dominance coqa 2-level: ABC cost released",
+   "ok": true,
+   "detail": "recomputed 0.3057454399999999 reported 0.3057454399999999 tol 1e-09"
+  },
+  {
+   "name": "dominance coqa 2-level: dominated_by released",
+   "ok": true,
+   "detail": "recomputed [] reported []"
+  },
+  {
+   "name": "dominance coqa 2-level: dominated flag released",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "dominance coqa 2-level: ABC cost complete",
+   "ok": true,
+   "detail": "recomputed 0.8216736599999999 reported 0.8216736599999999 tol 1e-09"
+  },
+  {
+   "name": "dominance coqa 2-level: dominated_by complete",
+   "ok": true,
+   "detail": "recomputed ['gemma-2-27b-it'] reported ['gemma-2-27b-it']"
+  },
+  {
+   "name": "dominance coqa 2-level: complete dominator gemma-2-27b-it values",
+   "ok": true,
+   "detail": "recomputed {'cost': 0.7158096, 'accuracy': 0.5427801070515197, 'cost_saving': 0.10586405999999982, 'accuracy_gain': 0.030771096050573155} reported {'config': 'gemma-2-27b-it', 'cost': 0.7158096, 'accuracy': 0.5427801070515197, 'cost_saving': 0.10586405999999982, 'accuracy_gain': 0.030771096050573155}"
+  },
+  {
+   "name": "dominance coqa 2-level: dominated flag complete",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "dominance coqa 2-level: ABC cost cheapest_complete",
+   "ok": true,
+   "detail": "recomputed 0.6668951939999999 reported 0.6668951939999999 tol 1e-09"
+  },
+  {
+   "name": "dominance coqa 2-level: dominated_by cheapest_complete",
+   "ok": true,
+   "detail": "recomputed [] reported []"
+  },
+  {
+   "name": "dominance coqa 2-level: dominated flag cheapest_complete",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "dominance coqa 2-level: robust flag",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "dominance coqa 2-level: dominates (complete price)",
+   "ok": true,
+   "detail": "['AutoMix_T 2-level', 'FrugalGPT 3-level', 'Meta-Llama-3.1-405B-Instruct-Turbo', 'MoT-LLM Cascade 3-level'] vs ['Meta-Llama-3.1-405B-Instruct-Turbo', 'AutoMix_T 2-level', 'FrugalGPT 3-level', 'MoT-LLM Cascade 3-level']"
+  },
+  {
+   "name": "dominance coqa 3-level: ABC accuracy",
+   "ok": true,
+   "detail": "recomputed 0.5206724982939388 reported 0.5206724982939388 tol 1e-09"
+  },
+  {
+   "name": "dominance coqa 3-level: ABC cost released",
+   "ok": true,
+   "detail": "recomputed 0.9886399999999999 reported 0.9886399999999999 tol 1e-09"
+  },
+  {
+   "name": "dominance coqa 3-level: dominated_by released",
+   "ok": true,
+   "detail": "recomputed ['gemma-2-27b-it'] reported ['gemma-2-27b-it']"
+  },
+  {
+   "name": "dominance coqa 3-level: released dominator gemma-2-27b-it values",
+   "ok": true,
+   "detail": "recomputed {'cost': 0.7158096, 'accuracy': 0.5427801070515197, 'cost_saving': 0.2728303999999998, 'accuracy_gain': 0.022107608757580888} reported {'config': 'gemma-2-27b-it', 'cost': 0.7158096, 'accuracy': 0.5427801070515197, 'cost_saving': 0.2728303999999998, 'accuracy_gain': 0.022107608757580888}"
+  },
+  {
+   "name": "dominance coqa 3-level: dominated flag released",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "dominance coqa 3-level: ABC cost complete",
+   "ok": true,
+   "detail": "recomputed 2.4013551109764086 reported 2.4013551109764086 tol 1e-09"
+  },
+  {
+   "name": "dominance coqa 3-level: dominated_by complete",
+   "ok": true,
+   "detail": "recomputed ['AutoMix_P 3-level', 'gemma-2-27b-it'] reported ['AutoMix_P 3-level', 'gemma-2-27b-it']"
+  },
+  {
+   "name": "dominance coqa 3-level: complete dominator gemma-2-27b-it values",
+   "ok": true,
+   "detail": "recomputed {'cost': 0.7158096, 'accuracy': 0.5427801070515197, 'cost_saving': 1.6855455109764086, 'accuracy_gain': 0.022107608757580888} reported {'config': 'gemma-2-27b-it', 'cost': 0.7158096, 'accuracy': 0.5427801070515197, 'cost_saving': 1.6855455109764086, 'accuracy_gain': 0.022107608757580888}"
+  },
+  {
+   "name": "dominance coqa 3-level: complete dominator AutoMix_P 3-level values",
+   "ok": true,
+   "detail": "recomputed {'cost': 1.9400640200000001, 'accuracy': 0.5207257796902561, 'cost_saving': 0.4612910909764085, 'accuracy_gain': 5.328139631732842e-05} reported {'config': 'AutoMix_P 3-level', 'cost': 1.9400640200000001, 'accuracy': 0.5207257796902561, 'cost_saving': 0.4612910909764085, 'accuracy_gain': 5.328139631732842e-05}"
+  },
+  {
+   "name": "dominance coqa 3-level: dominated flag complete",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "dominance coqa 3-level: ABC cost cheapest_complete",
+   "ok": true,
+   "detail": "recomputed 1.3497897539999997 reported 1.3497897539999997 tol 1e-09"
+  },
+  {
+   "name": "dominance coqa 3-level: dominated_by cheapest_complete",
+   "ok": true,
+   "detail": "recomputed ['gemma-2-27b-it'] reported ['gemma-2-27b-it']"
+  },
+  {
+   "name": "dominance coqa 3-level: cheapest_complete dominator gemma-2-27b-it values",
+   "ok": true,
+   "detail": "recomputed {'cost': 0.7158096, 'accuracy': 0.5427801070515197, 'cost_saving': 0.6339801539999996, 'accuracy_gain': 0.022107608757580888} reported {'config': 'gemma-2-27b-it', 'cost': 0.7158096, 'accuracy': 0.5427801070515197, 'cost_saving': 0.6339801539999996, 'accuracy_gain': 0.022107608757580888}"
+  },
+  {
+   "name": "dominance coqa 3-level: dominated flag cheapest_complete",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "dominance coqa 3-level: robust flag",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "dominance coqa 3-level: dominates (complete price)",
+   "ok": true,
+   "detail": "['FrugalGPT 3-level', 'Meta-Llama-3.1-405B-Instruct-Turbo'] vs ['Meta-Llama-3.1-405B-Instruct-Turbo', 'FrugalGPT 3-level']"
+  },
+  {
+   "name": "dominance headlines 2-level: ABC accuracy",
+   "ok": true,
+   "detail": "recomputed 0.618 reported 0.618 tol 1e-09"
+  },
+  {
+   "name": "dominance headlines 2-level: ABC cost released",
+   "ok": true,
+   "detail": "recomputed 0.08206968000000006 reported 0.08206968000000006 tol 1e-09"
+  },
+  {
+   "name": "dominance headlines 2-level: dominated_by released",
+   "ok": true,
+   "detail": "recomputed [] reported []"
+  },
+  {
+   "name": "dominance headlines 2-level: dominated flag released",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "dominance headlines 2-level: ABC cost complete",
+   "ok": true,
+   "detail": "recomputed 0.21901932000000013 reported 0.21901932000000013 tol 1e-09"
+  },
+  {
+   "name": "dominance headlines 2-level: dominated_by complete",
+   "ok": true,
+   "detail": "recomputed ['Meta-Llama-3.1-70B-Instruct-Turbo', 'Qwen2-72B-Instruct', 'gemma-2-27b-it'] reported ['Meta-Llama-3.1-70B-Instruct-Turbo', 'Qwen2-72B-Instruct', 'gemma-2-27b-it']"
+  },
+  {
+   "name": "dominance headlines 2-level: complete dominator Qwen2-72B-Instruct values",
+   "ok": true,
+   "detail": "recomputed {'cost': 0.20748959999999997, 'accuracy': 0.636, 'cost_saving': 0.01152972000000016, 'accuracy_gain': 0.018000000000000016} reported {'config': 'Qwen2-72B-Instruct', 'cost': 0.20748959999999997, 'accuracy': 0.636, 'cost_saving': 0.01152972000000016, 'accuracy_gain': 0.018000000000000016}"
+  },
+  {
+   "name": "dominance headlines 2-level: complete dominator gemma-2-27b-it values",
+   "ok": true,
+   "detail": "recomputed {'cost': 0.1902232, 'accuracy': 0.624, 'cost_saving': 0.02879612000000012, 'accuracy_gain': 0.006000000000000005} reported {'config': 'gemma-2-27b-it', 'cost': 0.1902232, 'accuracy': 0.624, 'cost_saving': 0.02879612000000012, 'accuracy_gain': 0.006000000000000005}"
+  },
+  {
+   "name": "dominance headlines 2-level: complete dominator Meta-Llama-3.1-70B-Instruct-Turbo values",
+   "ok": true,
+   "detail": "recomputed {'cost': 0.21557624000000045, 'accuracy': 0.629, 'cost_saving': 0.003443079999999682, 'accuracy_gain': 0.01100000000000001} reported {'config': 'Meta-Llama-3.1-70B-Instruct-Turbo', 'cost': 0.21557624000000045, 'accuracy': 0.629, 'cost_saving': 0.003443079999999682, 'accuracy_gain': 0.01100000000000001}"
+  },
+  {
+   "name": "dominance headlines 2-level: dominated flag complete",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "dominance headlines 2-level: ABC cost cheapest_complete",
+   "ok": true,
+   "detail": "recomputed 0.1779344280000001 reported 0.1779344280000001 tol 1e-09"
+  },
+  {
+   "name": "dominance headlines 2-level: dominated_by cheapest_complete",
+   "ok": true,
+   "detail": "recomputed [] reported []"
+  },
+  {
+   "name": "dominance headlines 2-level: dominated flag cheapest_complete",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "dominance headlines 2-level: robust flag",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "dominance headlines 2-level: dominates (complete price)",
+   "ok": true,
+   "detail": "['AutoMix_P 2-level', 'AutoMix_P 3-level', 'AutoMix_T 3-level'] vs ['AutoMix_P 2-level', 'AutoMix_T 3-level', 'AutoMix_P 3-level']"
+  },
+  {
+   "name": "dominance headlines 3-level: ABC accuracy",
+   "ok": true,
+   "detail": "recomputed 0.628 reported 0.628 tol 1e-09"
+  },
+  {
+   "name": "dominance headlines 3-level: ABC cost released",
+   "ok": true,
+   "detail": "recomputed 0.15904999999999994 reported 0.15904999999999994 tol 1e-09"
+  },
+  {
+   "name": "dominance headlines 3-level: dominated_by released",
+   "ok": true,
+   "detail": "recomputed [] reported []"
+  },
+  {
+   "name": "dominance headlines 3-level: dominated flag released",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "dominance headlines 3-level: ABC cost complete",
+   "ok": true,
+   "detail": "recomputed 0.5294782240049309 reported 0.5294782240049309 tol 1e-09"
+  },
+  {
+   "name": "dominance headlines 3-level: dominated_by complete",
+   "ok": true,
+   "detail": "recomputed ['Meta-Llama-3.1-70B-Instruct-Turbo', 'Qwen2-72B-Instruct'] reported ['Meta-Llama-3.1-70B-Instruct-Turbo', 'Qwen2-72B-Instruct']"
+  },
+  {
+   "name": "dominance headlines 3-level: complete dominator Qwen2-72B-Instruct values",
+   "ok": true,
+   "detail": "recomputed {'cost': 0.20748959999999997, 'accuracy': 0.636, 'cost_saving': 0.321988624004931, 'accuracy_gain': 0.008000000000000007} reported {'config': 'Qwen2-72B-Instruct', 'cost': 0.20748959999999997, 'accuracy': 0.636, 'cost_saving': 0.321988624004931, 'accuracy_gain': 0.008000000000000007}"
+  },
+  {
+   "name": "dominance headlines 3-level: complete dominator Meta-Llama-3.1-70B-Instruct-Turbo values",
+   "ok": true,
+   "detail": "recomputed {'cost': 0.21557624000000045, 'accuracy': 0.629, 'cost_saving': 0.3139019840049305, 'accuracy_gain': 0.0010000000000000009} reported {'config': 'Meta-Llama-3.1-70B-Instruct-Turbo', 'cost': 0.21557624000000045, 'accuracy': 0.629, 'cost_saving': 0.3139019840049305, 'accuracy_gain': 0.0010000000000000009}"
+  },
+  {
+   "name": "dominance headlines 3-level: dominated flag complete",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "dominance headlines 3-level: ABC cost cheapest_complete",
+   "ok": true,
+   "detail": "recomputed 0.25491474799999997 reported 0.25491474799999997 tol 1e-09"
+  },
+  {
+   "name": "dominance headlines 3-level: dominated_by cheapest_complete",
+   "ok": true,
+   "detail": "recomputed ['Meta-Llama-3.1-70B-Instruct-Turbo', 'Qwen2-72B-Instruct'] reported ['Meta-Llama-3.1-70B-Instruct-Turbo', 'Qwen2-72B-Instruct']"
+  },
+  {
+   "name": "dominance headlines 3-level: cheapest_complete dominator Qwen2-72B-Instruct values",
+   "ok": true,
+   "detail": "recomputed {'cost': 0.20748959999999997, 'accuracy': 0.636, 'cost_saving': 0.047425148, 'accuracy_gain': 0.008000000000000007} reported {'config': 'Qwen2-72B-Instruct', 'cost': 0.20748959999999997, 'accuracy': 0.636, 'cost_saving': 0.047425148, 'accuracy_gain': 0.008000000000000007}"
+  },
+  {
+   "name": "dominance headlines 3-level: cheapest_complete dominator Meta-Llama-3.1-70B-Instruct-Turbo values",
+   "ok": true,
+   "detail": "recomputed {'cost': 0.21557624000000045, 'accuracy': 0.629, 'cost_saving': 0.03933850799999952, 'accuracy_gain': 0.0010000000000000009} reported {'config': 'Meta-Llama-3.1-70B-Instruct-Turbo', 'cost': 0.21557624000000045, 'accuracy': 0.629, 'cost_saving': 0.03933850799999952, 'accuracy_gain': 0.0010000000000000009}"
+  },
+  {
+   "name": "dominance headlines 3-level: dominated flag cheapest_complete",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "dominance headlines 3-level: robust flag",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "dominance headlines 3-level: dominates (complete price)",
+   "ok": true,
+   "detail": "['AutoMix_P 2-level', 'AutoMix_P 3-level', 'AutoMix_T 2-level', 'AutoMix_T 3-level', 'Meta-Llama-3.1-405B-Instruct-Turbo'] vs ['Meta-Llama-3.1-405B-Instruct-Turbo', 'AutoMix_T 2-level', 'AutoMix_P 2-level', 'AutoMix_T 3-level', 'AutoMix_P 3-level']"
+  },
+  {
+   "name": "dominance overruling 2-level: ABC accuracy",
+   "ok": true,
+   "detail": "recomputed 0.9489583333333333 reported 0.9489583333333333 tol 1e-09"
+  },
+  {
+   "name": "dominance overruling 2-level: ABC cost released",
+   "ok": true,
+   "detail": "recomputed 0.09155608 reported 0.09155608 tol 1e-09"
+  },
+  {
+   "name": "dominance overruling 2-level: dominated_by released",
+   "ok": true,
+   "detail": "recomputed ['ABC 3-level'] reported ['ABC 3-level']"
+  },
+  {
+   "name": "dominance overruling 2-level: released dominator ABC 3-level values",
+   "ok": true,
+   "detail": "recomputed {'cost': 0.062384999999999996, 'accuracy': 0.9604166666666667, 'cost_saving': 0.029171080000000002, 'accuracy_gain': 0.011458333333333348} reported {'config': 'ABC 3-level', 'cost': 0.062384999999999996, 'accuracy': 0.9604166666666667, 'cost_saving': 0.029171080000000002, 'accuracy_gain': 0.011458333333333348}"
+  },
+  {
+   "name": "dominance overruling 2-level: dominated flag released",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "dominance overruling 2-level: ABC cost complete",
+   "ok": true,
+   "detail": "recomputed 0.34593704000000014 reported 0.34593704000000014 tol 1e-09"
+  },
+  {
+   "name": "dominance overruling 2-level: dominated_by complete",
+   "ok": true,
+   "detail": "recomputed [] reported []"
+  },
+  {
+   "name": "dominance overruling 2-level: dominated flag complete",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "dominance overruling 2-level: ABC cost cheapest_complete",
+   "ok": true,
+   "detail": "recomputed 0.2696227520000001 reported 0.2696227520000001 tol 1e-09"
+  },
+  {
+   "name": "dominance overruling 2-level: dominated_by cheapest_complete",
+   "ok": true,
+   "detail": "recomputed ['ABC 3-level'] reported ['ABC 3-level']"
+  },
+  {
+   "name": "dominance overruling 2-level: cheapest_complete dominator ABC 3-level values",
+   "ok": true,
+   "detail": "recomputed {'cost': 0.2404516720000001, 'accuracy': 0.9604166666666667, 'cost_saving': 0.029171079999999988, 'accuracy_gain': 0.011458333333333348} reported {'config': 'ABC 3-level', 'cost': 0.2404516720000001, 'accuracy': 0.9604166666666667, 'cost_saving': 0.029171079999999988, 'accuracy_gain': 0.011458333333333348}"
+  },
+  {
+   "name": "dominance overruling 2-level: dominated flag cheapest_complete",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "dominance overruling 2-level: robust flag",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "dominance overruling 2-level: dominates (complete price)",
+   "ok": true,
+   "detail": "['AutoMix_P 2-level', 'AutoMix_P 3-level', 'AutoMix_T 3-level', 'Meta-Llama-3.1-70B-Instruct-Turbo'] vs ['Meta-Llama-3.1-70B-Instruct-Turbo', 'AutoMix_P 2-level', 'AutoMix_T 3-level', 'AutoMix_P 3-level']"
+  },
+  {
+   "name": "dominance overruling 3-level: ABC accuracy",
+   "ok": true,
+   "detail": "recomputed 0.9604166666666667 reported 0.9604166666666667 tol 1e-09"
+  },
+  {
+   "name": "dominance overruling 3-level: ABC cost released",
+   "ok": true,
+   "detail": "recomputed 0.062384999999999996 reported 0.062384999999999996 tol 1e-09"
+  },
+  {
+   "name": "dominance overruling 3-level: dominated_by released",
+   "ok": true,
+   "detail": "recomputed [] reported []"
+  },
+  {
+   "name": "dominance overruling 3-level: dominated flag released",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "dominance overruling 3-level: ABC cost complete",
+   "ok": true,
+   "detail": "recomputed 0.5840922643320402 reported 0.5840922643320402 tol 1e-09"
+  },
+  {
+   "name": "dominance overruling 3-level: dominated_by complete",
+   "ok": true,
+   "detail": "recomputed ['Qwen2-72B-Instruct'] reported ['Qwen2-72B-Instruct']"
+  },
+  {
+   "name": "dominance overruling 3-level: complete dominator Qwen2-72B-Instruct values",
+   "ok": true,
+   "detail": "recomputed {'cost': 0.39528089999999955, 'accuracy': 0.9625, 'cost_saving': 0.18881136433204065, 'accuracy_gain': 0.002083333333333326} reported {'config': 'Qwen2-72B-Instruct', 'cost': 0.39528089999999955, 'accuracy': 0.9625, 'cost_saving': 0.18881136433204065, 'accuracy_gain': 0.002083333333333326}"
+  },
+  {
+   "name": "dominance overruling 3-level: dominated flag complete",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "dominance overruling 3-level: ABC cost cheapest_complete",
+   "ok": true,
+   "detail": "recomputed 0.2404516720000001 reported 0.2404516720000001 tol 1e-09"
+  },
+  {
+   "name": "dominance overruling 3-level: dominated_by cheapest_complete",
+   "ok": true,
+   "detail": "recomputed [] reported []"
+  },
+  {
+   "name": "dominance overruling 3-level: dominated flag cheapest_complete",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "dominance overruling 3-level: robust flag",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "dominance overruling 3-level: dominates (complete price)",
+   "ok": true,
+   "detail": "['AutoMix_P 2-level', 'AutoMix_P 3-level', 'AutoMix_T 2-level', 'AutoMix_T 3-level', 'Meta-Llama-3.1-405B-Instruct-Turbo'] vs ['Meta-Llama-3.1-405B-Instruct-Turbo', 'AutoMix_T 2-level', 'AutoMix_P 2-level', 'AutoMix_T 3-level', 'AutoMix_P 3-level']"
+  },
+  {
+   "name": "pareto gsm8k released",
+   "ok": true,
+   "detail": "recomputed ['ABC 2-level', 'ABC 3-level', 'Meta-Llama-3-8B-Instruct-Lite', 'Meta-Llama-3.1-8B-Instruct-Turbo', 'gemma-2-9b-it'] reported ['ABC 2-level', 'ABC 3-level', 'Meta-Llama-3-8B-Instruct-Lite', 'Meta-Llama-3.1-8B-Instruct-Turbo', 'gemma-2-9b-it']"
+  },
+  {
+   "name": "pareto gsm8k complete",
+   "ok": true,
+   "detail": "recomputed ['ABC 3-level', 'AutoMix_T 2-level', 'FrugalGPT 2-level', 'Meta-Llama-3-8B-Instruct-Lite', 'Meta-Llama-3.1-70B-Instruct-Turbo', 'Meta-Llama-3.1-8B-Instruct-Turbo', 'gemma-2-9b-it'] reported ['ABC 3-level', 'AutoMix_T 2-level', 'FrugalGPT 2-level', 'Meta-Llama-3-8B-Instruct-Lite', 'Meta-Llama-3.1-70B-Instruct-Turbo', 'Meta-Llama-3.1-8B-Instruct-Turbo', 'gemma-2-9b-it']"
+  },
+  {
+   "name": "pareto gsm8k cheapest_complete",
+   "ok": true,
+   "detail": "recomputed ['ABC 2-level', 'ABC 3-level', 'FrugalGPT 2-level', 'Meta-Llama-3-8B-Instruct-Lite', 'Meta-Llama-3.1-70B-Instruct-Turbo', 'Meta-Llama-3.1-8B-Instruct-Turbo', 'gemma-2-9b-it'] reported ['ABC 2-level', 'ABC 3-level', 'FrugalGPT 2-level', 'Meta-Llama-3-8B-Instruct-Lite', 'Meta-Llama-3.1-70B-Instruct-Turbo', 'Meta-Llama-3.1-8B-Instruct-Turbo', 'gemma-2-9b-it']"
+  },
+  {
+   "name": "pareto coqa released",
+   "ok": true,
+   "detail": "recomputed ['ABC 2-level', 'Meta-Llama-3-8B-Instruct-Lite', 'Meta-Llama-3.1-8B-Instruct-Turbo', 'gemma-2-27b-it'] reported ['ABC 2-level', 'Meta-Llama-3-8B-Instruct-Lite', 'Meta-Llama-3.1-8B-Instruct-Turbo', 'gemma-2-27b-it']"
+  },
+  {
+   "name": "pareto coqa complete",
+   "ok": true,
+   "detail": "recomputed ['FrugalGPT 2-level', 'Meta-Llama-3-8B-Instruct-Lite', 'Meta-Llama-3.1-8B-Instruct-Turbo', 'gemma-2-27b-it'] reported ['FrugalGPT 2-level', 'Meta-Llama-3-8B-Instruct-Lite', 'Meta-Llama-3.1-8B-Instruct-Turbo', 'gemma-2-27b-it']"
+  },
+  {
+   "name": "pareto coqa cheapest_complete",
+   "ok": true,
+   "detail": "recomputed ['ABC 2-level', 'FrugalGPT 2-level', 'Meta-Llama-3-8B-Instruct-Lite', 'Meta-Llama-3.1-8B-Instruct-Turbo', 'gemma-2-27b-it'] reported ['ABC 2-level', 'FrugalGPT 2-level', 'Meta-Llama-3-8B-Instruct-Lite', 'Meta-Llama-3.1-8B-Instruct-Turbo', 'gemma-2-27b-it']"
+  },
+  {
+   "name": "pareto headlines released",
+   "ok": true,
+   "detail": "recomputed ['ABC 2-level', 'ABC 3-level', 'Meta-Llama-3-8B-Instruct-Lite', 'Qwen2-72B-Instruct'] reported ['ABC 2-level', 'ABC 3-level', 'Meta-Llama-3-8B-Instruct-Lite', 'Qwen2-72B-Instruct']"
+  },
+  {
+   "name": "pareto headlines complete",
+   "ok": true,
+   "detail": "recomputed ['Meta-Llama-3-8B-Instruct-Lite', 'MoT-LLM Cascade 2-level', 'Qwen2-72B-Instruct', 'gemma-2-27b-it'] reported ['Meta-Llama-3-8B-Instruct-Lite', 'MoT-LLM Cascade 2-level', 'Qwen2-72B-Instruct', 'gemma-2-27b-it']"
+  },
+  {
+   "name": "pareto headlines cheapest_complete",
+   "ok": true,
+   "detail": "recomputed ['ABC 2-level', 'Meta-Llama-3-8B-Instruct-Lite', 'MoT-LLM Cascade 2-level', 'Qwen2-72B-Instruct', 'gemma-2-27b-it'] reported ['ABC 2-level', 'Meta-Llama-3-8B-Instruct-Lite', 'MoT-LLM Cascade 2-level', 'Qwen2-72B-Instruct', 'gemma-2-27b-it']"
+  },
+  {
+   "name": "pareto overruling released",
+   "ok": true,
+   "detail": "recomputed ['ABC 3-level', 'Meta-Llama-3-8B-Instruct-Lite', 'Qwen2-72B-Instruct'] reported ['ABC 3-level', 'Meta-Llama-3-8B-Instruct-Lite', 'Qwen2-72B-Instruct']"
+  },
+  {
+   "name": "pareto overruling complete",
+   "ok": true,
+   "detail": "recomputed ['ABC 2-level', 'FrugalGPT 2-level', 'Meta-Llama-3-8B-Instruct-Lite', 'Meta-Llama-3.1-8B-Instruct-Turbo', 'MoT-LLM Cascade 3-level', 'Qwen2-72B-Instruct', 'gemma-2-27b-it'] reported ['ABC 2-level', 'FrugalGPT 2-level', 'Meta-Llama-3-8B-Instruct-Lite', 'Meta-Llama-3.1-8B-Instruct-Turbo', 'MoT-LLM Cascade 3-level', 'Qwen2-72B-Instruct', 'gemma-2-27b-it']"
+  },
+  {
+   "name": "pareto overruling cheapest_complete",
+   "ok": true,
+   "detail": "recomputed ['ABC 3-level', 'Meta-Llama-3-8B-Instruct-Lite', 'Meta-Llama-3.1-8B-Instruct-Turbo', 'MoT-LLM Cascade 3-level', 'Qwen2-72B-Instruct'] reported ['ABC 3-level', 'Meta-Llama-3-8B-Instruct-Lite', 'Meta-Llama-3.1-8B-Instruct-Turbo', 'MoT-LLM Cascade 3-level', 'Qwen2-72B-Instruct']"
+  },
+  {
+   "name": "counts abc_configs",
+   "ok": true,
+   "detail": "recomputed 8 reported 8"
+  },
+  {
+   "name": "counts dominated_complete",
+   "ok": true,
+   "detail": "recomputed 6 reported 6"
+  },
+  {
+   "name": "counts dominated_released",
+   "ok": true,
+   "detail": "recomputed 2 reported 2"
+  },
+  {
+   "name": "counts dominated_cheapest",
+   "ok": true,
+   "detail": "recomputed 3 reported 3"
+  },
+  {
+   "name": "thresholds: 32 entries in task, depth, baseline order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold gsm8k 2-level FrugalGPT: w",
+   "ok": true,
+   "detail": "recomputed 0.4556343856250851 reported 0.4556343856250851 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 2-level FrugalGPT: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed -0.043802864110019074 reported -0.043802864110019074 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 2-level FrugalGPT: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed 0.16419640321988244 reported 0.16419640321988244 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 2-level FrugalGPT: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed -0.2518021314399206 reported -0.2518021314399206 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 2-level FrugalGPT: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 0.5653156280241982 reported 0.5653156280241982 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 2-level FrugalGPT: cheaper flag",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "threshold gsm8k 2-level FrugalGPT: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold gsm8k 2-level AutoMix_T: w",
+   "ok": true,
+   "detail": "recomputed 0.4556343856250851 reported 0.4556343856250851 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 2-level AutoMix_T: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed 1.521714683286431 reported 1.521714683286431 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 2-level AutoMix_T: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed 1.7297139506163324 reported 1.7297139506163324 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 2-level AutoMix_T: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed 1.3137154159565294 reported 1.3137154159565294 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 2-level AutoMix_T: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 1.9278611975988664 reported 1.9278611975988664 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 2-level AutoMix_T: cheaper flag",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "threshold gsm8k 2-level AutoMix_T: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold gsm8k 2-level AutoMix_P: w",
+   "ok": true,
+   "detail": "recomputed 0.4556343856250851 reported 0.4556343856250851 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 2-level AutoMix_P: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed 1.4990377517847426 reported 1.4990377517847426 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 2-level AutoMix_P: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed 1.7070370191146444 reported 1.7070370191146444 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 2-level AutoMix_P: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed 1.2910384844548413 reported 1.2910384844548413 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 2-level AutoMix_P: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 1.9081243683307696 reported 1.9081243683307696 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 2-level AutoMix_P: cheaper flag",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "threshold gsm8k 2-level AutoMix_P: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold gsm8k 2-level MoT-LLM Cascade: w",
+   "ok": true,
+   "detail": "recomputed 0.4556343856250851 reported 0.4556343856250851 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 2-level MoT-LLM Cascade: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed 0.36414856886505004 reported 0.36414856886505004 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 2-level MoT-LLM Cascade: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed 0.5721478361949516 reported 0.5721478361949516 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 2-level MoT-LLM Cascade: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed 0.15614930153514853 reported 0.15614930153514853 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 2-level MoT-LLM Cascade: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 0.9203754729465586 reported 0.9203754729465586 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 2-level MoT-LLM Cascade: cheaper flag",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "threshold gsm8k 2-level MoT-LLM Cascade: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold gsm8k 3-level FrugalGPT: w",
+   "ok": true,
+   "detail": "recomputed 0.4556343856250851 reported 0.4556343856250851 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 3-level FrugalGPT: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed 0.7713169688617525 reported 0.7713169688617525 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 3-level FrugalGPT: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed 1.1970461474846077 reported 1.1970461474846077 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 3-level FrugalGPT: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed 0.5420781803725231 reported 0.5420781803725231 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 3-level FrugalGPT: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 1.3279323342525662 reported 1.3279323342525662 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 3-level FrugalGPT: cheaper flag",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "threshold gsm8k 3-level FrugalGPT: ratio at share 0",
+   "ok": true,
+   "detail": "recomputed 2.521301918679979 reported 2.521301918679979 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 3-level FrugalGPT: ratio at share 1",
+   "ok": true,
+   "detail": "recomputed 0.848253917853219 reported 0.848253917853219 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 3-level FrugalGPT: bracket identity share1 <= point <= share0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold gsm8k 3-level FrugalGPT: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold gsm8k 3-level AutoMix_T: w",
+   "ok": true,
+   "detail": "recomputed 0.4556343856250851 reported 0.4556343856250851 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 3-level AutoMix_T: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed 2.8926180337496143 reported 2.8926180337496143 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 3-level AutoMix_T: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed 4.227476240181553 reported 4.227476240181553 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 3-level AutoMix_T: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed 2.173848230286263 reported 2.173848230286263 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 3-level AutoMix_T: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 3.5315483929174385 reported 3.5315483929174385 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 3-level AutoMix_T: cheaper flag",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "threshold gsm8k 3-level AutoMix_T: ratio at share 0",
+   "ok": true,
+   "detail": "recomputed 6.705236034474342 reported 6.705236034474342 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 3-level AutoMix_T: ratio at share 1",
+   "ok": true,
+   "detail": "recomputed 2.255875305624344 reported 2.255875305624344 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 3-level AutoMix_T: bracket identity share1 <= point <= share0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold gsm8k 3-level AutoMix_T: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold gsm8k 3-level AutoMix_P: w",
+   "ok": true,
+   "detail": "recomputed 0.4556343856250851 reported 0.4556343856250851 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 3-level AutoMix_P: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed 2.6893386903769696 reported 2.6893386903769696 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 3-level AutoMix_P: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed 3.9370771782206324 reported 3.9370771782206324 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 3-level AutoMix_P: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed 2.0174795046149976 reported 2.0174795046149976 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 3-level AutoMix_P: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 3.3203809952927688 reported 3.3203809952927688 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 3-level AutoMix_P: cheaper flag",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "threshold gsm8k 3-level AutoMix_P: ratio at share 0",
+   "ok": true,
+   "detail": "recomputed 6.304299366949478 reported 6.304299366949478 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 3-level AutoMix_P: ratio at share 1",
+   "ok": true,
+   "detail": "recomputed 2.120986224503494 reported 2.120986224503494 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 3-level AutoMix_P: bracket identity share1 <= point <= share0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold gsm8k 3-level AutoMix_P: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold gsm8k 3-level MoT-LLM Cascade: w",
+   "ok": true,
+   "detail": "recomputed 0.4556343856250851 reported 0.4556343856250851 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 3-level MoT-LLM Cascade: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed -0.09874264565344772 reported -0.09874264565344772 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 3-level MoT-LLM Cascade: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed -0.04589615896567879 reported -0.04589615896567879 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 3-level MoT-LLM Cascade: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed -0.12719844617763096 reported -0.12719844617763096 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 3-level MoT-LLM Cascade: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 0.4241109152769351 reported 0.4241109152769351 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 3-level MoT-LLM Cascade: cheaper flag",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "threshold gsm8k 3-level MoT-LLM Cascade: ratio at share 0",
+   "ok": true,
+   "detail": "recomputed 0.8052455963599429 reported 0.8052455963599429 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 3-level MoT-LLM Cascade: ratio at share 1",
+   "ok": true,
+   "detail": "recomputed 0.2709127085835019 reported 0.2709127085835019 tol 1e-09"
+  },
+  {
+   "name": "threshold gsm8k 3-level MoT-LLM Cascade: bracket identity share1 <= point <= share0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold gsm8k 3-level MoT-LLM Cascade: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold coqa 2-level FrugalGPT: w",
+   "ok": true,
+   "detail": "recomputed 0.38991056829366005 reported 0.38991056829366005 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 2-level FrugalGPT: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed 0.17634943078201798 reported 0.17634943078201798 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 2-level FrugalGPT: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed 0.37373507171808873 reported 0.37373507171808873 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 2-level FrugalGPT: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed -0.021036210154052763 reported -0.021036210154052763 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 2-level FrugalGPT: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 0.7961935885835746 reported 0.7961935885835746 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 2-level FrugalGPT: cheaper flag",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "threshold coqa 2-level FrugalGPT: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold coqa 2-level AutoMix_T: w",
+   "ok": true,
+   "detail": "recomputed 0.38991056829366005 reported 0.38991056829366005 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 2-level AutoMix_T: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed 0.9448234968726618 reported 0.9448234968726618 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 2-level AutoMix_T: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed 1.1422091378087325 reported 1.1422091378087325 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 2-level AutoMix_T: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed 0.747437855936591 reported 0.747437855936591 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 2-level AutoMix_T: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 1.5295664461241234 reported 1.5295664461241234 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 2-level AutoMix_T: cheaper flag",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "threshold coqa 2-level AutoMix_T: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold coqa 2-level AutoMix_P: w",
+   "ok": true,
+   "detail": "recomputed 0.38991056829366005 reported 0.38991056829366005 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 2-level AutoMix_P: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed 0.9129277118107432 reported 0.9129277118107432 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 2-level AutoMix_P: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed 1.1103133527468139 reported 1.1103133527468139 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 2-level AutoMix_P: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed 0.7155420708746725 reported 0.7155420708746725 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 2-level AutoMix_P: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 1.4991275490077185 reported 1.4991275490077185 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 2-level AutoMix_P: cheaper flag",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "threshold coqa 2-level AutoMix_P: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold coqa 2-level MoT-LLM Cascade: w",
+   "ok": true,
+   "detail": "recomputed 0.38991056829366005 reported 0.38991056829366005 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 2-level MoT-LLM Cascade: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed 0.31514285516070956 reported 0.31514285516070956 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 2-level MoT-LLM Cascade: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed 0.5125284960967803 reported 0.5125284960967803 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 2-level MoT-LLM Cascade: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed 0.11775721422463879 reported 0.11775721422463879 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 2-level MoT-LLM Cascade: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 0.9286474145952295 reported 0.9286474145952295 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 2-level MoT-LLM Cascade: cheaper flag",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "threshold coqa 2-level MoT-LLM Cascade: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold coqa 3-level FrugalGPT: w",
+   "ok": true,
+   "detail": "recomputed 0.38991056829366005 reported 0.38991056829366005 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 3-level FrugalGPT: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed 0.8664162257550484 reported 0.8664162257550484 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 3-level FrugalGPT: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed 1.3338739535390158 reported 1.3338739535390158 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 3-level FrugalGPT: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed 0.6147082184867585 reported 0.6147082184867585 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 3-level FrugalGPT: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 1.4563897875887106 reported 1.4563897875887106 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 3-level FrugalGPT: cheaper flag",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "threshold coqa 3-level FrugalGPT: ratio at share 0",
+   "ok": true,
+   "detail": "recomputed 2.3244602760518207 reported 2.3244602760518207 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 3-level FrugalGPT: ratio at share 1",
+   "ok": true,
+   "detail": "recomputed 0.9192440092508194 reported 0.9192440092508194 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 3-level FrugalGPT: bracket identity share1 <= point <= share0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold coqa 3-level FrugalGPT: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold coqa 3-level AutoMix_T: w",
+   "ok": true,
+   "detail": "recomputed 0.38991056829366005 reported 0.38991056829366005 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 3-level AutoMix_T: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed 0.2345020609692177 reported 0.2345020609692177 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 3-level AutoMix_T: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed 0.43113943241640024 reported 0.43113943241640024 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 3-level AutoMix_T: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed 0.1286203994207348 reported 0.1286203994207348 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 3-level AutoMix_T: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 0.8511521226733219 reported 0.8511521226733219 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 3-level AutoMix_T: cheaper flag",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "threshold coqa 3-level AutoMix_T: ratio at share 0",
+   "ok": true,
+   "detail": "recomputed 1.3584751245111377 reported 1.3584751245111377 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 3-level AutoMix_T: ratio at share 1",
+   "ok": true,
+   "detail": "recomputed 0.5372301401700893 reported 0.5372301401700893 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 3-level AutoMix_T: bracket identity share1 <= point <= share0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold coqa 3-level AutoMix_T: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold coqa 3-level AutoMix_P: w",
+   "ok": true,
+   "detail": "recomputed 0.38991056829366005 reported 0.38991056829366005 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 3-level AutoMix_P: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed 0.18934756582204454 reported 0.18934756582204454 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 3-level AutoMix_P: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed 0.3666330107775814 reported 0.3666330107775814 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 3-level AutoMix_P: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed 0.09388617238444776 reported 0.09388617238444776 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 3-level AutoMix_P: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 0.8079038419316316 reported 0.8079038419316316 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 3-level AutoMix_P: cheaper flag",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "threshold coqa 3-level AutoMix_P: ratio at share 0",
+   "ok": true,
+   "detail": "recomputed 1.2894490221254309 reported 1.2894490221254309 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 3-level AutoMix_P: ratio at share 1",
+   "ok": true,
+   "detail": "recomputed 0.509932693208436 reported 0.509932693208436 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 3-level AutoMix_P: bracket identity share1 <= point <= share0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold coqa 3-level AutoMix_P: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold coqa 3-level MoT-LLM Cascade: w",
+   "ok": true,
+   "detail": "recomputed 0.38991056829366005 reported 0.38991056829366005 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 3-level MoT-LLM Cascade: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed -0.2503376875751384 reported -0.2503376875751384 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 3-level MoT-LLM Cascade: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed -0.2614887797898228 reported -0.2614887797898228 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 3-level MoT-LLM Cascade: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed -0.24433325330569294 reported -0.24433325330569294 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 3-level MoT-LLM Cascade: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 0.3867800708668798 reported 0.3867800708668798 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 3-level MoT-LLM Cascade: cheaper flag",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "threshold coqa 3-level MoT-LLM Cascade: ratio at share 0",
+   "ok": true,
+   "detail": "recomputed 0.617317505217543 reported 0.617317505217543 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 3-level MoT-LLM Cascade: ratio at share 1",
+   "ok": true,
+   "detail": "recomputed 0.24412781940104747 reported 0.24412781940104747 tol 1e-09"
+  },
+  {
+   "name": "threshold coqa 3-level MoT-LLM Cascade: bracket identity share1 <= point <= share0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold coqa 3-level MoT-LLM Cascade: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold headlines 2-level FrugalGPT: w",
+   "ok": true,
+   "detail": "recomputed 0.3806990974515554 reported 0.3806990974515554 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 2-level FrugalGPT: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed 0.1519600675844427 reported 0.1519600675844427 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 2-level FrugalGPT: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed 0.34254179403073354 reported 0.34254179403073354 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 2-level FrugalGPT: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed -0.038621658861848214 reported -0.038621658861848214 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 2-level FrugalGPT: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 0.7748568482451689 reported 0.7748568482451689 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 2-level FrugalGPT: cheaper flag",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "threshold headlines 2-level FrugalGPT: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold headlines 2-level AutoMix_T: w",
+   "ok": true,
+   "detail": "recomputed 0.3806990974515554 reported 0.3806990974515554 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 2-level AutoMix_T: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed 3.1517269250080573 reported 3.1517269250080573 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 2-level AutoMix_T: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed 3.3423086514543487 reported 3.3423086514543487 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 2-level AutoMix_T: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed 2.9611451985617667 reported 2.9611451985617667 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 2-level AutoMix_T: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 3.727466051853325 reported 3.727466051853325 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 2-level AutoMix_T: cheaper flag",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "threshold headlines 2-level AutoMix_T: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold headlines 2-level AutoMix_P: w",
+   "ok": true,
+   "detail": "recomputed 0.3806990974515554 reported 0.3806990974515554 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 2-level AutoMix_P: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed 3.088983182933336 reported 3.088983182933336 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 2-level AutoMix_P: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed 3.279564909379627 reported 3.279564909379627 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 2-level AutoMix_P: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed 2.898401456487045 reported 2.898401456487045 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 2-level AutoMix_P: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 3.6657086689886613 reported 3.6657086689886613 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 2-level AutoMix_P: cheaper flag",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "threshold headlines 2-level AutoMix_P: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold headlines 2-level MoT-LLM Cascade: w",
+   "ok": true,
+   "detail": "recomputed 0.3806990974515554 reported 0.3806990974515554 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 2-level MoT-LLM Cascade: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed 0.141585825970431 reported 0.141585825970431 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 2-level MoT-LLM Cascade: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed 0.33216755241672186 reported 0.33216755241672186 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 2-level MoT-LLM Cascade: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed -0.048995900475859895 reported -0.048995900475859895 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 2-level MoT-LLM Cascade: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 0.7646456942702584 reported 0.7646456942702584 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 2-level MoT-LLM Cascade: cheaper flag",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "threshold headlines 2-level MoT-LLM Cascade: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold headlines 3-level FrugalGPT: w",
+   "ok": true,
+   "detail": "recomputed 0.3806990974515554 reported 0.3806990974515554 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level FrugalGPT: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed 0.7379476078685532 reported 0.7379476078685532 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level FrugalGPT: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed 1.1499124039224906 reported 1.1499124039224906 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level FrugalGPT: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed 0.5161204099933563 reported 0.5161204099933563 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level FrugalGPT: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 1.4137971800574567 reported 1.4137971800574567 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level FrugalGPT: cheaper flag",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "threshold headlines 3-level FrugalGPT: ratio at share 0",
+   "ok": true,
+   "detail": "recomputed 2.5289720622633247 reported 2.5289720622633247 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level FrugalGPT: ratio at share 1",
+   "ok": true,
+   "detail": "recomputed 0.8232532049117794 reported 0.8232532049117794 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level FrugalGPT: bracket identity share1 <= point <= share0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold headlines 3-level FrugalGPT: local row rate mean",
+   "ok": true,
+   "detail": "recomputed 0.2283333333333333 reported 0.2283333333333333 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level FrugalGPT: ratio at local rate mean",
+   "ok": true,
+   "detail": "recomputed 1.7167809623332257 reported 1.7167809623332257 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level FrugalGPT: ratio at local rate seed 11",
+   "ok": true,
+   "detail": "recomputed 1.7200065862025782 reported 1.7200065862025782 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level FrugalGPT: ratio at local rate seed 12",
+   "ok": true,
+   "detail": "recomputed 1.700832632883754 reported 1.700832632883754 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level FrugalGPT: ratio at local rate seed 13",
+   "ok": true,
+   "detail": "recomputed 1.7297565967556119 reported 1.7297565967556119 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level FrugalGPT: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_T: w",
+   "ok": true,
+   "detail": "recomputed 0.3806990974515554 reported 0.3806990974515554 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_T: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed 4.976987164159963 reported 4.976987164159963 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_T: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed 7.205683198624505 reported 7.205683198624505 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_T: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed 3.7769200686790554 reported 3.7769200686790554 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_T: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 6.3238319692800165 reported 6.3238319692800165 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_T: cheaper flag",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_T: ratio at share 0",
+   "ok": true,
+   "detail": "recomputed 11.311943892904695 reported 11.311943892904695 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_T: ratio at share 1",
+   "ok": true,
+   "detail": "recomputed 3.68236336121548 reported 3.68236336121548 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_T: bracket identity share1 <= point <= share0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_T: local row rate mean",
+   "ok": true,
+   "detail": "recomputed 0.2283333333333333 reported 0.2283333333333333 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_T: ratio at local rate mean",
+   "ok": true,
+   "detail": "recomputed 7.679060679278588 reported 7.679060679278588 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_T: ratio at local rate seed 11",
+   "ok": true,
+   "detail": "recomputed 7.693488705896277 reported 7.693488705896277 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_T: ratio at local rate seed 12",
+   "ok": true,
+   "detail": "recomputed 7.6077247358690245 reported 7.6077247358690245 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_T: ratio at local rate seed 13",
+   "ok": true,
+   "detail": "recomputed 7.737099931965908 reported 7.737099931965908 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_T: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_P: w",
+   "ok": true,
+   "detail": "recomputed 0.3806990974515554 reported 0.3806990974515554 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_P: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed 2.694983592075936 reported 2.694983592075936 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_P: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed 3.945678095647323 reported 3.945678095647323 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_P: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed 2.021532705537497 reported 2.021532705537497 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_P: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 3.6806113106208773 reported 3.6806113106208773 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_P: cheaper flag",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_P: ratio at share 0",
+   "ok": true,
+   "detail": "recomputed 6.583803750572141 reported 6.583803750572141 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_P: ratio at share 1",
+   "ok": true,
+   "detail": "recomputed 2.143217641288576 reported 2.143217641288576 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_P: bracket identity share1 <= point <= share0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_P: local row rate mean",
+   "ok": true,
+   "detail": "recomputed 0.2283333333333333 reported 0.2283333333333333 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_P: ratio at local rate mean",
+   "ok": true,
+   "detail": "recomputed 4.469384659237663 reported 4.469384659237663 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_P: ratio at local rate seed 11",
+   "ok": true,
+   "detail": "recomputed 4.4777820926636265 reported 4.4777820926636265 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_P: ratio at local rate seed 12",
+   "ok": true,
+   "detail": "recomputed 4.427865548444949 reported 4.427865548444949 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_P: ratio at local rate seed 13",
+   "ok": true,
+   "detail": "recomputed 4.5031647993392125 reported 4.5031647993392125 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level AutoMix_P: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold headlines 3-level MoT-LLM Cascade: w",
+   "ok": true,
+   "detail": "recomputed 0.3806990974515554 reported 0.3806990974515554 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level MoT-LLM Cascade: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed -0.22452760610233627 reported -0.22452760610233627 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level MoT-LLM Cascade: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed -0.22505218746449462 reported -0.22505218746449462 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level MoT-LLM Cascade: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed -0.22424513921502023 reported -0.22424513921502023 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level MoT-LLM Cascade: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 0.29897229540931175 reported 0.29897229540931175 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level MoT-LLM Cascade: cheaper flag",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "threshold headlines 3-level MoT-LLM Cascade: ratio at share 0",
+   "ok": true,
+   "detail": "recomputed 0.5347956504271423 reported 0.5347956504271423 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level MoT-LLM Cascade: ratio at share 1",
+   "ok": true,
+   "detail": "recomputed 0.17409137876873151 reported 0.17409137876873151 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level MoT-LLM Cascade: bracket identity share1 <= point <= share0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold headlines 3-level MoT-LLM Cascade: local row rate mean",
+   "ok": true,
+   "detail": "recomputed 0.2283333333333333 reported 0.2283333333333333 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level MoT-LLM Cascade: ratio at local rate mean",
+   "ok": true,
+   "detail": "recomputed 0.36304354844088205 reported 0.36304354844088205 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level MoT-LLM Cascade: ratio at local rate seed 11",
+   "ok": true,
+   "detail": "recomputed 0.36372566337642614 reported 0.36372566337642614 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level MoT-LLM Cascade: ratio at local rate seed 12",
+   "ok": true,
+   "detail": "recomputed 0.35967099350110016 reported 0.35967099350110016 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level MoT-LLM Cascade: ratio at local rate seed 13",
+   "ok": true,
+   "detail": "recomputed 0.36578747470016004 reported 0.36578747470016004 tol 1e-09"
+  },
+  {
+   "name": "threshold headlines 3-level MoT-LLM Cascade: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold overruling 2-level FrugalGPT: w",
+   "ok": true,
+   "detail": "recomputed 0.23442478155263263 reported 0.23442478155263263 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 2-level FrugalGPT: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed 0.07625399583854983 reported 0.07625399583854983 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 2-level FrugalGPT: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed 0.27165292831517734 reported 0.27165292831517734 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 2-level FrugalGPT: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed -0.11914493663807771 reported -0.11914493663807771 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 2-level FrugalGPT: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 0.8214281997672158 reported 0.8214281997672158 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 2-level FrugalGPT: cheaper flag",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "threshold overruling 2-level FrugalGPT: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold overruling 2-level AutoMix_T: w",
+   "ok": true,
+   "detail": "recomputed 0.23442478155263263 reported 0.23442478155263263 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 2-level AutoMix_T: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed 2.0300777106871557 reported 2.0300777106871557 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 2-level AutoMix_T: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed 2.225476643163783 reported 2.225476643163783 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 2-level AutoMix_T: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed 1.834678778210528 reported 1.834678778210528 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 2-level AutoMix_T: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 3.0272579079707658 reported 3.0272579079707658 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 2-level AutoMix_T: cheaper flag",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "threshold overruling 2-level AutoMix_T: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold overruling 2-level AutoMix_P: w",
+   "ok": true,
+   "detail": "recomputed 0.23442478155263263 reported 0.23442478155263263 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 2-level AutoMix_P: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed 1.0268675718779894 reported 1.0268675718779894 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 2-level AutoMix_P: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed 1.2222665043546168 reported 1.2222665043546168 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 2-level AutoMix_P: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed 0.8314686394013617 reported 0.8314686394013617 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 2-level AutoMix_P: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 1.8946527957804187 reported 1.8946527957804187 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 2-level AutoMix_P: cheaper flag",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "threshold overruling 2-level AutoMix_P: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold overruling 2-level MoT-LLM Cascade: w",
+   "ok": true,
+   "detail": "recomputed 0.23442478155263263 reported 0.23442478155263263 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 2-level MoT-LLM Cascade: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed -0.03762520089292155 reported -0.03762520089292155 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 2-level MoT-LLM Cascade: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed 0.157773731583706 reported 0.157773731583706 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 2-level MoT-LLM Cascade: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed -0.23302413336954908 reported -0.23302413336954908 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 2-level MoT-LLM Cascade: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 0.6928607587091568 reported 0.6928607587091568 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 2-level MoT-LLM Cascade: cheaper flag",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "threshold overruling 2-level MoT-LLM Cascade: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold overruling 3-level FrugalGPT: w",
+   "ok": true,
+   "detail": "recomputed 0.23442478155263263 reported 0.23442478155263263 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level FrugalGPT: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed 1.1369010016766619 reported 1.1369010016766619 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level FrugalGPT: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed 1.7197468746106086 reported 1.7197468746106086 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level FrugalGPT: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed 0.8230609162506904 reported 0.8230609162506904 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level FrugalGPT: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 2.761945566673219 reported 2.761945566673219 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level FrugalGPT: cheaper flag",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "threshold overruling 3-level FrugalGPT: ratio at share 0",
+   "ok": true,
+   "detail": "recomputed 5.09281691757536 reported 5.09281691757536 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level FrugalGPT: ratio at share 1",
+   "ok": true,
+   "detail": "recomputed 1.1071397624779336 reported 1.1071397624779336 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level FrugalGPT: bracket identity share1 <= point <= share0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold overruling 3-level FrugalGPT: local row rate mean",
+   "ok": true,
+   "detail": "recomputed 0.12048611111111111 reported 0.12048611111111111 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level FrugalGPT: ratio at local rate mean",
+   "ok": true,
+   "detail": "recomputed 3.5521025034165405 reported 3.5521025034165405 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level FrugalGPT: ratio at local rate seed 11",
+   "ok": true,
+   "detail": "recomputed 3.5959941239645334 reported 3.5959941239645334 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level FrugalGPT: ratio at local rate seed 12",
+   "ok": true,
+   "detail": "recomputed 3.5214016694676675 reported 3.5214016694676675 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level FrugalGPT: ratio at local rate seed 13",
+   "ok": true,
+   "detail": "recomputed 3.5397581544872674 reported 3.5397581544872674 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level FrugalGPT: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_T: w",
+   "ok": true,
+   "detail": "recomputed 0.23442478155263263 reported 0.23442478155263263 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_T: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed 0.580223359841746 reported 0.580223359841746 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_T: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed 0.9244931005607289 reported 0.9244931005607289 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_T: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed 0.3948473456084476 reported 0.3948473456084476 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_T: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 1.675118366991067 reported 1.675118366991067 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_T: cheaper flag",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_T: ratio at share 0",
+   "ok": true,
+   "detail": "recomputed 3.088790474835116 reported 3.088790474835116 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_T: ratio at share 1",
+   "ok": true,
+   "detail": "recomputed 0.6714796168799153 reported 0.6714796168799153 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_T: bracket identity share1 <= point <= share0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_T: local row rate mean",
+   "ok": true,
+   "detail": "recomputed 0.12048611111111111 reported 0.12048611111111111 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_T: ratio at local rate mean",
+   "ok": true,
+   "detail": "recomputed 2.1543480858947706 reported 2.1543480858947706 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_T: ratio at local rate seed 11",
+   "ok": true,
+   "detail": "recomputed 2.1809683280255756 reported 2.1809683280255756 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_T: ratio at local rate seed 12",
+   "ok": true,
+   "detail": "recomputed 2.1357280481032057 reported 2.1357280481032057 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_T: ratio at local rate seed 13",
+   "ok": true,
+   "detail": "recomputed 2.146861245506066 reported 2.146861245506066 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_T: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_P: w",
+   "ok": true,
+   "detail": "recomputed 0.23442478155263263 reported 0.23442478155263263 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_P: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed 0.2884208306498746 reported 0.2884208306498746 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_P: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed 0.5076323445723411 reported 0.5076323445723411 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_P: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed 0.17038386161470034 reported 0.17038386161470034 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_P: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 1.1054189542098736 reported 1.1054189542098736 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_P: cheaper flag",
+   "ok": true,
+   "detail": "True vs True"
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_P: ratio at share 0",
+   "ok": true,
+   "detail": "recomputed 2.0383082197342186 reported 2.0383082197342186 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_P: ratio at share 1",
+   "ok": true,
+   "detail": "recomputed 0.4431127438462389 reported 0.4431127438462389 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_P: bracket identity share1 <= point <= share0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_P: local row rate mean",
+   "ok": true,
+   "detail": "recomputed 0.12048611111111111 reported 0.12048611111111111 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_P: ratio at local rate mean",
+   "ok": true,
+   "detail": "recomputed 1.4216650327770777 reported 1.4216650327770777 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_P: ratio at local rate seed 11",
+   "ok": true,
+   "detail": "recomputed 1.439231863155701 reported 1.439231863155701 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_P: ratio at local rate seed 12",
+   "ok": true,
+   "detail": "recomputed 1.4093775770912613 reported 1.4093775770912613 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_P: ratio at local rate seed 13",
+   "ok": true,
+   "detail": "recomputed 1.4167244295123165 reported 1.4167244295123165 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level AutoMix_P: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold overruling 3-level MoT-LLM Cascade: w",
+   "ok": true,
+   "detail": "recomputed 0.23442478155263263 reported 0.23442478155263263 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level MoT-LLM Cascade: w* at tau 1.0",
+   "ok": true,
+   "detail": "recomputed -0.06807655424954535 reported -0.06807655424954535 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level MoT-LLM Cascade: w* at tau 0.7",
+   "ok": true,
+   "detail": "recomputed -0.0016496338554016971 reported -0.0016496338554016971 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level MoT-LLM Cascade: w* at tau 1.3",
+   "ok": true,
+   "detail": "recomputed -0.1038448960002381 reported -0.1038448960002381 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level MoT-LLM Cascade: ratio at the point",
+   "ok": true,
+   "detail": "recomputed 0.4094128181503506 reported 0.4094128181503506 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level MoT-LLM Cascade: cheaper flag",
+   "ok": true,
+   "detail": "False vs False"
+  },
+  {
+   "name": "threshold overruling 3-level MoT-LLM Cascade: ratio at share 0",
+   "ok": true,
+   "detail": "recomputed 0.7549260027813595 reported 0.7549260027813595 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level MoT-LLM Cascade: ratio at share 1",
+   "ok": true,
+   "detail": "recomputed 0.16411518594422403 reported 0.16411518594422403 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level MoT-LLM Cascade: bracket identity share1 <= point <= share0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "threshold overruling 3-level MoT-LLM Cascade: local row rate mean",
+   "ok": true,
+   "detail": "recomputed 0.12048611111111111 reported 0.12048611111111111 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level MoT-LLM Cascade: ratio at local rate mean",
+   "ok": true,
+   "detail": "recomputed 0.5265405349875762 reported 0.5265405349875762 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level MoT-LLM Cascade: ratio at local rate seed 11",
+   "ok": true,
+   "detail": "recomputed 0.5330467428863019 reported 0.5330467428863019 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level MoT-LLM Cascade: ratio at local rate seed 12",
+   "ok": true,
+   "detail": "recomputed 0.5219896433631211 reported 0.5219896433631211 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level MoT-LLM Cascade: ratio at local rate seed 13",
+   "ok": true,
+   "detail": "recomputed 0.5247106891193782 reported 0.5247106891193782 tol 1e-09"
+  },
+  {
+   "name": "threshold overruling 3-level MoT-LLM Cascade: identity (w < w*) == (ratio > 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "identity: OVERRULING 3-level FrugalGPT point equals the sealed primary point",
+   "ok": true,
+   "detail": "recomputed 2.761945566673219 reported 2.761945566673219 tol 1e-09"
+  },
+  {
+   "name": "overruling: row deferral seed 11",
+   "ok": true,
+   "detail": "recomputed 0.115625 reported 0.115625 tol 1e-09"
+  },
+  {
+   "name": "overruling: row deferral seed 12",
+   "ok": true,
+   "detail": "recomputed 0.12395833333333334 reported 0.12395833333333334 tol 1e-09"
+  },
+  {
+   "name": "overruling: row deferral seed 13",
+   "ok": true,
+   "detail": "recomputed 0.121875 reported 0.121875 tol 1e-09"
+  },
+  {
+   "name": "tiebreak overruling: non_unanimous_calls",
+   "ok": true,
+   "detail": "recomputed 347 reported 347"
+  },
+  {
+   "name": "tiebreak overruling: rows",
+   "ok": true,
+   "detail": "recomputed 170 reported 170"
+  },
+  {
+   "name": "tiebreak overruling: three_way_ties",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "tiebreak overruling: unanimous_calls",
+   "ok": true,
+   "detail": "recomputed 2533 reported 2533"
+  },
+  {
+   "name": "tiebreak overruling: identity unanimous + non-unanimous = 3 x cohort",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tiebreak overruling: identity non-unanimous calls = sum of seed deferral x cohort",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tiebreak overruling: resamples",
+   "ok": true,
+   "detail": "10000"
+  },
+  {
+   "name": "tiebreak overruling order: correct",
+   "ok": true,
+   "detail": "recomputed 262 reported 262"
+  },
+  {
+   "name": "tiebreak overruling order: accuracy",
+   "ok": true,
+   "detail": "recomputed 0.7550432276657061 reported 0.7550432276657061 tol 1e-09"
+  },
+  {
+   "name": "tiebreak overruling order: 95% interval end 0",
+   "ok": true,
+   "detail": "recomputed 0.691584779706275 reported 0.691584779706275 tol 0.0125497"
+  },
+  {
+   "name": "tiebreak overruling order: 95% interval end 1",
+   "ok": true,
+   "detail": "recomputed 0.8163265306122449 reported 0.8163265306122449 tol 0.0125497"
+  },
+  {
+   "name": "tiebreak overruling lexicographic: correct",
+   "ok": true,
+   "detail": "recomputed 262 reported 262"
+  },
+  {
+   "name": "tiebreak overruling lexicographic: accuracy",
+   "ok": true,
+   "detail": "recomputed 0.7550432276657061 reported 0.7550432276657061 tol 1e-09"
+  },
+  {
+   "name": "tiebreak overruling lexicographic: 95% interval end 0",
+   "ok": true,
+   "detail": "recomputed 0.691584779706275 reported 0.691584779706275 tol 0.0125497"
+  },
+  {
+   "name": "tiebreak overruling lexicographic: 95% interval end 1",
+   "ok": true,
+   "detail": "recomputed 0.8163265306122449 reported 0.8163265306122449 tol 0.0125497"
+  },
+  {
+   "name": "tiebreak overruling sealed: correct",
+   "ok": true,
+   "detail": "recomputed 262 reported 262"
+  },
+  {
+   "name": "tiebreak overruling sealed: accuracy",
+   "ok": true,
+   "detail": "recomputed 0.7550432276657061 reported 0.7550432276657061 tol 1e-09"
+  },
+  {
+   "name": "tiebreak overruling sealed: 95% interval end 0",
+   "ok": true,
+   "detail": "recomputed 0.691584779706275 reported 0.691584779706275 tol 0.0125497"
+  },
+  {
+   "name": "tiebreak overruling sealed: 95% interval end 1",
+   "ok": true,
+   "detail": "recomputed 0.8163265306122449 reported 0.8163265306122449 tol 0.0125497"
+  },
+  {
+   "name": "tiebreak overruling ties_wrong: correct",
+   "ok": true,
+   "detail": "recomputed 262 reported 262"
+  },
+  {
+   "name": "tiebreak overruling ties_wrong: accuracy",
+   "ok": true,
+   "detail": "recomputed 0.7550432276657061 reported 0.7550432276657061 tol 1e-09"
+  },
+  {
+   "name": "tiebreak overruling ties_wrong: 95% interval end 0",
+   "ok": true,
+   "detail": "recomputed 0.691584779706275 reported 0.691584779706275 tol 0.0125497"
+  },
+  {
+   "name": "tiebreak overruling ties_wrong: 95% interval end 1",
+   "ok": true,
+   "detail": "recomputed 0.8163265306122449 reported 0.8163265306122449 tol 0.0125497"
+  },
+  {
+   "name": "tiebreak overruling ties_right: correct",
+   "ok": true,
+   "detail": "recomputed 262 reported 262"
+  },
+  {
+   "name": "tiebreak overruling ties_right: accuracy",
+   "ok": true,
+   "detail": "recomputed 0.7550432276657061 reported 0.7550432276657061 tol 1e-09"
+  },
+  {
+   "name": "tiebreak overruling ties_right: 95% interval end 0",
+   "ok": true,
+   "detail": "recomputed 0.691584779706275 reported 0.691584779706275 tol 0.0125497"
+  },
+  {
+   "name": "tiebreak overruling ties_right: 95% interval end 1",
+   "ok": true,
+   "detail": "recomputed 0.8163265306122449 reported 0.8163265306122449 tol 0.0125497"
+  },
+  {
+   "name": "tiebreak overruling: bounds ties_wrong <= order, lexicographic <= ties_right",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines: row deferral seed 11",
+   "ok": true,
+   "detail": "recomputed 0.227 reported 0.227 tol 1e-09"
+  },
+  {
+   "name": "headlines: row deferral seed 12",
+   "ok": true,
+   "detail": "recomputed 0.235 reported 0.235 tol 1e-09"
+  },
+  {
+   "name": "headlines: row deferral seed 13",
+   "ok": true,
+   "detail": "recomputed 0.223 reported 0.223 tol 1e-09"
+  },
+  {
+   "name": "tiebreak headlines: non_unanimous_calls",
+   "ok": true,
+   "detail": "recomputed 685 reported 685"
+  },
+  {
+   "name": "tiebreak headlines: rows",
+   "ok": true,
+   "detail": "recomputed 283 reported 283"
+  },
+  {
+   "name": "tiebreak headlines: three_way_ties",
+   "ok": true,
+   "detail": "recomputed 26 reported 26"
+  },
+  {
+   "name": "tiebreak headlines: unanimous_calls",
+   "ok": true,
+   "detail": "recomputed 2315 reported 2315"
+  },
+  {
+   "name": "tiebreak headlines: identity unanimous + non-unanimous = 3 x cohort",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tiebreak headlines: identity non-unanimous calls = sum of seed deferral x cohort",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tiebreak headlines: resamples",
+   "ok": true,
+   "detail": "10000"
+  },
+  {
+   "name": "tiebreak headlines order: correct",
+   "ok": true,
+   "detail": "recomputed 295 reported 295"
+  },
+  {
+   "name": "tiebreak headlines order: accuracy",
+   "ok": true,
+   "detail": "recomputed 0.4306569343065693 reported 0.4306569343065693 tol 1e-09"
+  },
+  {
+   "name": "tiebreak headlines order: 95% interval end 0",
+   "ok": true,
+   "detail": "recomputed 0.3767014579079123 reported 0.3767014579079123 tol 0.010779"
+  },
+  {
+   "name": "tiebreak headlines order: 95% interval end 1",
+   "ok": true,
+   "detail": "recomputed 0.48406059413732044 reported 0.48406059413732044 tol 0.010779"
+  },
+  {
+   "name": "tiebreak headlines lexicographic: correct",
+   "ok": true,
+   "detail": "recomputed 294 reported 294"
+  },
+  {
+   "name": "tiebreak headlines lexicographic: accuracy",
+   "ok": true,
+   "detail": "recomputed 0.4291970802919708 reported 0.4291970802919708 tol 1e-09"
+  },
+  {
+   "name": "tiebreak headlines lexicographic: 95% interval end 0",
+   "ok": true,
+   "detail": "recomputed 0.3751803237181269 reported 0.3751803237181269 tol 0.0107706"
+  },
+  {
+   "name": "tiebreak headlines lexicographic: 95% interval end 1",
+   "ok": true,
+   "detail": "recomputed 0.48245741905784867 reported 0.48245741905784867 tol 0.0107706"
+  },
+  {
+   "name": "tiebreak headlines sealed: correct",
+   "ok": true,
+   "detail": "recomputed 294 reported 294"
+  },
+  {
+   "name": "tiebreak headlines sealed: accuracy",
+   "ok": true,
+   "detail": "recomputed 0.4291970802919708 reported 0.4291970802919708 tol 1e-09"
+  },
+  {
+   "name": "tiebreak headlines sealed: 95% interval end 0",
+   "ok": true,
+   "detail": "recomputed 0.3751803237181269 reported 0.3751803237181269 tol 0.0107706"
+  },
+  {
+   "name": "tiebreak headlines sealed: 95% interval end 1",
+   "ok": true,
+   "detail": "recomputed 0.48245741905784867 reported 0.48245741905784867 tol 0.0107706"
+  },
+  {
+   "name": "tiebreak headlines ties_wrong: correct",
+   "ok": true,
+   "detail": "recomputed 283 reported 283"
+  },
+  {
+   "name": "tiebreak headlines ties_wrong: accuracy",
+   "ok": true,
+   "detail": "recomputed 0.4131386861313869 reported 0.4131386861313869 tol 1e-09"
+  },
+  {
+   "name": "tiebreak headlines ties_wrong: 95% interval end 0",
+   "ok": true,
+   "detail": "recomputed 0.3587559247586669 reported 0.3587559247586669 tol 0.0108822"
+  },
+  {
+   "name": "tiebreak headlines ties_wrong: 95% interval end 1",
+   "ok": true,
+   "detail": "recomputed 0.4671644639398428 reported 0.4671644639398428 tol 0.0108822"
+  },
+  {
+   "name": "tiebreak headlines ties_right: correct",
+   "ok": true,
+   "detail": "recomputed 307 reported 307"
+  },
+  {
+   "name": "tiebreak headlines ties_right: accuracy",
+   "ok": true,
+   "detail": "recomputed 0.4481751824817518 reported 0.4481751824817518 tol 1e-09"
+  },
+  {
+   "name": "tiebreak headlines ties_right: 95% interval end 0",
+   "ok": true,
+   "detail": "recomputed 0.39481173901950367 reported 0.39481173901950367 tol 0.0107107"
+  },
+  {
+   "name": "tiebreak headlines ties_right: 95% interval end 1",
+   "ok": true,
+   "detail": "recomputed 0.5014705882352941 reported 0.5014705882352941 tol 0.0107107"
+  },
+  {
+   "name": "tiebreak headlines: bounds ties_wrong <= order, lexicographic <= ties_right",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3-8B-Instruct-Lite|seed11: rows",
+   "ok": true,
+   "detail": "recomputed 960 reported 960 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3-8B-Instruct-Lite|seed11: accuracy",
+   "ok": true,
+   "detail": "recomputed 0.940625 reported 0.940625 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3-8B-Instruct-Lite|seed11: empty_rate",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3-8B-Instruct-Lite|seed11: truncation_rate",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3-8B-Instruct-Lite|seed11: mean_completion_tokens",
+   "ok": true,
+   "detail": "recomputed 5.0 reported 5.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3-8B-Instruct-Lite|seed11: mean_seconds_per_call",
+   "ok": true,
+   "detail": "recomputed 2.075909375 reported 2.075909374999998 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3-8B-Instruct-Lite|seed12: rows",
+   "ok": true,
+   "detail": "recomputed 960 reported 960 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3-8B-Instruct-Lite|seed12: accuracy",
+   "ok": true,
+   "detail": "recomputed 0.9375 reported 0.9375 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3-8B-Instruct-Lite|seed12: empty_rate",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3-8B-Instruct-Lite|seed12: truncation_rate",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3-8B-Instruct-Lite|seed12: mean_completion_tokens",
+   "ok": true,
+   "detail": "recomputed 5.0 reported 5.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3-8B-Instruct-Lite|seed12: mean_seconds_per_call",
+   "ok": true,
+   "detail": "recomputed 1.9919239583333335 reported 1.9919239583333332 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3-8B-Instruct-Lite|seed13: rows",
+   "ok": true,
+   "detail": "recomputed 960 reported 960 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3-8B-Instruct-Lite|seed13: accuracy",
+   "ok": true,
+   "detail": "recomputed 0.9354166666666667 reported 0.9354166666666667 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3-8B-Instruct-Lite|seed13: empty_rate",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3-8B-Instruct-Lite|seed13: truncation_rate",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3-8B-Instruct-Lite|seed13: mean_completion_tokens",
+   "ok": true,
+   "detail": "recomputed 5.0 reported 5.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3-8B-Instruct-Lite|seed13: mean_seconds_per_call",
+   "ok": true,
+   "detail": "recomputed 1.6953854166666666 reported 1.695385416666667 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3.1-8B-Instruct-Turbo|seed11: rows",
+   "ok": true,
+   "detail": "recomputed 960 reported 960 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3.1-8B-Instruct-Turbo|seed11: accuracy",
+   "ok": true,
+   "detail": "recomputed 0.8927083333333333 reported 0.8927083333333333 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3.1-8B-Instruct-Turbo|seed11: empty_rate",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3.1-8B-Instruct-Turbo|seed11: truncation_rate",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3.1-8B-Instruct-Turbo|seed11: mean_completion_tokens",
+   "ok": true,
+   "detail": "recomputed 5.0 reported 5.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3.1-8B-Instruct-Turbo|seed11: mean_seconds_per_call",
+   "ok": true,
+   "detail": "recomputed 2.364209375 reported 2.3642093749999953 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3.1-8B-Instruct-Turbo|seed12: rows",
+   "ok": true,
+   "detail": "recomputed 960 reported 960 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3.1-8B-Instruct-Turbo|seed12: accuracy",
+   "ok": true,
+   "detail": "recomputed 0.8822916666666667 reported 0.8822916666666667 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3.1-8B-Instruct-Turbo|seed12: empty_rate",
+   "ok": true,
+   "detail": "recomputed 0.0010416666666666667 reported 0.0010416666666666667 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3.1-8B-Instruct-Turbo|seed12: truncation_rate",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3.1-8B-Instruct-Turbo|seed12: mean_completion_tokens",
+   "ok": true,
+   "detail": "recomputed 5.01875 reported 5.01875 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3.1-8B-Instruct-Turbo|seed12: mean_seconds_per_call",
+   "ok": true,
+   "detail": "recomputed 1.29085625 reported 1.2908562499999976 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3.1-8B-Instruct-Turbo|seed13: rows",
+   "ok": true,
+   "detail": "recomputed 960 reported 960 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3.1-8B-Instruct-Turbo|seed13: accuracy",
+   "ok": true,
+   "detail": "recomputed 0.8885416666666667 reported 0.8885416666666667 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3.1-8B-Instruct-Turbo|seed13: empty_rate",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3.1-8B-Instruct-Turbo|seed13: truncation_rate",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3.1-8B-Instruct-Turbo|seed13: mean_completion_tokens",
+   "ok": true,
+   "detail": "recomputed 5.0 reported 5.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|Meta-Llama-3.1-8B-Instruct-Turbo|seed13: mean_seconds_per_call",
+   "ok": true,
+   "detail": "recomputed 1.2664895833333332 reported 1.2664895833333352 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|gemma-2-9b-it|seed11: rows",
+   "ok": true,
+   "detail": "recomputed 960 reported 960 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|gemma-2-9b-it|seed11: accuracy",
+   "ok": true,
+   "detail": "recomputed 0.9604166666666667 reported 0.9604166666666667 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|gemma-2-9b-it|seed11: empty_rate",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|gemma-2-9b-it|seed11: truncation_rate",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|gemma-2-9b-it|seed11: mean_completion_tokens",
+   "ok": true,
+   "detail": "recomputed 7.0 reported 7.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|gemma-2-9b-it|seed11: mean_seconds_per_call",
+   "ok": true,
+   "detail": "recomputed 3.58333125 reported 3.5833312499999996 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|gemma-2-9b-it|seed12: rows",
+   "ok": true,
+   "detail": "recomputed 960 reported 960 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|gemma-2-9b-it|seed12: accuracy",
+   "ok": true,
+   "detail": "recomputed 0.9614583333333333 reported 0.9614583333333333 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|gemma-2-9b-it|seed12: empty_rate",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|gemma-2-9b-it|seed12: truncation_rate",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|gemma-2-9b-it|seed12: mean_completion_tokens",
+   "ok": true,
+   "detail": "recomputed 7.0 reported 7.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|gemma-2-9b-it|seed12: mean_seconds_per_call",
+   "ok": true,
+   "detail": "recomputed 4.048715625 reported 4.048715624999996 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|gemma-2-9b-it|seed13: rows",
+   "ok": true,
+   "detail": "recomputed 960 reported 960 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|gemma-2-9b-it|seed13: accuracy",
+   "ok": true,
+   "detail": "recomputed 0.9635416666666666 reported 0.9635416666666666 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|gemma-2-9b-it|seed13: empty_rate",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|gemma-2-9b-it|seed13: truncation_rate",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|gemma-2-9b-it|seed13: mean_completion_tokens",
+   "ok": true,
+   "detail": "recomputed 7.0 reported 7.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics overruling|gemma-2-9b-it|seed13: mean_seconds_per_call",
+   "ok": true,
+   "detail": "recomputed 3.9381135416666666 reported 3.9381135416666635 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3-8B-Instruct-Lite|seed11: rows",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3-8B-Instruct-Lite|seed11: accuracy",
+   "ok": true,
+   "detail": "recomputed 0.583 reported 0.583 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3-8B-Instruct-Lite|seed11: empty_rate",
+   "ok": true,
+   "detail": "recomputed 0.001 reported 0.001 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3-8B-Instruct-Lite|seed11: truncation_rate",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3-8B-Instruct-Lite|seed11: mean_completion_tokens",
+   "ok": true,
+   "detail": "recomputed 4.0 reported 4.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3-8B-Instruct-Lite|seed11: mean_seconds_per_call",
+   "ok": true,
+   "detail": "recomputed 2.4270810000000003 reported 2.4270809999999994 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3-8B-Instruct-Lite|seed12: rows",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3-8B-Instruct-Lite|seed12: accuracy",
+   "ok": true,
+   "detail": "recomputed 0.573 reported 0.573 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3-8B-Instruct-Lite|seed12: empty_rate",
+   "ok": true,
+   "detail": "recomputed 0.003 reported 0.003 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3-8B-Instruct-Lite|seed12: truncation_rate",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3-8B-Instruct-Lite|seed12: mean_completion_tokens",
+   "ok": true,
+   "detail": "recomputed 4.0 reported 4.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3-8B-Instruct-Lite|seed12: mean_seconds_per_call",
+   "ok": true,
+   "detail": "recomputed 2.12684 reported 2.126839999999998 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3-8B-Instruct-Lite|seed13: rows",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3-8B-Instruct-Lite|seed13: accuracy",
+   "ok": true,
+   "detail": "recomputed 0.581 reported 0.581 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3-8B-Instruct-Lite|seed13: empty_rate",
+   "ok": true,
+   "detail": "recomputed 0.001 reported 0.001 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3-8B-Instruct-Lite|seed13: truncation_rate",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3-8B-Instruct-Lite|seed13: mean_completion_tokens",
+   "ok": true,
+   "detail": "recomputed 4.0 reported 4.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3-8B-Instruct-Lite|seed13: mean_seconds_per_call",
+   "ok": true,
+   "detail": "recomputed 1.14304 reported 1.1430400000000003 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3.1-8B-Instruct-Turbo|seed11: rows",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3.1-8B-Instruct-Turbo|seed11: accuracy",
+   "ok": true,
+   "detail": "recomputed 0.567 reported 0.567 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3.1-8B-Instruct-Turbo|seed11: empty_rate",
+   "ok": true,
+   "detail": "recomputed 0.002 reported 0.002 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3.1-8B-Instruct-Turbo|seed11: truncation_rate",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3.1-8B-Instruct-Turbo|seed11: mean_completion_tokens",
+   "ok": true,
+   "detail": "recomputed 4.02 reported 4.02 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3.1-8B-Instruct-Turbo|seed11: mean_seconds_per_call",
+   "ok": true,
+   "detail": "recomputed 1.2112 reported 1.211199999999998 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3.1-8B-Instruct-Turbo|seed12: rows",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3.1-8B-Instruct-Turbo|seed12: accuracy",
+   "ok": true,
+   "detail": "recomputed 0.579 reported 0.579 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3.1-8B-Instruct-Turbo|seed12: empty_rate",
+   "ok": true,
+   "detail": "recomputed 0.001 reported 0.001 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3.1-8B-Instruct-Turbo|seed12: truncation_rate",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3.1-8B-Instruct-Turbo|seed12: mean_completion_tokens",
+   "ok": true,
+   "detail": "recomputed 4.239 reported 4.239 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3.1-8B-Instruct-Turbo|seed12: mean_seconds_per_call",
+   "ok": true,
+   "detail": "recomputed 1.214905 reported 1.2149050000000008 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3.1-8B-Instruct-Turbo|seed13: rows",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3.1-8B-Instruct-Turbo|seed13: accuracy",
+   "ok": true,
+   "detail": "recomputed 0.587 reported 0.587 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3.1-8B-Instruct-Turbo|seed13: empty_rate",
+   "ok": true,
+   "detail": "recomputed 0.001 reported 0.001 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3.1-8B-Instruct-Turbo|seed13: truncation_rate",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3.1-8B-Instruct-Turbo|seed13: mean_completion_tokens",
+   "ok": true,
+   "detail": "recomputed 4.11 reported 4.11 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|Meta-Llama-3.1-8B-Instruct-Turbo|seed13: mean_seconds_per_call",
+   "ok": true,
+   "detail": "recomputed 2.88882 reported 2.88882 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|gemma-2-9b-it|seed11: rows",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|gemma-2-9b-it|seed11: accuracy",
+   "ok": true,
+   "detail": "recomputed 0.611 reported 0.611 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|gemma-2-9b-it|seed11: empty_rate",
+   "ok": true,
+   "detail": "recomputed 0.003 reported 0.003 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|gemma-2-9b-it|seed11: truncation_rate",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|gemma-2-9b-it|seed11: mean_completion_tokens",
+   "ok": true,
+   "detail": "recomputed 6.0 reported 6.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|gemma-2-9b-it|seed11: mean_seconds_per_call",
+   "ok": true,
+   "detail": "recomputed 1.739579 reported 1.7395790000000024 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|gemma-2-9b-it|seed12: rows",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|gemma-2-9b-it|seed12: accuracy",
+   "ok": true,
+   "detail": "recomputed 0.61 reported 0.61 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|gemma-2-9b-it|seed12: empty_rate",
+   "ok": true,
+   "detail": "recomputed 0.001 reported 0.001 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|gemma-2-9b-it|seed12: truncation_rate",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|gemma-2-9b-it|seed12: mean_completion_tokens",
+   "ok": true,
+   "detail": "recomputed 6.0 reported 6.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|gemma-2-9b-it|seed12: mean_seconds_per_call",
+   "ok": true,
+   "detail": "recomputed 1.4708109999999999 reported 1.4708110000000016 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|gemma-2-9b-it|seed13: rows",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|gemma-2-9b-it|seed13: accuracy",
+   "ok": true,
+   "detail": "recomputed 0.609 reported 0.609 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|gemma-2-9b-it|seed13: empty_rate",
+   "ok": true,
+   "detail": "recomputed 0.002 reported 0.002 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|gemma-2-9b-it|seed13: truncation_rate",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|gemma-2-9b-it|seed13: mean_completion_tokens",
+   "ok": true,
+   "detail": "recomputed 6.0 reported 6.0 tol 1e-09"
+  },
+  {
+   "name": "diagnostics headlines|gemma-2-9b-it|seed13: mean_seconds_per_call",
+   "ok": true,
+   "detail": "recomputed 1.427189 reported 1.4271889999999992 tol 1e-09"
+  },
+  {
+   "name": "diagnostics: 18 entries",
+   "ok": true,
+   "detail": "18"
+  },
+  {
+   "name": "hash check overruling order: same under PYTHONHASHSEED 0, 1, 2",
+   "ok": true,
+   "detail": "[262]"
+  },
+  {
+   "name": "hash check overruling lexicographic: same under PYTHONHASHSEED 0, 1, 2",
+   "ok": true,
+   "detail": "[262]"
+  },
+  {
+   "name": "hash check overruling: parent (seed 0) values",
+   "ok": true,
+   "detail": "recomputed {'order': 262, 'lexicographic': 262, 'sealed': 262} reported {'order': 262, 'lexicographic': 262, 'sealed': 262}"
+  },
+  {
+   "name": "hash check overruling: child seed 1",
+   "ok": true,
+   "detail": "recomputed {'order': 262, 'lexicographic': 262, 'sealed': 262} reported {'order': 262, 'lexicographic': 262, 'sealed': 262}"
+  },
+  {
+   "name": "hash check overruling: child seed 2",
+   "ok": true,
+   "detail": "recomputed {'order': 262, 'lexicographic': 262, 'sealed': 262} reported {'order': 262, 'lexicographic': 262, 'sealed': 262}"
+  },
+  {
+   "name": "hash check overruling: sealed-rule values",
+   "ok": true,
+   "detail": "recomputed [262] reported [262]"
+  },
+  {
+   "name": "hash check headlines order: same under PYTHONHASHSEED 0, 1, 2",
+   "ok": true,
+   "detail": "[295]"
+  },
+  {
+   "name": "hash check headlines lexicographic: same under PYTHONHASHSEED 0, 1, 2",
+   "ok": true,
+   "detail": "[294]"
+  },
+  {
+   "name": "hash check headlines: parent (seed 0) values",
+   "ok": true,
+   "detail": "recomputed {'order': 295, 'lexicographic': 294, 'sealed': 294} reported {'order': 295, 'lexicographic': 294, 'sealed': 294}"
+  },
+  {
+   "name": "hash check headlines: child seed 1",
+   "ok": true,
+   "detail": "recomputed {'order': 295, 'lexicographic': 294, 'sealed': 288} reported {'order': 295, 'lexicographic': 294, 'sealed': 288}"
+  },
+  {
+   "name": "hash check headlines: child seed 2",
+   "ok": true,
+   "detail": "recomputed {'order': 295, 'lexicographic': 294, 'sealed': 290} reported {'order': 295, 'lexicographic': 294, 'sealed': 290}"
+  },
+  {
+   "name": "hash check headlines: sealed-rule values",
+   "ok": true,
+   "detail": "recomputed [288, 290, 294] reported [288, 290, 294]"
+  },
+  {
+   "name": "hash check: order rule identical flag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "hash check: lexicographic rule identical flag",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap two rows in a HEADLINES block",
+   "rejected": true,
+   "failed_checks": [
+    "headlines gemma-2-9b-it seed 12: cohort ids in split order, no duplicates"
+   ]
+  },
+  {
+   "name": "reorder: swap two entries of the dominance table",
+   "rejected": true,
+   "failed_checks": [
+    "dominance: 8 ABC configurations in task and depth order",
+    "dominance gsm8k 2-level: ABC accuracy",
+    "dominance gsm8k 2-level: ABC cost released",
+    "dominance gsm8k 2-level: ABC cost complete"
+   ]
+  },
+  {
+   "name": "reorder: swap two threshold entries",
+   "rejected": true,
+   "failed_checks": [
+    "thresholds: 32 entries in task, depth, baseline order",
+    "threshold overruling 3-level FrugalGPT: w* at tau 1.0",
+    "threshold overruling 3-level FrugalGPT: w* at tau 0.7",
+    "threshold overruling 3-level FrugalGPT: w* at tau 1.3"
+   ]
+  },
+  {
+   "name": "score change: released GSM8K Llama 3.1 70B accuracy 0.933 to 0.930",
+   "rejected": true,
+   "failed_checks": [
+    "dominance gsm8k 2-level: dominated_by complete",
+    "dominance gsm8k 2-level: complete dominator Meta-Llama-3.1-70B-Instruct-Turbo values",
+    "dominance gsm8k 2-level: dominated flag complete",
+    "pareto gsm8k complete"
+   ]
+  },
+  {
+   "name": "score change: released OVERRULING ABC 3-level cost x 1.05",
+   "rejected": true,
+   "failed_checks": [
+    "dominance overruling 2-level: released dominator ABC 3-level values",
+    "dominance overruling 2-level: cheapest_complete dominator ABC 3-level values",
+    "dominance overruling 3-level: ABC cost released",
+    "dominance overruling 3-level: ABC cost complete"
+   ]
+  },
+  {
+   "name": "score change: reported OVERRULING 3-level complete cost +0.001",
+   "rejected": true,
+   "failed_checks": [
+    "dominance overruling 3-level: ABC cost complete"
+   ]
+  },
+  {
+   "name": "score change: reported OVERRULING 3-level FrugalGPT w* +0.01",
+   "rejected": true,
+   "failed_checks": [
+    "threshold overruling 3-level FrugalGPT: w* at tau 1.0"
+   ]
+  },
+  {
+   "name": "score change: reported HEADLINES order-rule correct +1",
+   "rejected": true,
+   "failed_checks": [
+    "tiebreak headlines order: correct"
+   ]
+  },
+  {
+   "name": "score change: reported HEADLINES order-rule interval upper end +0.02",
+   "rejected": true,
+   "failed_checks": [
+    "tiebreak headlines order: 95% interval end 1"
+   ]
+  },
+  {
+   "name": "score change: one reported diagnostic accuracy +0.001",
+   "rejected": true,
+   "failed_checks": [
+    "diagnostics overruling|gemma-2-9b-it|seed11: accuracy"
+   ]
+  },
+  {
+   "name": "score change: add 2 completion tokens to one raw row",
+   "rejected": true,
+   "failed_checks": [
+    "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: total tokens = prompt + completion",
+    "diagnostics overruling|Meta-Llama-3.1-8B-Instruct-Turbo|seed13: mean_completion_tokens"
+   ]
+  },
+  {
+   "name": "membership change: drop the last row of a HEADLINES block",
+   "rejected": true,
+   "failed_checks": [
+    "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: rows",
+    "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: cohort ids in split order, no duplicates",
+    "threshold headlines 3-level FrugalGPT: local row rate mean",
+    "threshold headlines 3-level FrugalGPT: ratio at local rate mean"
+   ]
+  },
+  {
+   "name": "membership change: replace one cohort id",
+   "rejected": true,
+   "failed_checks": [
+    "overruling gemma-2-9b-it seed 11: cohort ids in split order, no duplicates",
+    "tiebreak overruling: three_way_ties",
+    "tiebreak overruling sealed: correct",
+    "tiebreak overruling sealed: accuracy"
+   ]
+  },
+  {
+   "name": "membership change: add a configuration to GSM8K 3-level dominated_by",
+   "rejected": true,
+   "failed_checks": [
+    "dominance gsm8k 3-level: dominated_by complete",
+    "dominance gsm8k 3-level: complete dominator FrugalGPT 3-level values"
+   ]
+  },
+  {
+   "name": "membership change: remove Qwen2 72B from the OVERRULING frontier",
+   "rejected": true,
+   "failed_checks": [
+    "pareto overruling complete"
+   ]
+  },
+  {
+   "name": "membership change: Gemma 2 27B removed from CoQA (accuracy set to 0)",
+   "rejected": true,
+   "failed_checks": [
+    "dominance coqa 2-level: dominated_by complete",
+    "dominance coqa 2-level: complete dominator gemma-2-27b-it values",
+    "dominance coqa 2-level: dominated flag complete",
+    "dominance coqa 3-level: dominated_by released"
+   ]
+  },
+  {
+   "name": "label flip: set one HEADLINES label to the model's answer, correct flag consistent",
+   "rejected": true,
+   "failed_checks": [
+    "headlines gemma-2-9b-it seed 12: labels equal dataset labels",
+    "diagnostics headlines|gemma-2-9b-it|seed12: accuracy"
+   ]
+  },
+  {
+   "name": "label flip: flip one raw answer with content and correct flag consistent",
+   "rejected": true,
+   "failed_checks": [
+    "threshold overruling 3-level FrugalGPT: local row rate mean",
+    "threshold overruling 3-level FrugalGPT: ratio at local rate mean",
+    "threshold overruling 3-level FrugalGPT: ratio at local rate seed 12",
+    "threshold overruling 3-level AutoMix_T: local row rate mean"
+   ]
+  },
+  {
+   "name": "label flip: GSM8K 2-level robust flag false to true",
+   "rejected": true,
+   "failed_checks": [
+    "dominance gsm8k 2-level: robust flag"
+   ]
+  },
+  {
+   "name": "label flip: sealed-rule hash values collapsed to one value",
+   "rejected": true,
+   "failed_checks": [
+    "hash check headlines: sealed-rule values"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 2.761945566673219,
+  "dominated": {
+   "gsm8k 2-level": {
+    "released": [],
+    "complete": [
+     "Meta-Llama-3.1-70B-Instruct-Turbo"
+    ],
+    "cheapest_complete": []
+   },
+   "gsm8k 3-level": {
+    "released": [],
+    "complete": [],
+    "cheapest_complete": []
+   },
+   "coqa 2-level": {
+    "released": [],
+    "complete": [
+     "gemma-2-27b-it"
+    ],
+    "cheapest_complete": []
+   },
+   "coqa 3-level": {
+    "released": [
+     "gemma-2-27b-it"
+    ],
+    "complete": [
+     "AutoMix_P 3-level",
+     "gemma-2-27b-it"
+    ],
+    "cheapest_complete": [
+     "gemma-2-27b-it"
+    ]
+   },
+   "headlines 2-level": {
+    "released": [],
+    "complete": [
+     "Meta-Llama-3.1-70B-Instruct-Turbo",
+     "Qwen2-72B-Instruct",
+     "gemma-2-27b-it"
+    ],
+    "cheapest_complete": []
+   },
+   "headlines 3-level": {
+    "released": [],
+    "complete": [
+     "Meta-Llama-3.1-70B-Instruct-Turbo",
+     "Qwen2-72B-Instruct"
+    ],
+    "cheapest_complete": [
+     "Meta-Llama-3.1-70B-Instruct-Turbo",
+     "Qwen2-72B-Instruct"
+    ]
+   },
+   "overruling 2-level": {
+    "released": [
+     "ABC 3-level"
+    ],
+    "complete": [],
+    "cheapest_complete": [
+     "ABC 3-level"
+    ]
+   },
+   "overruling 3-level": {
+    "released": [],
+    "complete": [
+     "Qwen2-72B-Instruct"
+    ],
+    "cheapest_complete": []
+   }
+  },
+  "counts": {
+   "abc_configs": 8,
+   "dominated_released": 2,
+   "dominated_complete": 6,
+   "dominated_cheapest": 3
+  },
+  "overruling_3_frugalgpt": {
+   "w": 0.23442478155263263,
+   "w_star_tau1": 1.1369010016766619,
+   "share0": 5.09281691757536,
+   "share1": 1.1071397624779336,
+   "at_local_mean": 3.5521025034165405
+  },
+  "tiebreak": {
+   "overruling": {
+    "order": {
+     "correct": 262,
+     "accuracy": 0.7550432276657061,
+     "ci95": [
+      0.691584779706275,
+      0.8163265306122449
+     ]
+    },
+    "lexicographic": {
+     "correct": 262,
+     "accuracy": 0.7550432276657061,
+     "ci95": [
+      0.691584779706275,
+      0.8163265306122449
+     ]
+    },
+    "sealed": {
+     "correct": 262,
+     "accuracy": 0.7550432276657061,
+     "ci95": [
+      0.691584779706275,
+      0.8163265306122449
+     ]
+    },
+    "ties_wrong": {
+     "correct": 262,
+     "accuracy": 0.7550432276657061,
+     "ci95": [
+      0.691584779706275,
+      0.8163265306122449
+     ]
+    },
+    "ties_right": {
+     "correct": 262,
+     "accuracy": 0.7550432276657061,
+     "ci95": [
+      0.691584779706275,
+      0.8163265306122449
+     ]
+    },
+    "non_unanimous_calls": 347,
+    "three_way_ties": 0
+   },
+   "headlines": {
+    "order": {
+     "correct": 295,
+     "accuracy": 0.4306569343065693,
+     "ci95": [
+      0.3767014579079123,
+      0.48406059413732044
+     ]
+    },
+    "lexicographic": {
+     "correct": 294,
+     "accuracy": 0.4291970802919708,
+     "ci95": [
+      0.3751803237181269,
+      0.48245741905784867
+     ]
+    },
+    "sealed": {
+     "correct": 294,
+     "accuracy": 0.4291970802919708,
+     "ci95": [
+      0.3751803237181269,
+      0.48245741905784867
+     ]
+    },
+    "ties_wrong": {
+     "correct": 283,
+     "accuracy": 0.4131386861313869,
+     "ci95": [
+      0.3587559247586669,
+      0.4671644639398428
+     ]
+    },
+    "ties_right": {
+     "correct": 307,
+     "accuracy": 0.4481751824817518,
+     "ci95": [
+      0.39481173901950367,
+      0.5014705882352941
+     ]
+    },
+    "non_unanimous_calls": 685,
+    "three_way_ties": 26
+   }
+  },
+  "hash_children": {
+   "0": {
+    "overruling": {
+     "order": 262,
+     "lexicographic": 262,
+     "sealed": 262
+    },
+    "headlines": {
+     "order": 295,
+     "lexicographic": 294,
+     "sealed": 294
+    }
+   },
+   "1": {
+    "overruling": {
+     "order": 262,
+     "lexicographic": 262,
+     "sealed": 262
+    },
+    "headlines": {
+     "order": 295,
+     "lexicographic": 294,
+     "sealed": 288
+    }
+   },
+   "2": {
+    "overruling": {
+     "order": 262,
+     "lexicographic": 262,
+     "sealed": 262
+    },
+    "headlines": {
+     "order": 295,
+     "lexicographic": 294,
+     "sealed": 290
+    }
+   }
+  },
+  "resampling_stream": 295,
+  "resamples": 10000
+ }
+}

@@ -1,0 +1,4894 @@
+{
+ "validator": "validate/validate_a6.py",
+ "label": "second implementation of the AMENDMENT-6 comparison",
+ "amendment": "AMENDMENT-6.md",
+ "inputs": {
+  "results/extension-a2/raw/attempt-1/overruling__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl": "ba878e143ef500b17109968da0ae2b4f343a4607e1b9b4bb7fbe1d9958a2eed7",
+  "results/regen-a6/raw/attempt-3/overruling__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl": "edc6c4ae5282cfcc5fd5759d0f6104f105203d140c62747de137572690da96b7",
+  "results/extension-a2/raw/attempt-1/overruling__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl": "4dcf7def2717419fa2ba177940a5669fb44db6c776ee430c854e5e582542696f",
+  "results/regen-a6/raw/attempt-3/overruling__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl": "9013b7377352bb865770fc1108c13eb6235f9b1637b2a9ce00bc615bdf09465c",
+  "results/extension-a2/raw/attempt-1/overruling__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl": "45b900955d67e221a19d6c649511309049f07fd806186a0d5f244b91021b845b",
+  "results/regen-a6/raw/attempt-3/overruling__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl": "9fc893357827a3a1cc60280b79afbeb885fcae319251ca9b172b5916fab1e018",
+  "results/extension-a1/raw/attempt-1/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl": "6faa7175a34fef48f4cb05e736593da86a93d065410f4f8f055eb592a63fd25e",
+  "results/regen-a6/raw/attempt-2/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl": "cf6d9d9c673e85c82ce54aa7d0209621aee245a39c3e139b40674a2f58b573fd",
+  "results/extension-a1/raw/attempt-1/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl": "12f3761e0835c24b11433553a45683300b4b3a918767eed7689c684bc16ee189",
+  "results/regen-a6/raw/attempt-2/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl": "7b805ca2667b8d8e6f96d3967d423dded9deaa898c7dc7ee6aa49b673aba6145",
+  "results/extension-a1/raw/attempt-1/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl": "68a74666cab84017e5e4271feb244f525e2bc989658effc3fdcdef32b659b705",
+  "results/regen-a6/raw/attempt-2/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl": "8bbabb135bee4860ac276b8d49cc26afbde5e6fba8bfa639d7b7e748fdd2317a",
+  "results/extension-a2/raw/attempt-1/overruling__gemma-2-9b-it__seed11.jsonl": "5d2e95e1c95479294ea1b392fdd3247589f277467c340cd170ebb19c7517f907",
+  "results/regen-a6/raw/attempt-1/overruling__gemma-2-9b-it__seed11.jsonl": "70c7615a5c756c687a39b6edc6e47b0f1bdb2c11284bcf16dcd155d9174c567d",
+  "results/extension-a3/raw/attempt-1/overruling__gemma-2-9b-it__seed12.jsonl": "051cb2cfb60afc7c325e03d0e63154e547d900c8ce0c378d5b9de0ced46b92c3",
+  "results/regen-a6/raw/attempt-1/overruling__gemma-2-9b-it__seed12.jsonl": "77cfda630d57d68dddfd1a935ed46f3ca906bee88a4ced381c4cdac38081afeb",
+  "results/extension-a3/raw/attempt-1/overruling__gemma-2-9b-it__seed13.jsonl": "75feece1b54adca7d9c4471a0f3c6f7cd911fe920ffb80be51398f7272f92c51",
+  "results/regen-a6/raw/attempt-1/overruling__gemma-2-9b-it__seed13.jsonl": "cfbf4f29e62b89a9f36b16386358d998fe6f87fb199fb1883f212a2e9aa78856",
+  "results/extension-a2/raw/attempt-1/headlines__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl": "fc2ae48798a12f57582156760f2d08fcb2d4af1cb7a049da17b5f2beeb13759b",
+  "results/regen-a6/raw/attempt-3/headlines__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl": "ef7bdaceca58e1b9db680bc4d82defd66ea119f97f5f3b681bbfdaaaa74989d9",
+  "results/extension-a2/raw/attempt-1/headlines__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl": "73e6462af841b9f544ed7c6e735c92fefd6054f92532ec166d82c024565221a2",
+  "results/regen-a6/raw/attempt-3/headlines__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl": "bdfd4318f901cf4f150c84a6b3c9a9dac3a619226a4b7ab535887296e2fde310",
+  "results/extension-a2/raw/attempt-1/headlines__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl": "c318bebc163a91b2ca8b6251a211a9da19d5cd44703c5a7ee6073e3f27f55230",
+  "results/regen-a6/raw/attempt-3/headlines__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl": "991ca6ea4ee7c73fd51523a12917dc952d1fb2946436fc4fe5abed907a85bdf2",
+  "results/extension-a1/raw/attempt-1/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl": "37872441fd465dc397eed322f22ef9aa37cdbdea266e591465fe9423d3f6629a",
+  "results/regen-a6/raw/attempt-2/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl": "475c497f28694aa0d8bfd1024399b15e0cf8702c35837e6a0389d4ae8432d92a",
+  "results/extension-a1/raw/attempt-1/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl": "7e5e64cacca05dec05e3fa1b88c25787862bafa775ceae6d10180a1eabafe18d",
+  "results/regen-a6/raw/attempt-2/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl": "56c6586b99ff5be22e467d305cb971e0b4482a1cee6ba0a7049f9ac52838b2b8",
+  "results/extension-a1/raw/attempt-1/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl": "cd7c02c1d8b7db72690a655e0e43f9e72c3ffe1281c2b71be993f74517a0d779",
+  "results/regen-a6/raw/attempt-2/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl": "521ce54824aa9eb5f03f12825d3888c7a7b207a6552928b0e403d6873ae45310",
+  "results/extension-a3/raw/attempt-1/headlines__gemma-2-9b-it__seed11.jsonl": "566ced3e0e0b6ce750f8251a6cc5947287fcbaa2491f9b0d5bdf31260d4f1ef0",
+  "results/regen-a6/raw/attempt-1/headlines__gemma-2-9b-it__seed11.jsonl": "95414482bc8b499b2aba6ff6a450be1dbbd4167c364f903d690b4e83be80a227",
+  "results/extension-a3/raw/attempt-1/headlines__gemma-2-9b-it__seed12.jsonl": "c2cd5bb0ab162600b31986de715094f4032807d734c19620833239efaf660faa",
+  "results/regen-a6/raw/attempt-1/headlines__gemma-2-9b-it__seed12.jsonl": "1bf5f7d9c50dcd47430e84dc9926be799286ee706cc1be4435d89a601e108f9d",
+  "results/extension-a3/raw/attempt-1/headlines__gemma-2-9b-it__seed13.jsonl": "6a53451990910b2959865c12dd84175210f6b808a782cf055a11a55ac05cabe9",
+  "results/regen-a6/raw/attempt-1/headlines__gemma-2-9b-it__seed13.jsonl": "41ed9816a8724a78a57d045533bdd715e56435ee95670389aca8efca4511ab54",
+  "results/regen-a6/compare.json": "b95c55bbe735f178cd42e719907a0fe7a0c1772356c8b0c5f7ee9fe548c2219f",
+  "results/regen-a6/analysis.json": "18f3bde4d555fbf6c9402a2afba51126e075ef2ba741e895901b99fcc323a649",
+  "results/regen-a6/rerun-generation.json": "c86c530e65920c49e455339c90f35f52161f135da1a5d5a748677942098d23d7",
+  "results/regen-a6/run-record.json": "77f8e204d8b1fb7925b5e39630220c16bc8c160c09698d906980f17a58be3257",
+  "results/regen-a6/progress.jsonl": "49e08180d8dd0344d53967950f706407db8dbddedbbf0ee06a161c1184a46ae3",
+  "results/extension-a3/analysis.json": "7ee3eb09908391ec24be082202109553a0155af4fd09743ab97ee540af08c999",
+  "PROTOCOL.md": "e29e592c541bd8e70f0361dfca9b3eb1edb30ff079e7db67e319b283cb5ce669",
+  "results/logs/chain-6.log": "ab368b20b4cc65e91c2ce53c4321fa1fa69d8c90dddd14cc4b805f7a39560765"
+ },
+ "passed": true,
+ "n_checks": 883,
+ "n_checks_ok": 883,
+ "checks": [
+  {
+   "name": "seal intact results/freeze.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "seal intact results/freeze-amendment-1.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "seal intact results/freeze-amendment-2.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "seal intact results/freeze-amendment-3.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "seal intact results/freeze-amendment-4.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "seal intact results/freeze-amendment-5.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "seal intact results/freeze-amendment-6.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "released csv sha256 results/single_models_overruling.csv",
+   "ok": true,
+   "detail": "7a29f59e250245b7"
+  },
+  {
+   "name": "released csv sha256 results/single_models_headlines.csv",
+   "ok": true,
+   "detail": "90b4aaa7e21107c5"
+  },
+  {
+   "name": "dataset sha256 overruling.csv",
+   "ok": true,
+   "detail": "17a083b8375d7a80"
+  },
+  {
+   "name": "dataset sha256 headlines-test.parquet",
+   "ok": true,
+   "detail": "bd12846a29dcd91c"
+  },
+  {
+   "name": "OVERRULING source rows 2,400 and test split 960",
+   "ok": true,
+   "detail": "2400"
+  },
+  {
+   "name": "PROTOCOL.md tolerances read as 0.98 and 0.05",
+   "ok": true,
+   "detail": "{'answer_agree_min_per_block': 0.98, 'primary_endpoint_abs': 0.05}"
+  },
+  {
+   "name": "first-run blocks pass the block checks",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling: prompt sha256 identical across seeds per model and row",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines: prompt sha256 identical across seeds per model and row",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "compare.json lists 18 blocks, one per task, model and seed",
+   "ok": true,
+   "detail": "18"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: regenerated block found under results/regen-a6",
+   "ok": true,
+   "detail": "results/regen-a6/raw/attempt-3/overruling__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: compare.json regenerated path",
+   "ok": true,
+   "detail": "found results/regen-a6/raw/attempt-3/overruling__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl reported results/regen-a6/raw/attempt-3/overruling__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: compare.json first-run path (AMENDMENT-3 lookup)",
+   "ok": true,
+   "detail": "found results/extension-a2/raw/attempt-1/overruling__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl reported results/extension-a2/raw/attempt-1/overruling__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: first and regenerated are different files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: rows",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: rows_first",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: rows_regenerated",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: answer_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: content_identical",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: eval_count_equal",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: correct_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: same prompt sha256 per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: same per-call seed per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: per-row wall time differs from the first run on at least 90% of rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: receipt exists, exit 0, not timed out",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: receipt command names this task, model, seed and output",
+   "ok": true,
+   "detail": "./scripts/tier1_block_a3.py --task overruling --model meta-llama/Meta-Llama-3-8B-Instruct-Lite --seed 11 --rows cohort --out ./results/regen-a6/raw/attempt-3/overruling__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: receipt stdout row count and seconds match the block",
+   "ok": true,
+   "detail": "stdout ('960', '648.7') rows 960 sum 648.5"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: summed row seconds between 0.9 and 1.0 of the receipt's wall time",
+   "ok": true,
+   "detail": "648.5 of 656.8"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: progress block event with exit 0 and the receipt's seconds",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: file written inside the chain-6 window",
+   "ok": true,
+   "detail": "1797217470.4347246"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: rows carry one model tag, the one its start event loaded",
+   "ok": true,
+   "detail": "['llama3:8b-instruct-q4_K_M']"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: regenerated block found under results/regen-a6",
+   "ok": true,
+   "detail": "results/regen-a6/raw/attempt-3/overruling__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: compare.json regenerated path",
+   "ok": true,
+   "detail": "found results/regen-a6/raw/attempt-3/overruling__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl reported results/regen-a6/raw/attempt-3/overruling__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: compare.json first-run path (AMENDMENT-3 lookup)",
+   "ok": true,
+   "detail": "found results/extension-a2/raw/attempt-1/overruling__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl reported results/extension-a2/raw/attempt-1/overruling__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: first and regenerated are different files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: rows",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: rows_first",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: rows_regenerated",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: answer_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: content_identical",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: eval_count_equal",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: correct_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: same prompt sha256 per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: same per-call seed per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: per-row wall time differs from the first run on at least 90% of rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: receipt exists, exit 0, not timed out",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: receipt command names this task, model, seed and output",
+   "ok": true,
+   "detail": "./scripts/tier1_block_a3.py --task overruling --model meta-llama/Meta-Llama-3-8B-Instruct-Lite --seed 12 --rows cohort --out ./results/regen-a6/raw/attempt-3/overruling__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: receipt stdout row count and seconds match the block",
+   "ok": true,
+   "detail": "stdout ('960', '610.3') rows 960 sum 610.2"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: summed row seconds between 0.9 and 1.0 of the receipt's wall time",
+   "ok": true,
+   "detail": "610.2 of 619.8"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: progress block event with exit 0 and the receipt's seconds",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: file written inside the chain-6 window",
+   "ok": true,
+   "detail": "1797218090.3205063"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: rows carry one model tag, the one its start event loaded",
+   "ok": true,
+   "detail": "['llama3:8b-instruct-q4_K_M']"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: regenerated block found under results/regen-a6",
+   "ok": true,
+   "detail": "results/regen-a6/raw/attempt-3/overruling__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: compare.json regenerated path",
+   "ok": true,
+   "detail": "found results/regen-a6/raw/attempt-3/overruling__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl reported results/regen-a6/raw/attempt-3/overruling__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: compare.json first-run path (AMENDMENT-3 lookup)",
+   "ok": true,
+   "detail": "found results/extension-a2/raw/attempt-1/overruling__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl reported results/extension-a2/raw/attempt-1/overruling__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: first and regenerated are different files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: rows",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: rows_first",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: rows_regenerated",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: answer_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: content_identical",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: eval_count_equal",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: correct_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: same prompt sha256 per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: same per-call seed per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: per-row wall time differs from the first run on at least 90% of rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: receipt exists, exit 0, not timed out",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: receipt command names this task, model, seed and output",
+   "ok": true,
+   "detail": "./scripts/tier1_block_a3.py --task overruling --model meta-llama/Meta-Llama-3-8B-Instruct-Lite --seed 13 --rows cohort --out ./results/regen-a6/raw/attempt-3/overruling__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: receipt stdout row count and seconds match the block",
+   "ok": true,
+   "detail": "stdout ('960', '600.8') rows 960 sum 600.6"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: summed row seconds between 0.9 and 1.0 of the receipt's wall time",
+   "ok": true,
+   "detail": "600.6 of 606.2"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: progress block event with exit 0 and the receipt's seconds",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: file written inside the chain-6 window",
+   "ok": true,
+   "detail": "1797218696.4734452"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: rows carry one model tag, the one its start event loaded",
+   "ok": true,
+   "detail": "['llama3:8b-instruct-q4_K_M']"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: regenerated block found under results/regen-a6",
+   "ok": true,
+   "detail": "results/regen-a6/raw/attempt-2/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: compare.json regenerated path",
+   "ok": true,
+   "detail": "found results/regen-a6/raw/attempt-2/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl reported results/regen-a6/raw/attempt-2/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: compare.json first-run path (AMENDMENT-3 lookup)",
+   "ok": true,
+   "detail": "found results/extension-a1/raw/attempt-1/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl reported results/extension-a1/raw/attempt-1/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: first and regenerated are different files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: rows",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: rows_first",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: rows_regenerated",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: answer_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: content_identical",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: eval_count_equal",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: correct_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: same prompt sha256 per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: same per-call seed per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: per-row wall time differs from the first run on at least 90% of rows",
+   "ok": true,
+   "detail": "959 of 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: receipt exists, exit 0, not timed out",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: receipt command names this task, model, seed and output",
+   "ok": true,
+   "detail": "./scripts/tier1_block_a3.py --task overruling --model meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo --seed 11 --rows cohort --out ./results/regen-a6/raw/attempt-2/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: receipt stdout row count and seconds match the block",
+   "ok": true,
+   "detail": "stdout ('960', '717.8') rows 960 sum 717.6"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: summed row seconds between 0.9 and 1.0 of the receipt's wall time",
+   "ok": true,
+   "detail": "717.6 of 724.3"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: progress block event with exit 0 and the receipt's seconds",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: file written inside the chain-6 window",
+   "ok": true,
+   "detail": "1797212827.9679115"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: rows carry one model tag, the one its start event loaded",
+   "ok": true,
+   "detail": "['llama3.1:8b-instruct-q4_K_M']"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: regenerated block found under results/regen-a6",
+   "ok": true,
+   "detail": "results/regen-a6/raw/attempt-2/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: compare.json regenerated path",
+   "ok": true,
+   "detail": "found results/regen-a6/raw/attempt-2/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl reported results/regen-a6/raw/attempt-2/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: compare.json first-run path (AMENDMENT-3 lookup)",
+   "ok": true,
+   "detail": "found results/extension-a1/raw/attempt-1/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl reported results/extension-a1/raw/attempt-1/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: first and regenerated are different files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: rows",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: rows_first",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: rows_regenerated",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: answer_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: content_identical",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: eval_count_equal",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: correct_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: same prompt sha256 per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: same per-call seed per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: per-row wall time differs from the first run on at least 90% of rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: receipt exists, exit 0, not timed out",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: receipt command names this task, model, seed and output",
+   "ok": true,
+   "detail": "./scripts/tier1_block_a3.py --task overruling --model meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo --seed 12 --rows cohort --out ./results/regen-a6/raw/attempt-2/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: receipt stdout row count and seconds match the block",
+   "ok": true,
+   "detail": "stdout ('960', '732.6') rows 960 sum 732.4"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: summed row seconds between 0.9 and 1.0 of the receipt's wall time",
+   "ok": true,
+   "detail": "732.4 of 744.9"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: progress block event with exit 0 and the receipt's seconds",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: file written inside the chain-6 window",
+   "ok": true,
+   "detail": "1797213572.6496618"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: rows carry one model tag, the one its start event loaded",
+   "ok": true,
+   "detail": "['llama3.1:8b-instruct-q4_K_M']"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: regenerated block found under results/regen-a6",
+   "ok": true,
+   "detail": "results/regen-a6/raw/attempt-2/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: compare.json regenerated path",
+   "ok": true,
+   "detail": "found results/regen-a6/raw/attempt-2/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl reported results/regen-a6/raw/attempt-2/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: compare.json first-run path (AMENDMENT-3 lookup)",
+   "ok": true,
+   "detail": "found results/extension-a1/raw/attempt-1/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl reported results/extension-a1/raw/attempt-1/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: first and regenerated are different files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: rows",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: rows_first",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: rows_regenerated",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: answer_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: content_identical",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: eval_count_equal",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: correct_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: same prompt sha256 per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: same per-call seed per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: per-row wall time differs from the first run on at least 90% of rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: receipt exists, exit 0, not timed out",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: receipt command names this task, model, seed and output",
+   "ok": true,
+   "detail": "./scripts/tier1_block_a3.py --task overruling --model meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo --seed 13 --rows cohort --out ./results/regen-a6/raw/attempt-2/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: receipt stdout row count and seconds match the block",
+   "ok": true,
+   "detail": "stdout ('960', '794.9') rows 960 sum 794.6"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: summed row seconds between 0.9 and 1.0 of the receipt's wall time",
+   "ok": true,
+   "detail": "794.6 of 808.7"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: progress block event with exit 0 and the receipt's seconds",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: file written inside the chain-6 window",
+   "ok": true,
+   "detail": "1797214381.3153653"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: rows carry one model tag, the one its start event loaded",
+   "ok": true,
+   "detail": "['llama3.1:8b-instruct-q4_K_M']"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: regenerated block found under results/regen-a6",
+   "ok": true,
+   "detail": "results/regen-a6/raw/attempt-1/overruling__gemma-2-9b-it__seed11.jsonl"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: compare.json regenerated path",
+   "ok": true,
+   "detail": "found results/regen-a6/raw/attempt-1/overruling__gemma-2-9b-it__seed11.jsonl reported results/regen-a6/raw/attempt-1/overruling__gemma-2-9b-it__seed11.jsonl"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: compare.json first-run path (AMENDMENT-3 lookup)",
+   "ok": true,
+   "detail": "found results/extension-a2/raw/attempt-1/overruling__gemma-2-9b-it__seed11.jsonl reported results/extension-a2/raw/attempt-1/overruling__gemma-2-9b-it__seed11.jsonl"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: first and regenerated are different files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: rows",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: rows_first",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: rows_regenerated",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: answer_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: content_identical",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: eval_count_equal",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: correct_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: same prompt sha256 per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: same per-call seed per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: per-row wall time differs from the first run on at least 90% of rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: receipt exists, exit 0, not timed out",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: receipt command names this task, model, seed and output",
+   "ok": true,
+   "detail": "./scripts/tier1_block_a3.py --task overruling --model google/gemma-2-9b-it --seed 11 --rows cohort --out ./results/regen-a6/raw/attempt-1/overruling__gemma-2-9b-it__seed11.jsonl"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: receipt stdout row count and seconds match the block",
+   "ok": true,
+   "detail": "stdout ('960', '1691.3') rows 960 sum 1691.1"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: summed row seconds between 0.9 and 1.0 of the receipt's wall time",
+   "ok": true,
+   "detail": "1691.1 of 1695.9"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: progress block event with exit 0 and the receipt's seconds",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: file written inside the chain-6 window",
+   "ok": true,
+   "detail": "1797203415.6189826"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: rows carry one model tag, the one its start event loaded",
+   "ok": true,
+   "detail": "['gemma2:9b-instruct-q4_K_M']"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: regenerated block found under results/regen-a6",
+   "ok": true,
+   "detail": "results/regen-a6/raw/attempt-1/overruling__gemma-2-9b-it__seed12.jsonl"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: compare.json regenerated path",
+   "ok": true,
+   "detail": "found results/regen-a6/raw/attempt-1/overruling__gemma-2-9b-it__seed12.jsonl reported results/regen-a6/raw/attempt-1/overruling__gemma-2-9b-it__seed12.jsonl"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: compare.json first-run path (AMENDMENT-3 lookup)",
+   "ok": true,
+   "detail": "found results/extension-a3/raw/attempt-1/overruling__gemma-2-9b-it__seed12.jsonl reported results/extension-a3/raw/attempt-1/overruling__gemma-2-9b-it__seed12.jsonl"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: first and regenerated are different files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: rows",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: rows_first",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: rows_regenerated",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: answer_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: content_identical",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: eval_count_equal",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: correct_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: same prompt sha256 per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: same per-call seed per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: per-row wall time differs from the first run on at least 90% of rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: receipt exists, exit 0, not timed out",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: receipt command names this task, model, seed and output",
+   "ok": true,
+   "detail": "./scripts/tier1_block_a3.py --task overruling --model google/gemma-2-9b-it --seed 12 --rows cohort --out ./results/regen-a6/raw/attempt-1/overruling__gemma-2-9b-it__seed12.jsonl"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: receipt stdout row count and seconds match the block",
+   "ok": true,
+   "detail": "stdout ('960', '1708.6') rows 960 sum 1708.4"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: summed row seconds between 0.9 and 1.0 of the receipt's wall time",
+   "ok": true,
+   "detail": "1708.4 of 1715.3"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: progress block event with exit 0 and the receipt's seconds",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: file written inside the chain-6 window",
+   "ok": true,
+   "detail": "1797205130.9604754"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: rows carry one model tag, the one its start event loaded",
+   "ok": true,
+   "detail": "['gemma2:9b-instruct-q4_K_M']"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: regenerated block found under results/regen-a6",
+   "ok": true,
+   "detail": "results/regen-a6/raw/attempt-1/overruling__gemma-2-9b-it__seed13.jsonl"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: compare.json regenerated path",
+   "ok": true,
+   "detail": "found results/regen-a6/raw/attempt-1/overruling__gemma-2-9b-it__seed13.jsonl reported results/regen-a6/raw/attempt-1/overruling__gemma-2-9b-it__seed13.jsonl"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: compare.json first-run path (AMENDMENT-3 lookup)",
+   "ok": true,
+   "detail": "found results/extension-a3/raw/attempt-1/overruling__gemma-2-9b-it__seed13.jsonl reported results/extension-a3/raw/attempt-1/overruling__gemma-2-9b-it__seed13.jsonl"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: first and regenerated are different files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: rows",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: rows_first",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: rows_regenerated",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: answer_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: content_identical",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: eval_count_equal",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: correct_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: same prompt sha256 per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: same per-call seed per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: per-row wall time differs from the first run on at least 90% of rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: receipt exists, exit 0, not timed out",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: receipt command names this task, model, seed and output",
+   "ok": true,
+   "detail": "./scripts/tier1_block_a3.py --task overruling --model google/gemma-2-9b-it --seed 13 --rows cohort --out ./results/regen-a6/raw/attempt-1/overruling__gemma-2-9b-it__seed13.jsonl"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: receipt stdout row count and seconds match the block",
+   "ok": true,
+   "detail": "stdout ('960', '1742.3') rows 960 sum 1742.1"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: summed row seconds between 0.9 and 1.0 of the receipt's wall time",
+   "ok": true,
+   "detail": "1742.1 of 1747.2"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: progress block event with exit 0 and the receipt's seconds",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: file written inside the chain-6 window",
+   "ok": true,
+   "detail": "1797206878.093958"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: rows carry one model tag, the one its start event loaded",
+   "ok": true,
+   "detail": "['gemma2:9b-instruct-q4_K_M']"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: regenerated block found under results/regen-a6",
+   "ok": true,
+   "detail": "results/regen-a6/raw/attempt-3/headlines__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: compare.json regenerated path",
+   "ok": true,
+   "detail": "found results/regen-a6/raw/attempt-3/headlines__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl reported results/regen-a6/raw/attempt-3/headlines__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: compare.json first-run path (AMENDMENT-3 lookup)",
+   "ok": true,
+   "detail": "found results/extension-a2/raw/attempt-1/headlines__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl reported results/extension-a2/raw/attempt-1/headlines__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: first and regenerated are different files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: rows",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: rows_first",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: rows_regenerated",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: answer_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: content_identical",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: eval_count_equal",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: correct_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: same prompt sha256 per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: same per-call seed per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: per-row wall time differs from the first run on at least 90% of rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: receipt exists, exit 0, not timed out",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: receipt command names this task, model, seed and output",
+   "ok": true,
+   "detail": "./scripts/tier1_block_a3.py --task headlines --model meta-llama/Meta-Llama-3-8B-Instruct-Lite --seed 11 --rows cohort --out ./results/regen-a6/raw/attempt-3/headlines__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: receipt stdout row count and seconds match the block",
+   "ok": true,
+   "detail": "stdout ('1000', '520.1') rows 1000 sum 519.9"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: summed row seconds between 0.9 and 1.0 of the receipt's wall time",
+   "ok": true,
+   "detail": "519.9 of 526.7"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: progress block event with exit 0 and the receipt's seconds",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: file written inside the chain-6 window",
+   "ok": true,
+   "detail": "1797219223.2052696"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: rows carry one model tag, the one its start event loaded",
+   "ok": true,
+   "detail": "['llama3:8b-instruct-q4_K_M']"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: regenerated block found under results/regen-a6",
+   "ok": true,
+   "detail": "results/regen-a6/raw/attempt-3/headlines__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: compare.json regenerated path",
+   "ok": true,
+   "detail": "found results/regen-a6/raw/attempt-3/headlines__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl reported results/regen-a6/raw/attempt-3/headlines__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: compare.json first-run path (AMENDMENT-3 lookup)",
+   "ok": true,
+   "detail": "found results/extension-a2/raw/attempt-1/headlines__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl reported results/extension-a2/raw/attempt-1/headlines__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: first and regenerated are different files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: rows",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: rows_first",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: rows_regenerated",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: answer_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: content_identical",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: eval_count_equal",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: correct_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: same prompt sha256 per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: same per-call seed per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: per-row wall time differs from the first run on at least 90% of rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: receipt exists, exit 0, not timed out",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: receipt command names this task, model, seed and output",
+   "ok": true,
+   "detail": "./scripts/tier1_block_a3.py --task headlines --model meta-llama/Meta-Llama-3-8B-Instruct-Lite --seed 12 --rows cohort --out ./results/regen-a6/raw/attempt-3/headlines__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: receipt stdout row count and seconds match the block",
+   "ok": true,
+   "detail": "stdout ('1000', '501.4') rows 1000 sum 501.2"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: summed row seconds between 0.9 and 1.0 of the receipt's wall time",
+   "ok": true,
+   "detail": "501.2 of 508.5"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: progress block event with exit 0 and the receipt's seconds",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: file written inside the chain-6 window",
+   "ok": true,
+   "detail": "1797219731.6595097"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: rows carry one model tag, the one its start event loaded",
+   "ok": true,
+   "detail": "['llama3:8b-instruct-q4_K_M']"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: regenerated block found under results/regen-a6",
+   "ok": true,
+   "detail": "results/regen-a6/raw/attempt-3/headlines__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: compare.json regenerated path",
+   "ok": true,
+   "detail": "found results/regen-a6/raw/attempt-3/headlines__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl reported results/regen-a6/raw/attempt-3/headlines__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: compare.json first-run path (AMENDMENT-3 lookup)",
+   "ok": true,
+   "detail": "found results/extension-a2/raw/attempt-1/headlines__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl reported results/extension-a2/raw/attempt-1/headlines__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: first and regenerated are different files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: rows",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: rows_first",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: rows_regenerated",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: answer_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: content_identical",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: eval_count_equal",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: correct_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: same prompt sha256 per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: same per-call seed per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: per-row wall time differs from the first run on at least 90% of rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: receipt exists, exit 0, not timed out",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: receipt command names this task, model, seed and output",
+   "ok": true,
+   "detail": "./scripts/tier1_block_a3.py --task headlines --model meta-llama/Meta-Llama-3-8B-Instruct-Lite --seed 13 --rows cohort --out ./results/regen-a6/raw/attempt-3/headlines__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: receipt stdout row count and seconds match the block",
+   "ok": true,
+   "detail": "stdout ('1000', '507.4') rows 1000 sum 507.3"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: summed row seconds between 0.9 and 1.0 of the receipt's wall time",
+   "ok": true,
+   "detail": "507.3 of 513.1"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: progress block event with exit 0 and the receipt's seconds",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: file written inside the chain-6 window",
+   "ok": true,
+   "detail": "1797220244.7915285"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: rows carry one model tag, the one its start event loaded",
+   "ok": true,
+   "detail": "['llama3:8b-instruct-q4_K_M']"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: regenerated block found under results/regen-a6",
+   "ok": true,
+   "detail": "results/regen-a6/raw/attempt-2/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: compare.json regenerated path",
+   "ok": true,
+   "detail": "found results/regen-a6/raw/attempt-2/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl reported results/regen-a6/raw/attempt-2/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: compare.json first-run path (AMENDMENT-3 lookup)",
+   "ok": true,
+   "detail": "found results/extension-a1/raw/attempt-1/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl reported results/extension-a1/raw/attempt-1/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: first and regenerated are different files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: rows",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: rows_first",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: rows_regenerated",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: answer_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: content_identical",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: eval_count_equal",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: correct_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: same prompt sha256 per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: same per-call seed per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: per-row wall time differs from the first run on at least 90% of rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: receipt exists, exit 0, not timed out",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: receipt command names this task, model, seed and output",
+   "ok": true,
+   "detail": "./scripts/tier1_block_a3.py --task headlines --model meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo --seed 11 --rows cohort --out ./results/regen-a6/raw/attempt-2/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: receipt stdout row count and seconds match the block",
+   "ok": true,
+   "detail": "stdout ('1000', '703.8') rows 1000 sum 703.6"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: summed row seconds between 0.9 and 1.0 of the receipt's wall time",
+   "ok": true,
+   "detail": "703.6 of 717.8"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: progress block event with exit 0 and the receipt's seconds",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: file written inside the chain-6 window",
+   "ok": true,
+   "detail": "1797215099.3513815"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: rows carry one model tag, the one its start event loaded",
+   "ok": true,
+   "detail": "['llama3.1:8b-instruct-q4_K_M']"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: regenerated block found under results/regen-a6",
+   "ok": true,
+   "detail": "results/regen-a6/raw/attempt-2/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: compare.json regenerated path",
+   "ok": true,
+   "detail": "found results/regen-a6/raw/attempt-2/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl reported results/regen-a6/raw/attempt-2/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: compare.json first-run path (AMENDMENT-3 lookup)",
+   "ok": true,
+   "detail": "found results/extension-a1/raw/attempt-1/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl reported results/extension-a1/raw/attempt-1/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: first and regenerated are different files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: rows",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: rows_first",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: rows_regenerated",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: answer_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: content_identical",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: eval_count_equal",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: correct_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: same prompt sha256 per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: same per-call seed per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: per-row wall time differs from the first run on at least 90% of rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: receipt exists, exit 0, not timed out",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: receipt command names this task, model, seed and output",
+   "ok": true,
+   "detail": "./scripts/tier1_block_a3.py --task headlines --model meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo --seed 12 --rows cohort --out ./results/regen-a6/raw/attempt-2/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: receipt stdout row count and seconds match the block",
+   "ok": true,
+   "detail": "stdout ('1000', '664.0') rows 1000 sum 663.8"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: summed row seconds between 0.9 and 1.0 of the receipt's wall time",
+   "ok": true,
+   "detail": "663.8 of 673.0"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: progress block event with exit 0 and the receipt's seconds",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: file written inside the chain-6 window",
+   "ok": true,
+   "detail": "1797215772.3343537"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: rows carry one model tag, the one its start event loaded",
+   "ok": true,
+   "detail": "['llama3.1:8b-instruct-q4_K_M']"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: regenerated block found under results/regen-a6",
+   "ok": true,
+   "detail": "results/regen-a6/raw/attempt-2/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: compare.json regenerated path",
+   "ok": true,
+   "detail": "found results/regen-a6/raw/attempt-2/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl reported results/regen-a6/raw/attempt-2/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: compare.json first-run path (AMENDMENT-3 lookup)",
+   "ok": true,
+   "detail": "found results/extension-a1/raw/attempt-1/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl reported results/extension-a1/raw/attempt-1/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: first and regenerated are different files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: rows",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: rows_first",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: rows_regenerated",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: answer_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: content_identical",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: eval_count_equal",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: correct_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: same prompt sha256 per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: same per-call seed per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: per-row wall time differs from the first run on at least 90% of rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: receipt exists, exit 0, not timed out",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: receipt command names this task, model, seed and output",
+   "ok": true,
+   "detail": "./scripts/tier1_block_a3.py --task headlines --model meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo --seed 13 --rows cohort --out ./results/regen-a6/raw/attempt-2/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: receipt stdout row count and seconds match the block",
+   "ok": true,
+   "detail": "stdout ('1000', '640.4') rows 1000 sum 640.2"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: summed row seconds between 0.9 and 1.0 of the receipt's wall time",
+   "ok": true,
+   "detail": "640.2 of 649.3"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: progress block event with exit 0 and the receipt's seconds",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: file written inside the chain-6 window",
+   "ok": true,
+   "detail": "1797216421.6414433"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: rows carry one model tag, the one its start event loaded",
+   "ok": true,
+   "detail": "['llama3.1:8b-instruct-q4_K_M']"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: regenerated block found under results/regen-a6",
+   "ok": true,
+   "detail": "results/regen-a6/raw/attempt-1/headlines__gemma-2-9b-it__seed11.jsonl"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: compare.json regenerated path",
+   "ok": true,
+   "detail": "found results/regen-a6/raw/attempt-1/headlines__gemma-2-9b-it__seed11.jsonl reported results/regen-a6/raw/attempt-1/headlines__gemma-2-9b-it__seed11.jsonl"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: compare.json first-run path (AMENDMENT-3 lookup)",
+   "ok": true,
+   "detail": "found results/extension-a3/raw/attempt-1/headlines__gemma-2-9b-it__seed11.jsonl reported results/extension-a3/raw/attempt-1/headlines__gemma-2-9b-it__seed11.jsonl"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: first and regenerated are different files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: rows",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: rows_first",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: rows_regenerated",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: answer_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: content_identical",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: eval_count_equal",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: correct_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: same prompt sha256 per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: same per-call seed per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: per-row wall time differs from the first run on at least 90% of rows",
+   "ok": true,
+   "detail": "997 of 1000"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: receipt exists, exit 0, not timed out",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: receipt command names this task, model, seed and output",
+   "ok": true,
+   "detail": "./scripts/tier1_block_a3.py --task headlines --model google/gemma-2-9b-it --seed 11 --rows cohort --out ./results/regen-a6/raw/attempt-1/headlines__gemma-2-9b-it__seed11.jsonl"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: receipt stdout row count and seconds match the block",
+   "ok": true,
+   "detail": "stdout ('1000', '1604.3') rows 1000 sum 1604.1"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: summed row seconds between 0.9 and 1.0 of the receipt's wall time",
+   "ok": true,
+   "detail": "1604.1 of 1610.0"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: progress block event with exit 0 and the receipt's seconds",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: file written inside the chain-6 window",
+   "ok": true,
+   "detail": "1797208487.6954827"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: rows carry one model tag, the one its start event loaded",
+   "ok": true,
+   "detail": "['gemma2:9b-instruct-q4_K_M']"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: regenerated block found under results/regen-a6",
+   "ok": true,
+   "detail": "results/regen-a6/raw/attempt-1/headlines__gemma-2-9b-it__seed12.jsonl"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: compare.json regenerated path",
+   "ok": true,
+   "detail": "found results/regen-a6/raw/attempt-1/headlines__gemma-2-9b-it__seed12.jsonl reported results/regen-a6/raw/attempt-1/headlines__gemma-2-9b-it__seed12.jsonl"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: compare.json first-run path (AMENDMENT-3 lookup)",
+   "ok": true,
+   "detail": "found results/extension-a3/raw/attempt-1/headlines__gemma-2-9b-it__seed12.jsonl reported results/extension-a3/raw/attempt-1/headlines__gemma-2-9b-it__seed12.jsonl"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: first and regenerated are different files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: rows",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: rows_first",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: rows_regenerated",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: answer_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: content_identical",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: eval_count_equal",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: correct_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: same prompt sha256 per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: same per-call seed per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: per-row wall time differs from the first run on at least 90% of rows",
+   "ok": true,
+   "detail": "999 of 1000"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: receipt exists, exit 0, not timed out",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: receipt command names this task, model, seed and output",
+   "ok": true,
+   "detail": "./scripts/tier1_block_a3.py --task headlines --model google/gemma-2-9b-it --seed 12 --rows cohort --out ./results/regen-a6/raw/attempt-1/headlines__gemma-2-9b-it__seed12.jsonl"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: receipt stdout row count and seconds match the block",
+   "ok": true,
+   "detail": "stdout ('1000', '1637.7') rows 1000 sum 1637.5"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: summed row seconds between 0.9 and 1.0 of the receipt's wall time",
+   "ok": true,
+   "detail": "1637.5 of 1649.6"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: progress block event with exit 0 and the receipt's seconds",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: file written inside the chain-6 window",
+   "ok": true,
+   "detail": "1797210137.5200102"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: rows carry one model tag, the one its start event loaded",
+   "ok": true,
+   "detail": "['gemma2:9b-instruct-q4_K_M']"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: regenerated block found under results/regen-a6",
+   "ok": true,
+   "detail": "results/regen-a6/raw/attempt-1/headlines__gemma-2-9b-it__seed13.jsonl"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: compare.json regenerated path",
+   "ok": true,
+   "detail": "found results/regen-a6/raw/attempt-1/headlines__gemma-2-9b-it__seed13.jsonl reported results/regen-a6/raw/attempt-1/headlines__gemma-2-9b-it__seed13.jsonl"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: compare.json first-run path (AMENDMENT-3 lookup)",
+   "ok": true,
+   "detail": "found results/extension-a3/raw/attempt-1/headlines__gemma-2-9b-it__seed13.jsonl reported results/extension-a3/raw/attempt-1/headlines__gemma-2-9b-it__seed13.jsonl"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: first and regenerated are different files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: rows",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: rows_first",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: rows_regenerated",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: answer_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: content_identical",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: eval_count_equal",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: correct_agree",
+   "ok": true,
+   "detail": "recomputed 1.0 reported 1.0 tol 1e-12"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: same prompt sha256 per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: same per-call seed per row as the first run",
+   "ok": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: per-row wall time differs from the first run on at least 90% of rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: receipt exists, exit 0, not timed out",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: receipt command names this task, model, seed and output",
+   "ok": true,
+   "detail": "./scripts/tier1_block_a3.py --task headlines --model google/gemma-2-9b-it --seed 13 --rows cohort --out ./results/regen-a6/raw/attempt-1/headlines__gemma-2-9b-it__seed13.jsonl"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: receipt stdout row count and seconds match the block",
+   "ok": true,
+   "detail": "stdout ('1000', '1595.4') rows 1000 sum 1595.2"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: summed row seconds between 0.9 and 1.0 of the receipt's wall time",
+   "ok": true,
+   "detail": "1595.2 of 1603.3"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: progress block event with exit 0 and the receipt's seconds",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: file written inside the chain-6 window",
+   "ok": true,
+   "detail": "1797211740.407388"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: rows carry one model tag, the one its start event loaded",
+   "ok": true,
+   "detail": "['gemma2:9b-instruct-q4_K_M']"
+  },
+  {
+   "name": "Meta-Llama-3-8B-Instruct-Lite: a start event that ran blocks",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "Meta-Llama-3-8B-Instruct-Lite attempt 3: digest equals the first run's (read from first-run progress)",
+   "ok": true,
+   "detail": "9b8f3f3385bf vs ['9b8f3f3385bf']"
+  },
+  {
+   "name": "Meta-Llama-3-8B-Instruct-Lite attempt 3: context_length and num_ctx 8192",
+   "ok": true,
+   "detail": "8192 8192"
+  },
+  {
+   "name": "Meta-Llama-3-8B-Instruct-Lite attempt 3: shared server and the fresh venv",
+   "ok": true,
+   "detail": "http://127.0.0.1:11434 ./.venv-regen/bin/python"
+  },
+  {
+   "name": "Meta-Llama-3.1-8B-Instruct-Turbo: a start event that ran blocks",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "Meta-Llama-3.1-8B-Instruct-Turbo attempt 2: digest equals the first run's (read from first-run progress)",
+   "ok": true,
+   "detail": "46e0c10c039e vs ['46e0c10c039e']"
+  },
+  {
+   "name": "Meta-Llama-3.1-8B-Instruct-Turbo attempt 2: context_length and num_ctx 8192",
+   "ok": true,
+   "detail": "8192 8192"
+  },
+  {
+   "name": "Meta-Llama-3.1-8B-Instruct-Turbo attempt 2: shared server and the fresh venv",
+   "ok": true,
+   "detail": "http://127.0.0.1:11434 ./.venv-regen/bin/python"
+  },
+  {
+   "name": "gemma-2-9b-it: a start event that ran blocks",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "gemma-2-9b-it attempt 1: digest equals the first run's (read from first-run progress)",
+   "ok": true,
+   "detail": "c20bec88025f vs ['c20bec88025f']"
+  },
+  {
+   "name": "gemma-2-9b-it attempt 1: context_length and num_ctx 8192",
+   "ok": true,
+   "detail": "8192 8192"
+  },
+  {
+   "name": "gemma-2-9b-it attempt 1: shared server and the fresh venv",
+   "ok": true,
+   "detail": "http://127.0.0.1:11434 ./.venv-regen/bin/python"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3-8B-Instruct-Lite|seed11: n",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3-8B-Instruct-Lite|seed11: correct",
+   "ok": true,
+   "detail": "recomputed 903 reported 903"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3-8B-Instruct-Lite|seed11: empty",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3-8B-Instruct-Lite|seed11: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3-8B-Instruct-Lite|seed11: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 4800 reported 4800"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3-8B-Instruct-Lite|seed12: n",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3-8B-Instruct-Lite|seed12: correct",
+   "ok": true,
+   "detail": "recomputed 900 reported 900"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3-8B-Instruct-Lite|seed12: empty",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3-8B-Instruct-Lite|seed12: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3-8B-Instruct-Lite|seed12: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 4800 reported 4800"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3-8B-Instruct-Lite|seed13: n",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3-8B-Instruct-Lite|seed13: correct",
+   "ok": true,
+   "detail": "recomputed 898 reported 898"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3-8B-Instruct-Lite|seed13: empty",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3-8B-Instruct-Lite|seed13: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3-8B-Instruct-Lite|seed13: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 4800 reported 4800"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed11: n",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed11: correct",
+   "ok": true,
+   "detail": "recomputed 857 reported 857"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed11: empty",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed11: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed11: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 4800 reported 4800"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed12: n",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed12: correct",
+   "ok": true,
+   "detail": "recomputed 847 reported 847"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed12: empty",
+   "ok": true,
+   "detail": "recomputed 1 reported 1"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed12: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed12: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 4818 reported 4818"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed13: n",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed13: correct",
+   "ok": true,
+   "detail": "recomputed 853 reported 853"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed13: empty",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed13: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "regenerated overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed13: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 4800 reported 4800"
+  },
+  {
+   "name": "regenerated overruling gemma-2-9b-it|seed11: n",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "regenerated overruling gemma-2-9b-it|seed11: correct",
+   "ok": true,
+   "detail": "recomputed 922 reported 922"
+  },
+  {
+   "name": "regenerated overruling gemma-2-9b-it|seed11: empty",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "regenerated overruling gemma-2-9b-it|seed11: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "regenerated overruling gemma-2-9b-it|seed11: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 6720 reported 6720"
+  },
+  {
+   "name": "regenerated overruling gemma-2-9b-it|seed12: n",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "regenerated overruling gemma-2-9b-it|seed12: correct",
+   "ok": true,
+   "detail": "recomputed 923 reported 923"
+  },
+  {
+   "name": "regenerated overruling gemma-2-9b-it|seed12: empty",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "regenerated overruling gemma-2-9b-it|seed12: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "regenerated overruling gemma-2-9b-it|seed12: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 6720 reported 6720"
+  },
+  {
+   "name": "regenerated overruling gemma-2-9b-it|seed13: n",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "regenerated overruling gemma-2-9b-it|seed13: correct",
+   "ok": true,
+   "detail": "recomputed 925 reported 925"
+  },
+  {
+   "name": "regenerated overruling gemma-2-9b-it|seed13: empty",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "regenerated overruling gemma-2-9b-it|seed13: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "regenerated overruling gemma-2-9b-it|seed13: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 6720 reported 6720"
+  },
+  {
+   "name": "regenerated overruling: discordant rows",
+   "ok": true,
+   "detail": "recomputed 102 reported 102"
+  },
+  {
+   "name": "regenerated overruling: deferral rate seed 11",
+   "ok": true,
+   "detail": "recomputed 0.115625 reported 0.115625 tol 1e-12"
+  },
+  {
+   "name": "compare.json overruling: regenerated deferral rate seed 11",
+   "ok": true,
+   "detail": "recomputed 0.115625 reported 0.115625 tol 1e-12"
+  },
+  {
+   "name": "compare.json overruling: first deferral rate seed 11",
+   "ok": true,
+   "detail": "recomputed 0.115625 reported 0.115625 tol 1e-12"
+  },
+  {
+   "name": "regenerated overruling: deferral rate seed 12",
+   "ok": true,
+   "detail": "recomputed 0.12395833333333334 reported 0.12395833333333334 tol 1e-12"
+  },
+  {
+   "name": "compare.json overruling: regenerated deferral rate seed 12",
+   "ok": true,
+   "detail": "recomputed 0.12395833333333334 reported 0.12395833333333334 tol 1e-12"
+  },
+  {
+   "name": "compare.json overruling: first deferral rate seed 12",
+   "ok": true,
+   "detail": "recomputed 0.12395833333333334 reported 0.12395833333333334 tol 1e-12"
+  },
+  {
+   "name": "regenerated overruling: deferral rate seed 13",
+   "ok": true,
+   "detail": "recomputed 0.121875 reported 0.121875 tol 1e-12"
+  },
+  {
+   "name": "compare.json overruling: regenerated deferral rate seed 13",
+   "ok": true,
+   "detail": "recomputed 0.121875 reported 0.121875 tol 1e-12"
+  },
+  {
+   "name": "compare.json overruling: first deferral rate seed 13",
+   "ok": true,
+   "detail": "recomputed 0.121875 reported 0.121875 tol 1e-12"
+  },
+  {
+   "name": "regenerated overruling: released deferral share w",
+   "ok": true,
+   "detail": "recomputed 0.23442478155263263 reported 0.23442478155263263 tol 1e-12"
+  },
+  {
+   "name": "regenerated overruling FrugalGPT 2-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 3.1036981924084066 reported 3.1036981924084066 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling FrugalGPT 2-level: complete point",
+   "ok": true,
+   "detail": "recomputed 0.8214281997672158 reported 0.8214281997672158 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling FrugalGPT 2-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 0.6729699142592142 reported 0.6729699142592142 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling FrugalGPT 2-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 1.0539260425618657 reported 1.0539260425618657 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling FrugalGPT 2-level: 95% interval end 0 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 0.8214051202560745 reported 0.8214128132823513 tol 8.52202e-05"
+  },
+  {
+   "name": "second implementation overruling FrugalGPT 2-level: interval end 0 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 0.8214051202560745 reported 0.8214051202560745 tol 0.05"
+  },
+  {
+   "name": "regenerated overruling FrugalGPT 2-level: 95% interval end 1 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 0.8214512805753514 reported 0.8214435868285223 tol 8.52202e-05"
+  },
+  {
+   "name": "second implementation overruling FrugalGPT 2-level: interval end 1 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 0.8214512805753514 reported 0.8214512805753514 tol 0.05"
+  },
+  {
+   "name": "regenerated overruling FrugalGPT 3-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 25.859277710988223 reported 25.859277710988223 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling FrugalGPT 3-level: complete point",
+   "ok": true,
+   "detail": "recomputed 2.761945566673219 reported 2.761945566673219 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling FrugalGPT 3-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 2.1782627067281797 reported 2.1782627067281797 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling FrugalGPT 3-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 3.772933063235748 reported 3.772933063235748 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling FrugalGPT 3-level: 95% interval end 0 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 2.6746330726145056 reported 2.6733590642300684 tol 0.0185735"
+  },
+  {
+   "name": "second implementation overruling FrugalGPT 3-level: interval end 0 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 2.6746330726145056 reported 2.6746330726145056 tol 0.05"
+  },
+  {
+   "name": "regenerated overruling FrugalGPT 3-level: 95% interval end 1 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 2.854281162142014 reported 2.856332453346668 tol 0.0185735"
+  },
+  {
+   "name": "second implementation overruling FrugalGPT 3-level: interval end 1 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 2.854281162142014 reported 2.854281162142014 tol 0.05"
+  },
+  {
+   "name": "regenerated overruling AutoMix_T 2-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 11.438242441135527 reported 11.438242441135527 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling AutoMix_T 2-level: complete point",
+   "ok": true,
+   "detail": "recomputed 3.0272579079707658 reported 3.0272579079707658 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling AutoMix_T 2-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 2.480135811437872 reported 2.480135811437872 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling AutoMix_T 2-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 3.8840959534453505 reported 3.8840959534453505 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling AutoMix_T 2-level: 95% interval end 0 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 3.027172851683881 reported 3.0272012032484357 tol 0.000314067"
+  },
+  {
+   "name": "second implementation overruling AutoMix_T 2-level: interval end 0 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 3.027172851683881 reported 3.027172851683881 tol 0.05"
+  },
+  {
+   "name": "regenerated overruling AutoMix_T 2-level: 95% interval end 1 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 3.0273429690375404 reported 3.0273146148174916 tol 0.000314067"
+  },
+  {
+   "name": "second implementation overruling AutoMix_T 2-level: interval end 1 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 3.0273429690375404 reported 3.0273429690375404 tol 0.05"
+  },
+  {
+   "name": "regenerated overruling AutoMix_T 3-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 15.683636771659884 reported 15.683636771659884 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling AutoMix_T 3-level: complete point",
+   "ok": true,
+   "detail": "recomputed 1.675118366991067 reported 1.675118366991067 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling AutoMix_T 3-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 1.3211150546196717 reported 1.3211150546196717 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling AutoMix_T 3-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 2.288281690962752 reported 2.288281690962752 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling AutoMix_T 3-level: 95% interval end 0 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 1.6221633905315855 reported 1.6213907051933147 tol 0.0112648"
+  },
+  {
+   "name": "second implementation overruling AutoMix_T 3-level: interval end 0 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 1.6221633905315855 reported 1.6221633905315855 tol 0.05"
+  },
+  {
+   "name": "regenerated overruling AutoMix_T 3-level: 95% interval end 1 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 1.7311198515109594 reported 1.7323639584240083 tol 0.0112648"
+  },
+  {
+   "name": "second implementation overruling AutoMix_T 3-level: interval end 1 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 1.7311198515109594 reported 1.7311198515109594 tol 0.05"
+  },
+  {
+   "name": "regenerated overruling AutoMix_P 2-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 7.158788143834935 reported 7.158788143834935 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling AutoMix_P 2-level: complete point",
+   "ok": true,
+   "detail": "recomputed 1.8946527957804187 reported 1.8946527957804187 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling AutoMix_P 2-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 1.552228581741731 reported 1.552228581741731 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling AutoMix_P 2-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 2.4309171801643896 reported 2.4309171801643896 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling AutoMix_P 2-level: 95% interval end 0 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 1.8945995620829128 reported 1.8946173063163678 tol 0.000196563"
+  },
+  {
+   "name": "second implementation overruling AutoMix_P 2-level: interval end 0 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 1.8945995620829128 reported 1.8945995620829128 tol 0.05"
+  },
+  {
+   "name": "regenerated overruling AutoMix_P 2-level: 95% interval end 1 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 1.8947060324694869 reported 1.8946882865740524 tol 0.000196563"
+  },
+  {
+   "name": "second implementation overruling AutoMix_P 2-level: interval end 1 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 1.8947060324694869 reported 1.8947060324694869 tol 0.05"
+  },
+  {
+   "name": "regenerated overruling AutoMix_P 3-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 10.349710026448681 reported 10.349710026448681 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling AutoMix_P 3-level: complete point",
+   "ok": true,
+   "detail": "recomputed 1.1054189542098736 reported 1.1054189542098736 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling AutoMix_P 3-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 0.8718104050711454 reported 0.8718104050711454 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling AutoMix_P 3-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 1.5100484858901533 reported 1.5100484858901533 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling AutoMix_P 3-level: 95% interval end 0 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 1.0704737014733783 reported 1.0699638025698763 tol 0.00743372"
+  },
+  {
+   "name": "second implementation overruling AutoMix_P 3-level: interval end 0 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 1.0704737014733783 reported 1.0704737014733783 tol 0.05"
+  },
+  {
+   "name": "regenerated overruling AutoMix_P 3-level: 95% interval end 1 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 1.1423746127902146 reported 1.1431956051390824 tol 0.00743372"
+  },
+  {
+   "name": "second implementation overruling AutoMix_P 3-level: interval end 1 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 1.1423746127902146 reported 1.1423746127902146 tol 0.05"
+  },
+  {
+   "name": "regenerated overruling MoT-LLM Cascade 2-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 2.6179168002824063 reported 2.6179168002824063 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling MoT-LLM Cascade 2-level: complete point",
+   "ok": true,
+   "detail": "recomputed 0.6928607587091568 reported 0.6928607587091568 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling MoT-LLM Cascade 2-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 0.5676387120800243 reported 0.5676387120800243 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling MoT-LLM Cascade 2-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 0.8889687469698401 reported 0.8889687469698401 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling MoT-LLM Cascade 2-level: 95% interval end 0 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 0.6928412915328357 reported 0.6928477804700603 tol 7.18818e-05"
+  },
+  {
+   "name": "second implementation overruling MoT-LLM Cascade 2-level: interval end 0 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 0.6928412915328357 reported 0.6928412915328357 tol 0.05"
+  },
+  {
+   "name": "regenerated overruling MoT-LLM Cascade 2-level: 95% interval end 1 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 0.6928802269794706 reported 0.6928737374344721 tol 7.18818e-05"
+  },
+  {
+   "name": "second implementation overruling MoT-LLM Cascade 2-level: interval end 1 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 0.6928802269794706 reported 0.6928802269794706 tol 0.05"
+  },
+  {
+   "name": "regenerated overruling MoT-LLM Cascade 3-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 3.833210867997116 reported 3.833210867997116 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling MoT-LLM Cascade 3-level: complete point",
+   "ok": true,
+   "detail": "recomputed 0.4094128181503506 reported 0.4094128181503506 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling MoT-LLM Cascade 3-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 0.322891473385402 reported 0.322891473385402 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling MoT-LLM Cascade 3-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 0.5592750185777803 reported 0.5592750185777803 tol 1e-09"
+  },
+  {
+   "name": "regenerated overruling MoT-LLM Cascade 3-level: 95% interval end 0 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 0.39647018282703 reported 0.3962813321236297 tol 0.00275322"
+  },
+  {
+   "name": "second implementation overruling MoT-LLM Cascade 3-level: interval end 0 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 0.39647018282703 reported 0.39647018282703 tol 0.05"
+  },
+  {
+   "name": "regenerated overruling MoT-LLM Cascade 3-level: 95% interval end 1 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 0.42310004530378237 reported 0.42340411534885425 tol 0.00275322"
+  },
+  {
+   "name": "second implementation overruling MoT-LLM Cascade 3-level: interval end 1 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 0.42310004530378237 reported 0.42310004530378237 tol 0.05"
+  },
+  {
+   "name": "regenerated overruling: unanimous calls",
+   "ok": true,
+   "detail": "2533 vs 2533"
+  },
+  {
+   "name": "regenerated overruling: not unanimous calls",
+   "ok": true,
+   "detail": "347 vs 347"
+  },
+  {
+   "name": "regenerated overruling: unanimous rows",
+   "ok": true,
+   "detail": "892 vs 892"
+  },
+  {
+   "name": "regenerated overruling: not unanimous rows",
+   "ok": true,
+   "detail": "170 vs 170"
+  },
+  {
+   "name": "regenerated overruling: unanimous accuracy",
+   "ok": true,
+   "detail": "recomputed 0.9763126727200947 reported 0.9763126727200947 tol 1e-12"
+  },
+  {
+   "name": "regenerated overruling: not unanimous majority accuracy within tie-break bounds",
+   "ok": true,
+   "detail": "bounds [0.7550432276657061, 0.7550432276657061] reported 0.7550432276657061"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3-8B-Instruct-Lite|seed11: n",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3-8B-Instruct-Lite|seed11: correct",
+   "ok": true,
+   "detail": "recomputed 583 reported 583"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3-8B-Instruct-Lite|seed11: empty",
+   "ok": true,
+   "detail": "recomputed 1 reported 1"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3-8B-Instruct-Lite|seed11: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3-8B-Instruct-Lite|seed11: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 4000 reported 4000"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3-8B-Instruct-Lite|seed12: n",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3-8B-Instruct-Lite|seed12: correct",
+   "ok": true,
+   "detail": "recomputed 573 reported 573"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3-8B-Instruct-Lite|seed12: empty",
+   "ok": true,
+   "detail": "recomputed 3 reported 3"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3-8B-Instruct-Lite|seed12: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3-8B-Instruct-Lite|seed12: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 4000 reported 4000"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3-8B-Instruct-Lite|seed13: n",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3-8B-Instruct-Lite|seed13: correct",
+   "ok": true,
+   "detail": "recomputed 581 reported 581"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3-8B-Instruct-Lite|seed13: empty",
+   "ok": true,
+   "detail": "recomputed 1 reported 1"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3-8B-Instruct-Lite|seed13: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3-8B-Instruct-Lite|seed13: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 4000 reported 4000"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed11: n",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed11: correct",
+   "ok": true,
+   "detail": "recomputed 567 reported 567"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed11: empty",
+   "ok": true,
+   "detail": "recomputed 2 reported 2"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed11: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed11: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 4020 reported 4020"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed12: n",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed12: correct",
+   "ok": true,
+   "detail": "recomputed 579 reported 579"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed12: empty",
+   "ok": true,
+   "detail": "recomputed 1 reported 1"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed12: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed12: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 4239 reported 4239"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed13: n",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed13: correct",
+   "ok": true,
+   "detail": "recomputed 587 reported 587"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed13: empty",
+   "ok": true,
+   "detail": "recomputed 1 reported 1"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed13: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "regenerated headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed13: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 4110 reported 4110"
+  },
+  {
+   "name": "regenerated headlines gemma-2-9b-it|seed11: n",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "regenerated headlines gemma-2-9b-it|seed11: correct",
+   "ok": true,
+   "detail": "recomputed 611 reported 611"
+  },
+  {
+   "name": "regenerated headlines gemma-2-9b-it|seed11: empty",
+   "ok": true,
+   "detail": "recomputed 3 reported 3"
+  },
+  {
+   "name": "regenerated headlines gemma-2-9b-it|seed11: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "regenerated headlines gemma-2-9b-it|seed11: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 6000 reported 6000"
+  },
+  {
+   "name": "regenerated headlines gemma-2-9b-it|seed12: n",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "regenerated headlines gemma-2-9b-it|seed12: correct",
+   "ok": true,
+   "detail": "recomputed 610 reported 610"
+  },
+  {
+   "name": "regenerated headlines gemma-2-9b-it|seed12: empty",
+   "ok": true,
+   "detail": "recomputed 1 reported 1"
+  },
+  {
+   "name": "regenerated headlines gemma-2-9b-it|seed12: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "regenerated headlines gemma-2-9b-it|seed12: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 6000 reported 6000"
+  },
+  {
+   "name": "regenerated headlines gemma-2-9b-it|seed13: n",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "regenerated headlines gemma-2-9b-it|seed13: correct",
+   "ok": true,
+   "detail": "recomputed 609 reported 609"
+  },
+  {
+   "name": "regenerated headlines gemma-2-9b-it|seed13: empty",
+   "ok": true,
+   "detail": "recomputed 2 reported 2"
+  },
+  {
+   "name": "regenerated headlines gemma-2-9b-it|seed13: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "regenerated headlines gemma-2-9b-it|seed13: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 6000 reported 6000"
+  },
+  {
+   "name": "regenerated headlines: discordant rows",
+   "ok": true,
+   "detail": "recomputed 106 reported 106"
+  },
+  {
+   "name": "regenerated headlines: deferral rate seed 11",
+   "ok": true,
+   "detail": "recomputed 0.227 reported 0.227 tol 1e-12"
+  },
+  {
+   "name": "compare.json headlines: regenerated deferral rate seed 11",
+   "ok": true,
+   "detail": "recomputed 0.227 reported 0.227 tol 1e-12"
+  },
+  {
+   "name": "compare.json headlines: first deferral rate seed 11",
+   "ok": true,
+   "detail": "recomputed 0.227 reported 0.227 tol 1e-12"
+  },
+  {
+   "name": "regenerated headlines: deferral rate seed 12",
+   "ok": true,
+   "detail": "recomputed 0.235 reported 0.235 tol 1e-12"
+  },
+  {
+   "name": "compare.json headlines: regenerated deferral rate seed 12",
+   "ok": true,
+   "detail": "recomputed 0.235 reported 0.235 tol 1e-12"
+  },
+  {
+   "name": "compare.json headlines: first deferral rate seed 12",
+   "ok": true,
+   "detail": "recomputed 0.235 reported 0.235 tol 1e-12"
+  },
+  {
+   "name": "regenerated headlines: deferral rate seed 13",
+   "ok": true,
+   "detail": "recomputed 0.223 reported 0.223 tol 1e-12"
+  },
+  {
+   "name": "compare.json headlines: regenerated deferral rate seed 13",
+   "ok": true,
+   "detail": "recomputed 0.223 reported 0.223 tol 1e-12"
+  },
+  {
+   "name": "compare.json headlines: first deferral rate seed 13",
+   "ok": true,
+   "detail": "recomputed 0.223 reported 0.223 tol 1e-12"
+  },
+  {
+   "name": "regenerated headlines: released deferral share w",
+   "ok": true,
+   "detail": "recomputed 0.3806990974515554 reported 0.3806990974515554 tol 1e-12"
+  },
+  {
+   "name": "regenerated headlines FrugalGPT 2-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 2.0678601403100396 reported 2.0678601403100396 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines FrugalGPT 2-level: complete point",
+   "ok": true,
+   "detail": "recomputed 0.7748568482451689 reported 0.7748568482451689 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines FrugalGPT 2-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 0.6524639439518191 reported 0.6524639439518191 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines FrugalGPT 2-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 0.9537705654130075 reported 0.9537705654130075 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines FrugalGPT 2-level: 95% interval end 0 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 0.7745563893138011 reported 0.774546192440927 tol 0.000138558"
+  },
+  {
+   "name": "second implementation headlines FrugalGPT 2-level: interval end 0 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 0.7745563893138011 reported 0.7745563893138011 tol 0.05"
+  },
+  {
+   "name": "regenerated headlines FrugalGPT 2-level: 95% interval end 1 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 0.7751537165476731 reported 0.7751569189960114 tol 0.000138558"
+  },
+  {
+   "name": "second implementation headlines FrugalGPT 2-level: interval end 1 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 0.7751537165476731 reported 0.7751537165476731 tol 0.05"
+  },
+  {
+   "name": "regenerated headlines FrugalGPT 3-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 4.706537692549525 reported 4.706537692549525 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines FrugalGPT 3-level: complete point",
+   "ok": true,
+   "detail": "recomputed 1.4137971800574567 reported 1.4137971800574567 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines FrugalGPT 3-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 1.168540432492615 reported 1.168540432492615 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines FrugalGPT 3-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 1.7893516318014637 reported 1.7893516318014637 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines FrugalGPT 3-level: 95% interval end 0 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 1.3873048186778203 reported 1.3870014732494653 tol 0.00554074"
+  },
+  {
+   "name": "second implementation headlines FrugalGPT 3-level: interval end 0 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 1.3873048186778203 reported 1.3873048186778203 tol 0.05"
+  },
+  {
+   "name": "regenerated headlines FrugalGPT 3-level: 95% interval end 1 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 1.4416759263598238 reported 1.4409951041754876 tol 0.00554074"
+  },
+  {
+   "name": "second implementation headlines FrugalGPT 3-level: interval end 1 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 1.4416759263598238 reported 1.4416759263598238 tol 0.05"
+  },
+  {
+   "name": "regenerated headlines AutoMix_T 2-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 9.947487062213474 reported 9.947487062213474 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines AutoMix_T 2-level: complete point",
+   "ok": true,
+   "detail": "recomputed 3.727466051853325 reported 3.727466051853325 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines AutoMix_T 2-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 3.1386922715423 reported 3.1386922715423 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines AutoMix_T 2-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 4.588134455913164 reported 4.588134455913164 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines AutoMix_T 2-level: 95% interval end 0 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 3.726020687500947 reported 3.725971635217859 tol 0.000666538"
+  },
+  {
+   "name": "second implementation headlines AutoMix_T 2-level: interval end 0 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 3.726020687500947 reported 3.726020687500947 tol 0.05"
+  },
+  {
+   "name": "regenerated headlines AutoMix_T 2-level: 95% interval end 1 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 3.7288941434059284 reported 3.728909548854678 tol 0.000666538"
+  },
+  {
+   "name": "second implementation headlines AutoMix_T 2-level: interval end 1 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 3.7288941434059284 reported 3.7288941434059284 tol 0.05"
+  },
+  {
+   "name": "regenerated headlines AutoMix_T 3-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 21.052067400188555 reported 21.052067400188555 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines AutoMix_T 3-level: complete point",
+   "ok": true,
+   "detail": "recomputed 6.3238319692800165 reported 6.3238319692800165 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines AutoMix_T 3-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 5.226812904021197 reported 5.226812904021197 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines AutoMix_T 3-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 8.003665032780443 reported 8.003665032780443 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines AutoMix_T 3-level: 95% interval end 0 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 6.205333188692935 reported 6.203976342361209 tol 0.0247834"
+  },
+  {
+   "name": "second implementation headlines AutoMix_T 3-level: interval end 0 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 6.205333188692935 reported 6.205333188692935 tol 0.05"
+  },
+  {
+   "name": "regenerated headlines AutoMix_T 3-level: 95% interval end 1 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 6.448531968415105 reported 6.445486690665629 tol 0.0247834"
+  },
+  {
+   "name": "second implementation headlines AutoMix_T 3-level: interval end 1 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 6.448531968415105 reported 6.448531968415105 tol 0.05"
+  },
+  {
+   "name": "regenerated headlines AutoMix_P 2-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 9.782675160912063 reported 9.782675160912063 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines AutoMix_P 2-level: complete point",
+   "ok": true,
+   "detail": "recomputed 3.6657086689886613 reported 3.6657086689886613 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines AutoMix_P 2-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 3.08668980723773 reported 3.08668980723773 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines AutoMix_P 2-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 4.512117351454895 reported 4.512117351454895 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines AutoMix_P 2-level: 95% interval end 0 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 3.664287251714123 reported 3.6642390121388058 tol 0.000655495"
+  },
+  {
+   "name": "second implementation headlines AutoMix_P 2-level: interval end 0 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 3.664287251714123 reported 3.664287251714123 tol 0.05"
+  },
+  {
+   "name": "regenerated headlines AutoMix_P 2-level: 95% interval end 1 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 3.6671130996425325 reported 3.6671282498508093 tol 0.000655495"
+  },
+  {
+   "name": "second implementation headlines AutoMix_P 2-level: interval end 1 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 3.6671130996425325 reported 3.6671130996425325 tol 0.05"
+  },
+  {
+   "name": "regenerated headlines AutoMix_P 3-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 12.252772964476605 reported 12.252772964476605 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines AutoMix_P 3-level: complete point",
+   "ok": true,
+   "detail": "recomputed 3.6806113106208773 reported 3.6806113106208773 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines AutoMix_P 3-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 3.0421217367086135 reported 3.0421217367086135 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines AutoMix_P 3-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 4.658311635915656 reported 4.658311635915656 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines AutoMix_P 3-level: 95% interval end 0 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 3.611642376240217 reported 3.6108526613996603 tol 0.0144245"
+  },
+  {
+   "name": "second implementation headlines AutoMix_P 3-level: interval end 0 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 3.611642376240217 reported 3.611642376240217 tol 0.05"
+  },
+  {
+   "name": "regenerated headlines AutoMix_P 3-level: 95% interval end 1 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 3.7531894925650877 reported 3.7514170729652077 tol 0.0144245"
+  },
+  {
+   "name": "second implementation headlines AutoMix_P 3-level: interval end 1 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 3.7531894925650877 reported 3.7531894925650877 tol 0.05"
+  },
+  {
+   "name": "regenerated headlines MoT-LLM Cascade 2-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 2.0406096380539056 reported 2.0406096380539056 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines MoT-LLM Cascade 2-level: complete point",
+   "ok": true,
+   "detail": "recomputed 0.7646456942702584 reported 0.7646456942702584 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines MoT-LLM Cascade 2-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 0.643865697953403 reported 0.643865697953403 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines MoT-LLM Cascade 2-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 0.9412016655933495 reported 0.9412016655933495 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines MoT-LLM Cascade 2-level: 95% interval end 0 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 0.7643491948217529 reported 0.7643391323244597 tol 0.000136732"
+  },
+  {
+   "name": "second implementation headlines MoT-LLM Cascade 2-level: interval end 0 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 0.7643491948217529 reported 0.7643491948217529 tol 0.05"
+  },
+  {
+   "name": "regenerated headlines MoT-LLM Cascade 2-level: 95% interval end 1 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 0.7649386504076265 reported 0.764941810653727 tol 0.000136732"
+  },
+  {
+   "name": "second implementation headlines MoT-LLM Cascade 2-level: interval end 1 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 0.7649386504076265 reported 0.7649386504076265 tol 0.05"
+  },
+  {
+   "name": "regenerated headlines MoT-LLM Cascade 3-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 0.9952802263439171 reported 0.9952802263439171 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines MoT-LLM Cascade 3-level: complete point",
+   "ok": true,
+   "detail": "recomputed 0.29897229540931175 reported 0.29897229540931175 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines MoT-LLM Cascade 3-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 0.24710843981645866 reported 0.24710843981645866 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines MoT-LLM Cascade 3-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 0.37838989368499115 reported 0.37838989368499115 tol 1e-09"
+  },
+  {
+   "name": "regenerated headlines MoT-LLM Cascade 3-level: 95% interval end 0 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 0.293370019351468 reported 0.29330587162200833 tol 0.00117169"
+  },
+  {
+   "name": "second implementation headlines MoT-LLM Cascade 3-level: interval end 0 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 0.293370019351468 reported 0.293370019351468 tol 0.05"
+  },
+  {
+   "name": "regenerated headlines MoT-LLM Cascade 3-level: 95% interval end 1 (separate Monte Carlo)",
+   "ok": true,
+   "detail": "recomputed 0.30486774695831953 reported 0.3047237751255222 tol 0.00117169"
+  },
+  {
+   "name": "second implementation headlines MoT-LLM Cascade 3-level: interval end 1 same on first and regenerated blocks",
+   "ok": true,
+   "detail": "recomputed 0.30486774695831953 reported 0.30486774695831953 tol 0.05"
+  },
+  {
+   "name": "regenerated headlines: unanimous calls",
+   "ok": true,
+   "detail": "2315 vs 2315"
+  },
+  {
+   "name": "regenerated headlines: not unanimous calls",
+   "ok": true,
+   "detail": "685 vs 685"
+  },
+  {
+   "name": "regenerated headlines: unanimous rows",
+   "ok": true,
+   "detail": "823 vs 823"
+  },
+  {
+   "name": "regenerated headlines: not unanimous rows",
+   "ok": true,
+   "detail": "283 vs 283"
+  },
+  {
+   "name": "regenerated headlines: unanimous accuracy",
+   "ok": true,
+   "detail": "recomputed 0.6440604751619871 reported 0.6440604751619871 tol 1e-12"
+  },
+  {
+   "name": "regenerated headlines: not unanimous majority accuracy within tie-break bounds",
+   "ok": true,
+   "detail": "bounds [0.4131386861313869, 0.4481751824817518] reported 0.4233576642335766"
+  },
+  {
+   "name": "analysis.json lists the regenerated blocks the validator found",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "regenerated primary point equals the sealed first-run point",
+   "ok": true,
+   "detail": "recomputed 2.761945566673219 reported 2.761945566673219 tol 1e-09"
+  },
+  {
+   "name": "regenerated primary point, second implementation",
+   "ok": true,
+   "detail": "recomputed 2.761945566673219 reported 2.761945566673219 tol 1e-09"
+  },
+  {
+   "name": "compare.json tolerances equal PROTOCOL.md 'Rerun tolerance'",
+   "ok": true,
+   "detail": "{'answer_agree_min_per_block': 0.98, 'primary_endpoint_abs': 0.05} vs {'answer_agree_min_per_block': 0.98, 'primary_endpoint_abs': 0.05}"
+  },
+  {
+   "name": "compare.json primary_first equals the first-run analysis interval",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "compare.json primary_regenerated equals the regenerated analysis interval",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary abs difference end 0",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "primary abs difference end 1",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint overruling FrugalGPT 2: first equals first-run analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint overruling FrugalGPT 2: regenerated equals regenerated analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint overruling FrugalGPT 2: abs difference end 0",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint overruling FrugalGPT 2: abs difference end 1",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint overruling FrugalGPT 3: first equals first-run analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint overruling FrugalGPT 3: regenerated equals regenerated analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint overruling FrugalGPT 3: abs difference end 0",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint overruling FrugalGPT 3: abs difference end 1",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint overruling AutoMix_T 2: first equals first-run analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint overruling AutoMix_T 2: regenerated equals regenerated analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint overruling AutoMix_T 2: abs difference end 0",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint overruling AutoMix_T 2: abs difference end 1",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint overruling AutoMix_T 3: first equals first-run analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint overruling AutoMix_T 3: regenerated equals regenerated analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint overruling AutoMix_T 3: abs difference end 0",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint overruling AutoMix_T 3: abs difference end 1",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint overruling AutoMix_P 2: first equals first-run analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint overruling AutoMix_P 2: regenerated equals regenerated analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint overruling AutoMix_P 2: abs difference end 0",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint overruling AutoMix_P 2: abs difference end 1",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint overruling AutoMix_P 3: first equals first-run analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint overruling AutoMix_P 3: regenerated equals regenerated analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint overruling AutoMix_P 3: abs difference end 0",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint overruling AutoMix_P 3: abs difference end 1",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint overruling MoT-LLM Cascade 2: first equals first-run analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint overruling MoT-LLM Cascade 2: regenerated equals regenerated analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint overruling MoT-LLM Cascade 2: abs difference end 0",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint overruling MoT-LLM Cascade 2: abs difference end 1",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint overruling MoT-LLM Cascade 3: first equals first-run analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint overruling MoT-LLM Cascade 3: regenerated equals regenerated analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint overruling MoT-LLM Cascade 3: abs difference end 0",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint overruling MoT-LLM Cascade 3: abs difference end 1",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint headlines FrugalGPT 2: first equals first-run analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint headlines FrugalGPT 2: regenerated equals regenerated analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint headlines FrugalGPT 2: abs difference end 0",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint headlines FrugalGPT 2: abs difference end 1",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint headlines FrugalGPT 3: first equals first-run analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint headlines FrugalGPT 3: regenerated equals regenerated analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint headlines FrugalGPT 3: abs difference end 0",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint headlines FrugalGPT 3: abs difference end 1",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint headlines AutoMix_T 2: first equals first-run analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint headlines AutoMix_T 2: regenerated equals regenerated analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint headlines AutoMix_T 2: abs difference end 0",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint headlines AutoMix_T 2: abs difference end 1",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint headlines AutoMix_T 3: first equals first-run analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint headlines AutoMix_T 3: regenerated equals regenerated analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint headlines AutoMix_T 3: abs difference end 0",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint headlines AutoMix_T 3: abs difference end 1",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint headlines AutoMix_P 2: first equals first-run analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint headlines AutoMix_P 2: regenerated equals regenerated analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint headlines AutoMix_P 2: abs difference end 0",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint headlines AutoMix_P 2: abs difference end 1",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint headlines AutoMix_P 3: first equals first-run analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint headlines AutoMix_P 3: regenerated equals regenerated analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint headlines AutoMix_P 3: abs difference end 0",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint headlines AutoMix_P 3: abs difference end 1",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint headlines MoT-LLM Cascade 2: first equals first-run analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint headlines MoT-LLM Cascade 2: regenerated equals regenerated analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint headlines MoT-LLM Cascade 2: abs difference end 0",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint headlines MoT-LLM Cascade 2: abs difference end 1",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint headlines MoT-LLM Cascade 3: first equals first-run analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint headlines MoT-LLM Cascade 3: regenerated equals regenerated analysis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "endpoint headlines MoT-LLM Cascade 3: abs difference end 0",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "endpoint headlines MoT-LLM Cascade 3: abs difference end 1",
+   "ok": true,
+   "detail": "recomputed 0.0 reported 0.0 tol 1e-12"
+  },
+  {
+   "name": "all 16 comparisons have endpoint differences",
+   "ok": true,
+   "detail": "16"
+  },
+  {
+   "name": "answer_agreement_ok recomputed",
+   "ok": true,
+   "detail": "min agreement 1.0"
+  },
+  {
+   "name": "primary_endpoint_ok recomputed",
+   "ok": true,
+   "detail": "max diff 0.0"
+  },
+  {
+   "name": "matched recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "second implementation primary endpoints move by at most the tolerance",
+   "ok": true,
+   "detail": "[2.6746330726145056, 2.854281162142014] vs [2.6746330726145056, 2.854281162142014]"
+  },
+  {
+   "name": "rerun-generation.json matched and differences agree with compare.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run-record.json: exit 0, 18 receipts, every regenerated block listed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "deterministic tie rule on regenerated blocks: HEADLINES 295, OVERRULING 262 (AMENDMENT-5 values)",
+   "ok": true,
+   "detail": "{'overruling': {'order': 262, 'lexicographic': 262}, 'headlines': {'order': 295, 'lexicographic': 294}}"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap two rows in one regenerated block",
+   "rejected": true,
+   "failed_checks": [
+    "overruling gemma-2-9b-it seed 13: cohort ids in split order, no duplicates"
+   ]
+  },
+  {
+   "name": "reorder: swap the regenerated paths of two blocks in compare.json",
+   "rejected": true,
+   "failed_checks": [
+    "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: compare.json regenerated path",
+    "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: compare.json regenerated path"
+   ]
+  },
+  {
+   "name": "score change: add 3 completion tokens to one regenerated row",
+   "rejected": true,
+   "failed_checks": [
+    "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: total tokens = prompt + completion",
+    "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: eval_count_equal",
+    "regenerated headlines Meta-Llama-3-8B-Instruct-Lite|seed12: eval_tokens"
+   ]
+  },
+  {
+   "name": "score change: one regenerated answer changed consistently with its content and correct flag",
+   "rejected": true,
+   "failed_checks": [
+    "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: answer_agree",
+    "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: content_identical",
+    "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: correct_agree",
+    "regenerated overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed11: correct"
+   ]
+  },
+  {
+   "name": "score change: compare.json regenerated primary lower end +0.01",
+   "rejected": true,
+   "failed_checks": [
+    "compare.json primary_regenerated equals the regenerated analysis interval",
+    "primary abs difference end 0"
+   ]
+  },
+  {
+   "name": "score change: compare.json answer agreement of one block set to 0.97",
+   "rejected": true,
+   "failed_checks": [
+    "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: answer_agree"
+   ]
+  },
+  {
+   "name": "score change: regenerated analysis complete point x 1.001",
+   "rejected": true,
+   "failed_checks": [
+    "regenerated headlines AutoMix_P 2-level: complete point"
+   ]
+  },
+  {
+   "name": "membership change: replace one cohort id in a regenerated block",
+   "rejected": true,
+   "failed_checks": [
+    "overruling gemma-2-9b-it seed 11: cohort ids in split order, no duplicates",
+    "overruling gemma-2-9b-it seed 11: rows",
+    "regenerated overruling gemma-2-9b-it|seed11: correct",
+    "regenerated overruling gemma-2-9b-it|seed11: eval_tokens"
+   ]
+  },
+  {
+   "name": "membership change: drop the last row of one regenerated block",
+   "rejected": true,
+   "failed_checks": [
+    "headlines gemma-2-9b-it seed 11: rows",
+    "headlines gemma-2-9b-it seed 11: cohort ids in split order, no duplicates",
+    "headlines gemma-2-9b-it seed 11: rows",
+    "headlines gemma-2-9b-it seed 11: rows_regenerated"
+   ]
+  },
+  {
+   "name": "membership change: a first-run block copied in place of its regenerated block",
+   "rejected": true,
+   "failed_checks": [
+    "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: per-row wall time differs from the first run on at least 90% of rows",
+    "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: receipt stdout row count and seconds match the block",
+    "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: summed row seconds between 0.9 and 1.0 of the receipt's wall time"
+   ]
+  },
+  {
+   "name": "membership change: run-record.json drops one regenerated block",
+   "rejected": true,
+   "failed_checks": [
+    "run-record.json: exit 0, 18 receipts, every regenerated block listed"
+   ]
+  },
+  {
+   "name": "label flip: flip one regenerated label and its correct flag consistently",
+   "rejected": true,
+   "failed_checks": [
+    "overruling gemma-2-9b-it seed 13: labels equal dataset labels",
+    "overruling gemma-2-9b-it seed 13: correct_agree",
+    "regenerated overruling gemma-2-9b-it|seed13: correct"
+   ]
+  },
+  {
+   "name": "label flip: compare.json agreement and matched flags set to false",
+   "rejected": true,
+   "failed_checks": [
+    "answer_agreement_ok recomputed",
+    "matched recomputed",
+    "rerun-generation.json matched and differences agree with compare.json"
+   ]
+  },
+  {
+   "name": "label flip: model digest in a start event changed",
+   "rejected": true,
+   "failed_checks": [
+    "gemma-2-9b-it attempt 1: digest equals the first run's (read from first-run progress)"
+   ]
+  },
+  {
+   "name": "label flip: compare.json agreement tolerance loosened to 0.9",
+   "rejected": true,
+   "failed_checks": [
+    "compare.json tolerances equal PROTOCOL.md 'Rerun tolerance'"
+   ]
+  },
+  {
+   "name": "seed swap: seed 12 block under the seed 13 name",
+   "rejected": true,
+   "failed_checks": [
+    "headlines gemma-2-9b-it seed 13: base_seed and model match file name",
+    "headlines gemma-2-9b-it seed 13: answer_agree",
+    "headlines gemma-2-9b-it seed 13: content_identical",
+    "headlines gemma-2-9b-it seed 13: correct_agree"
+   ]
+  },
+  {
+   "name": "receipt: one block receipt exit code set to 1",
+   "rejected": true,
+   "failed_checks": [
+    "overruling gemma-2-9b-it seed 12: receipt exists, exit 0, not timed out"
+   ]
+  }
+ ],
+ "recomputed": {
+  "tolerances_from_protocol": {
+   "answer_agree_min_per_block": 0.98,
+   "primary_endpoint_abs": 0.05
+  },
+  "per_block": {
+   "overruling Meta-Llama-3-8B-Instruct-Lite seed 11": {
+    "rows": 960,
+    "rows_first": 960,
+    "rows_regenerated": 960,
+    "answer_agree": 1.0,
+    "content_identical": 1.0,
+    "eval_count_equal": 1.0,
+    "correct_agree": 1.0,
+    "prompt_sha256_equal": 1.0,
+    "call_seed_equal": 1.0,
+    "rows_equal_except_seconds": 960,
+    "rows_timing_changed": 960
+   },
+   "overruling Meta-Llama-3-8B-Instruct-Lite seed 12": {
+    "rows": 960,
+    "rows_first": 960,
+    "rows_regenerated": 960,
+    "answer_agree": 1.0,
+    "content_identical": 1.0,
+    "eval_count_equal": 1.0,
+    "correct_agree": 1.0,
+    "prompt_sha256_equal": 1.0,
+    "call_seed_equal": 1.0,
+    "rows_equal_except_seconds": 960,
+    "rows_timing_changed": 960
+   },
+   "overruling Meta-Llama-3-8B-Instruct-Lite seed 13": {
+    "rows": 960,
+    "rows_first": 960,
+    "rows_regenerated": 960,
+    "answer_agree": 1.0,
+    "content_identical": 1.0,
+    "eval_count_equal": 1.0,
+    "correct_agree": 1.0,
+    "prompt_sha256_equal": 1.0,
+    "call_seed_equal": 1.0,
+    "rows_equal_except_seconds": 960,
+    "rows_timing_changed": 960
+   },
+   "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11": {
+    "rows": 960,
+    "rows_first": 960,
+    "rows_regenerated": 960,
+    "answer_agree": 1.0,
+    "content_identical": 1.0,
+    "eval_count_equal": 1.0,
+    "correct_agree": 1.0,
+    "prompt_sha256_equal": 1.0,
+    "call_seed_equal": 1.0,
+    "rows_equal_except_seconds": 960,
+    "rows_timing_changed": 959
+   },
+   "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12": {
+    "rows": 960,
+    "rows_first": 960,
+    "rows_regenerated": 960,
+    "answer_agree": 1.0,
+    "content_identical": 1.0,
+    "eval_count_equal": 1.0,
+    "correct_agree": 1.0,
+    "prompt_sha256_equal": 1.0,
+    "call_seed_equal": 1.0,
+    "rows_equal_except_seconds": 960,
+    "rows_timing_changed": 960
+   },
+   "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13": {
+    "rows": 960,
+    "rows_first": 960,
+    "rows_regenerated": 960,
+    "answer_agree": 1.0,
+    "content_identical": 1.0,
+    "eval_count_equal": 1.0,
+    "correct_agree": 1.0,
+    "prompt_sha256_equal": 1.0,
+    "call_seed_equal": 1.0,
+    "rows_equal_except_seconds": 960,
+    "rows_timing_changed": 960
+   },
+   "overruling gemma-2-9b-it seed 11": {
+    "rows": 960,
+    "rows_first": 960,
+    "rows_regenerated": 960,
+    "answer_agree": 1.0,
+    "content_identical": 1.0,
+    "eval_count_equal": 1.0,
+    "correct_agree": 1.0,
+    "prompt_sha256_equal": 1.0,
+    "call_seed_equal": 1.0,
+    "rows_equal_except_seconds": 960,
+    "rows_timing_changed": 960
+   },
+   "overruling gemma-2-9b-it seed 12": {
+    "rows": 960,
+    "rows_first": 960,
+    "rows_regenerated": 960,
+    "answer_agree": 1.0,
+    "content_identical": 1.0,
+    "eval_count_equal": 1.0,
+    "correct_agree": 1.0,
+    "prompt_sha256_equal": 1.0,
+    "call_seed_equal": 1.0,
+    "rows_equal_except_seconds": 960,
+    "rows_timing_changed": 960
+   },
+   "overruling gemma-2-9b-it seed 13": {
+    "rows": 960,
+    "rows_first": 960,
+    "rows_regenerated": 960,
+    "answer_agree": 1.0,
+    "content_identical": 1.0,
+    "eval_count_equal": 1.0,
+    "correct_agree": 1.0,
+    "prompt_sha256_equal": 1.0,
+    "call_seed_equal": 1.0,
+    "rows_equal_except_seconds": 960,
+    "rows_timing_changed": 960
+   },
+   "headlines Meta-Llama-3-8B-Instruct-Lite seed 11": {
+    "rows": 1000,
+    "rows_first": 1000,
+    "rows_regenerated": 1000,
+    "answer_agree": 1.0,
+    "content_identical": 1.0,
+    "eval_count_equal": 1.0,
+    "correct_agree": 1.0,
+    "prompt_sha256_equal": 1.0,
+    "call_seed_equal": 1.0,
+    "rows_equal_except_seconds": 1000,
+    "rows_timing_changed": 1000
+   },
+   "headlines Meta-Llama-3-8B-Instruct-Lite seed 12": {
+    "rows": 1000,
+    "rows_first": 1000,
+    "rows_regenerated": 1000,
+    "answer_agree": 1.0,
+    "content_identical": 1.0,
+    "eval_count_equal": 1.0,
+    "correct_agree": 1.0,
+    "prompt_sha256_equal": 1.0,
+    "call_seed_equal": 1.0,
+    "rows_equal_except_seconds": 1000,
+    "rows_timing_changed": 1000
+   },
+   "headlines Meta-Llama-3-8B-Instruct-Lite seed 13": {
+    "rows": 1000,
+    "rows_first": 1000,
+    "rows_regenerated": 1000,
+    "answer_agree": 1.0,
+    "content_identical": 1.0,
+    "eval_count_equal": 1.0,
+    "correct_agree": 1.0,
+    "prompt_sha256_equal": 1.0,
+    "call_seed_equal": 1.0,
+    "rows_equal_except_seconds": 1000,
+    "rows_timing_changed": 1000
+   },
+   "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11": {
+    "rows": 1000,
+    "rows_first": 1000,
+    "rows_regenerated": 1000,
+    "answer_agree": 1.0,
+    "content_identical": 1.0,
+    "eval_count_equal": 1.0,
+    "correct_agree": 1.0,
+    "prompt_sha256_equal": 1.0,
+    "call_seed_equal": 1.0,
+    "rows_equal_except_seconds": 1000,
+    "rows_timing_changed": 1000
+   },
+   "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12": {
+    "rows": 1000,
+    "rows_first": 1000,
+    "rows_regenerated": 1000,
+    "answer_agree": 1.0,
+    "content_identical": 1.0,
+    "eval_count_equal": 1.0,
+    "correct_agree": 1.0,
+    "prompt_sha256_equal": 1.0,
+    "call_seed_equal": 1.0,
+    "rows_equal_except_seconds": 1000,
+    "rows_timing_changed": 1000
+   },
+   "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13": {
+    "rows": 1000,
+    "rows_first": 1000,
+    "rows_regenerated": 1000,
+    "answer_agree": 1.0,
+    "content_identical": 1.0,
+    "eval_count_equal": 1.0,
+    "correct_agree": 1.0,
+    "prompt_sha256_equal": 1.0,
+    "call_seed_equal": 1.0,
+    "rows_equal_except_seconds": 1000,
+    "rows_timing_changed": 1000
+   },
+   "headlines gemma-2-9b-it seed 11": {
+    "rows": 1000,
+    "rows_first": 1000,
+    "rows_regenerated": 1000,
+    "answer_agree": 1.0,
+    "content_identical": 1.0,
+    "eval_count_equal": 1.0,
+    "correct_agree": 1.0,
+    "prompt_sha256_equal": 1.0,
+    "call_seed_equal": 1.0,
+    "rows_equal_except_seconds": 1000,
+    "rows_timing_changed": 997
+   },
+   "headlines gemma-2-9b-it seed 12": {
+    "rows": 1000,
+    "rows_first": 1000,
+    "rows_regenerated": 1000,
+    "answer_agree": 1.0,
+    "content_identical": 1.0,
+    "eval_count_equal": 1.0,
+    "correct_agree": 1.0,
+    "prompt_sha256_equal": 1.0,
+    "call_seed_equal": 1.0,
+    "rows_equal_except_seconds": 1000,
+    "rows_timing_changed": 999
+   },
+   "headlines gemma-2-9b-it seed 13": {
+    "rows": 1000,
+    "rows_first": 1000,
+    "rows_regenerated": 1000,
+    "answer_agree": 1.0,
+    "content_identical": 1.0,
+    "eval_count_equal": 1.0,
+    "correct_agree": 1.0,
+    "prompt_sha256_equal": 1.0,
+    "call_seed_equal": 1.0,
+    "rows_equal_except_seconds": 1000,
+    "rows_timing_changed": 1000
+   }
+  },
+  "totals": {
+   "rows": 17640,
+   "rows_equal_except_seconds": 17640,
+   "rows_timing_changed": 17635,
+   "answer_equal": 17640,
+   "content_equal": 17640
+  },
+  "verdict": {
+   "answer_agree_min": 1.0,
+   "primary_abs_diff": [
+    0.0,
+    0.0
+   ],
+   "matched": true,
+   "second_implementation_primary_regenerated": [
+    2.6746330726145056,
+    2.854281162142014
+   ],
+   "second_implementation_primary_first": [
+    2.6746330726145056,
+    2.854281162142014
+   ]
+  },
+  "deferral_rate_by_seed": {
+   "overruling": [
+    0.115625,
+    0.12395833333333334,
+    0.121875
+   ],
+   "headlines": [
+    0.227,
+    0.235,
+    0.223
+   ]
+  },
+  "primary_point": 2.761945566673219,
+  "resampling_stream": 295,
+  "draws": 20000
+ }
+}

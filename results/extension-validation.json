@@ -1,0 +1,2308 @@
+{
+ "validator": "validate/validate_abc.py",
+ "label": "separately implemented local validation",
+ "amendment": "AMENDMENT-4.md",
+ "inputs": {
+  "results/extension-a2/raw/attempt-1/overruling__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl": "ba878e143ef500b17109968da0ae2b4f343a4607e1b9b4bb7fbe1d9958a2eed7",
+  "results/extension-a2/raw/attempt-1/overruling__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl": "4dcf7def2717419fa2ba177940a5669fb44db6c776ee430c854e5e582542696f",
+  "results/extension-a2/raw/attempt-1/overruling__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl": "45b900955d67e221a19d6c649511309049f07fd806186a0d5f244b91021b845b",
+  "results/extension-a1/raw/attempt-1/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl": "6faa7175a34fef48f4cb05e736593da86a93d065410f4f8f055eb592a63fd25e",
+  "results/extension-a1/raw/attempt-1/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl": "12f3761e0835c24b11433553a45683300b4b3a918767eed7689c684bc16ee189",
+  "results/extension-a1/raw/attempt-1/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl": "68a74666cab84017e5e4271feb244f525e2bc989658effc3fdcdef32b659b705",
+  "results/extension-a2/raw/attempt-1/overruling__gemma-2-9b-it__seed11.jsonl": "5d2e95e1c95479294ea1b392fdd3247589f277467c340cd170ebb19c7517f907",
+  "results/extension-a3/raw/attempt-1/overruling__gemma-2-9b-it__seed12.jsonl": "051cb2cfb60afc7c325e03d0e63154e547d900c8ce0c378d5b9de0ced46b92c3",
+  "results/extension-a3/raw/attempt-1/overruling__gemma-2-9b-it__seed13.jsonl": "75feece1b54adca7d9c4471a0f3c6f7cd911fe920ffb80be51398f7272f92c51",
+  "results/extension-a2/raw/attempt-1/headlines__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl": "fc2ae48798a12f57582156760f2d08fcb2d4af1cb7a049da17b5f2beeb13759b",
+  "results/extension-a2/raw/attempt-1/headlines__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl": "73e6462af841b9f544ed7c6e735c92fefd6054f92532ec166d82c024565221a2",
+  "results/extension-a2/raw/attempt-1/headlines__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl": "c318bebc163a91b2ca8b6251a211a9da19d5cd44703c5a7ee6073e3f27f55230",
+  "results/extension-a1/raw/attempt-1/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl": "37872441fd465dc397eed322f22ef9aa37cdbdea266e591465fe9423d3f6629a",
+  "results/extension-a1/raw/attempt-1/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl": "7e5e64cacca05dec05e3fa1b88c25787862bafa775ceae6d10180a1eabafe18d",
+  "results/extension-a1/raw/attempt-1/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl": "cd7c02c1d8b7db72690a655e0e43f9e72c3ffe1281c2b71be993f74517a0d779",
+  "results/extension-a3/raw/attempt-1/headlines__gemma-2-9b-it__seed11.jsonl": "566ced3e0e0b6ce750f8251a6cc5947287fcbaa2491f9b0d5bdf31260d4f1ef0",
+  "results/extension-a3/raw/attempt-1/headlines__gemma-2-9b-it__seed12.jsonl": "c2cd5bb0ab162600b31986de715094f4032807d734c19620833239efaf660faa",
+  "results/extension-a3/raw/attempt-1/headlines__gemma-2-9b-it__seed13.jsonl": "6a53451990910b2959865c12dd84175210f6b808a782cf055a11a55ac05cabe9",
+  "results/extension-a3/analysis.json": "7ee3eb09908391ec24be082202109553a0155af4fd09743ab97ee540af08c999",
+  "results/extension-a3/server_check.json": "091cd3832f173309c89f976dbcd274856f3aec54874b2fb46129d64d4da16ce8",
+  "../../cache/src/stevenkolawole__Agreement-Based-Cascading/results/single_models_overruling.csv": "7a29f59e250245b7aa94d22a633fcef610f244062768fae6590eb715718f661c",
+  "../../cache/src/stevenkolawole__Agreement-Based-Cascading/results/single_models_headlines.csv": "90b4aaa7e21107c53d5e961cdc9e2ec560050b0ee4a5ab750792b8e14d36863e"
+ },
+ "passed": true,
+ "n_checks": 393,
+ "n_checks_ok": 393,
+ "checks": [
+  {
+   "name": "dataset sha256 overruling.csv",
+   "ok": true,
+   "detail": "17a083b8375d7a80"
+  },
+  {
+   "name": "dataset sha256 headlines-train.parquet",
+   "ok": true,
+   "detail": "18b5692cfe73996c"
+  },
+  {
+   "name": "dataset sha256 headlines-test.parquet",
+   "ok": true,
+   "detail": "bd12846a29dcd91c"
+  },
+  {
+   "name": "released csv sha256 results/single_models_overruling.csv",
+   "ok": true,
+   "detail": "7a29f59e250245b7"
+  },
+  {
+   "name": "released csv sha256 results/single_models_headlines.csv",
+   "ok": true,
+   "detail": "90b4aaa7e21107c5"
+  },
+  {
+   "name": "seal intact results/freeze.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "seal intact results/freeze-amendment-1.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "seal intact results/freeze-amendment-2.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "seal intact results/freeze-amendment-3.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "seal intact results/freeze-amendment-4.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "OVERRULING source rows 2,400",
+   "ok": true,
+   "detail": "2400"
+  },
+  {
+   "name": "OVERRULING test split 960 rows",
+   "ok": true,
+   "detail": "960"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 12: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite seed 13: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 12: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 13: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 11: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 12: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: rows",
+   "ok": true,
+   "detail": "960 of 960"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling gemma-2-9b-it seed 13: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling: prompt sha256 identical across seeds per model and row",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 11: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite seed 13: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 11: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 12: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo seed 13: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 11: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 12: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: rows",
+   "ok": true,
+   "detail": "1000 of 1000"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: cohort ids in split order, no duplicates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: labels equal dataset labels",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: base_seed and model match file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: answer re-extracted from content with upstream regex",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: correct == (answer matches label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: total tokens = prompt + completion",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines gemma-2-9b-it seed 13: cost = tokens x Table 1 price",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "headlines: prompt sha256 identical across seeds per model and row",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite|seed11: n",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite|seed11: correct",
+   "ok": true,
+   "detail": "recomputed 903 reported 903"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite|seed11: empty",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite|seed11: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite|seed11: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 4800 reported 4800"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite|seed12: n",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite|seed12: correct",
+   "ok": true,
+   "detail": "recomputed 900 reported 900"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite|seed12: empty",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite|seed12: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite|seed12: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 4800 reported 4800"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite|seed13: n",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite|seed13: correct",
+   "ok": true,
+   "detail": "recomputed 898 reported 898"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite|seed13: empty",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite|seed13: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "overruling Meta-Llama-3-8B-Instruct-Lite|seed13: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 4800 reported 4800"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed11: n",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed11: correct",
+   "ok": true,
+   "detail": "recomputed 857 reported 857"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed11: empty",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed11: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed11: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 4800 reported 4800"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed12: n",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed12: correct",
+   "ok": true,
+   "detail": "recomputed 847 reported 847"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed12: empty",
+   "ok": true,
+   "detail": "recomputed 1 reported 1"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed12: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed12: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 4818 reported 4818"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed13: n",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed13: correct",
+   "ok": true,
+   "detail": "recomputed 853 reported 853"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed13: empty",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed13: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed13: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 4800 reported 4800"
+  },
+  {
+   "name": "overruling gemma-2-9b-it|seed11: n",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling gemma-2-9b-it|seed11: correct",
+   "ok": true,
+   "detail": "recomputed 922 reported 922"
+  },
+  {
+   "name": "overruling gemma-2-9b-it|seed11: empty",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "overruling gemma-2-9b-it|seed11: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "overruling gemma-2-9b-it|seed11: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 6720 reported 6720"
+  },
+  {
+   "name": "overruling gemma-2-9b-it|seed12: n",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling gemma-2-9b-it|seed12: correct",
+   "ok": true,
+   "detail": "recomputed 923 reported 923"
+  },
+  {
+   "name": "overruling gemma-2-9b-it|seed12: empty",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "overruling gemma-2-9b-it|seed12: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "overruling gemma-2-9b-it|seed12: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 6720 reported 6720"
+  },
+  {
+   "name": "overruling gemma-2-9b-it|seed13: n",
+   "ok": true,
+   "detail": "recomputed 960 reported 960"
+  },
+  {
+   "name": "overruling gemma-2-9b-it|seed13: correct",
+   "ok": true,
+   "detail": "recomputed 925 reported 925"
+  },
+  {
+   "name": "overruling gemma-2-9b-it|seed13: empty",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "overruling gemma-2-9b-it|seed13: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "overruling gemma-2-9b-it|seed13: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 6720 reported 6720"
+  },
+  {
+   "name": "overruling: discordant rows",
+   "ok": true,
+   "detail": "recomputed 102 reported 102"
+  },
+  {
+   "name": "overruling: deferral rate seed 11",
+   "ok": true,
+   "detail": "recomputed 0.115625 reported 0.115625 tol 1e-12"
+  },
+  {
+   "name": "overruling: deferral rate seed 12",
+   "ok": true,
+   "detail": "recomputed 0.12395833333333334 reported 0.12395833333333334 tol 1e-12"
+  },
+  {
+   "name": "overruling: deferral rate seed 13",
+   "ok": true,
+   "detail": "recomputed 0.121875 reported 0.121875 tol 1e-12"
+  },
+  {
+   "name": "overruling: released deferral share w",
+   "ok": true,
+   "detail": "recomputed 0.23442478155263263 reported 0.23442478155263263 tol 1e-12"
+  },
+  {
+   "name": "overruling FrugalGPT 2-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 3.1036981924084066 reported 3.1036981924084066 tol 1e-09"
+  },
+  {
+   "name": "overruling FrugalGPT 2-level: complete point",
+   "ok": true,
+   "detail": "recomputed 0.8214281997672158 reported 0.8214281997672158 tol 1e-09"
+  },
+  {
+   "name": "overruling FrugalGPT 2-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 0.6729699142592142 reported 0.6729699142592142 tol 1e-09"
+  },
+  {
+   "name": "overruling FrugalGPT 2-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 1.0539260425618657 reported 1.0539260425618657 tol 1e-09"
+  },
+  {
+   "name": "overruling FrugalGPT 2-level: 95% interval end 0",
+   "ok": true,
+   "detail": "recomputed 0.8214051202560745 reported 0.8214128132823513 tol 8.52202e-05"
+  },
+  {
+   "name": "overruling FrugalGPT 2-level: 95% interval end 1",
+   "ok": true,
+   "detail": "recomputed 0.8214512805753514 reported 0.8214435868285223 tol 8.52202e-05"
+  },
+  {
+   "name": "overruling FrugalGPT 3-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 25.859277710988223 reported 25.859277710988223 tol 1e-09"
+  },
+  {
+   "name": "overruling FrugalGPT 3-level: complete point",
+   "ok": true,
+   "detail": "recomputed 2.761945566673219 reported 2.761945566673219 tol 1e-09"
+  },
+  {
+   "name": "overruling FrugalGPT 3-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 2.1782627067281797 reported 2.1782627067281797 tol 1e-09"
+  },
+  {
+   "name": "overruling FrugalGPT 3-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 3.772933063235748 reported 3.772933063235748 tol 1e-09"
+  },
+  {
+   "name": "overruling FrugalGPT 3-level: 95% interval end 0",
+   "ok": true,
+   "detail": "recomputed 2.6746330726145056 reported 2.6733590642300684 tol 0.0185735"
+  },
+  {
+   "name": "overruling FrugalGPT 3-level: 95% interval end 1",
+   "ok": true,
+   "detail": "recomputed 2.854281162142014 reported 2.856332453346668 tol 0.0185735"
+  },
+  {
+   "name": "overruling AutoMix_T 2-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 11.438242441135527 reported 11.438242441135527 tol 1e-09"
+  },
+  {
+   "name": "overruling AutoMix_T 2-level: complete point",
+   "ok": true,
+   "detail": "recomputed 3.0272579079707658 reported 3.0272579079707658 tol 1e-09"
+  },
+  {
+   "name": "overruling AutoMix_T 2-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 2.480135811437872 reported 2.480135811437872 tol 1e-09"
+  },
+  {
+   "name": "overruling AutoMix_T 2-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 3.8840959534453505 reported 3.8840959534453505 tol 1e-09"
+  },
+  {
+   "name": "overruling AutoMix_T 2-level: 95% interval end 0",
+   "ok": true,
+   "detail": "recomputed 3.027172851683881 reported 3.0272012032484357 tol 0.000314067"
+  },
+  {
+   "name": "overruling AutoMix_T 2-level: 95% interval end 1",
+   "ok": true,
+   "detail": "recomputed 3.0273429690375404 reported 3.0273146148174916 tol 0.000314067"
+  },
+  {
+   "name": "overruling AutoMix_T 3-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 15.683636771659884 reported 15.683636771659884 tol 1e-09"
+  },
+  {
+   "name": "overruling AutoMix_T 3-level: complete point",
+   "ok": true,
+   "detail": "recomputed 1.675118366991067 reported 1.675118366991067 tol 1e-09"
+  },
+  {
+   "name": "overruling AutoMix_T 3-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 1.3211150546196717 reported 1.3211150546196717 tol 1e-09"
+  },
+  {
+   "name": "overruling AutoMix_T 3-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 2.288281690962752 reported 2.288281690962752 tol 1e-09"
+  },
+  {
+   "name": "overruling AutoMix_T 3-level: 95% interval end 0",
+   "ok": true,
+   "detail": "recomputed 1.6221633905315855 reported 1.6213907051933147 tol 0.0112648"
+  },
+  {
+   "name": "overruling AutoMix_T 3-level: 95% interval end 1",
+   "ok": true,
+   "detail": "recomputed 1.7311198515109594 reported 1.7323639584240083 tol 0.0112648"
+  },
+  {
+   "name": "overruling AutoMix_P 2-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 7.158788143834935 reported 7.158788143834935 tol 1e-09"
+  },
+  {
+   "name": "overruling AutoMix_P 2-level: complete point",
+   "ok": true,
+   "detail": "recomputed 1.8946527957804187 reported 1.8946527957804187 tol 1e-09"
+  },
+  {
+   "name": "overruling AutoMix_P 2-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 1.552228581741731 reported 1.552228581741731 tol 1e-09"
+  },
+  {
+   "name": "overruling AutoMix_P 2-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 2.4309171801643896 reported 2.4309171801643896 tol 1e-09"
+  },
+  {
+   "name": "overruling AutoMix_P 2-level: 95% interval end 0",
+   "ok": true,
+   "detail": "recomputed 1.8945995620829128 reported 1.8946173063163678 tol 0.000196563"
+  },
+  {
+   "name": "overruling AutoMix_P 2-level: 95% interval end 1",
+   "ok": true,
+   "detail": "recomputed 1.8947060324694869 reported 1.8946882865740524 tol 0.000196563"
+  },
+  {
+   "name": "overruling AutoMix_P 3-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 10.349710026448681 reported 10.349710026448681 tol 1e-09"
+  },
+  {
+   "name": "overruling AutoMix_P 3-level: complete point",
+   "ok": true,
+   "detail": "recomputed 1.1054189542098736 reported 1.1054189542098736 tol 1e-09"
+  },
+  {
+   "name": "overruling AutoMix_P 3-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 0.8718104050711454 reported 0.8718104050711454 tol 1e-09"
+  },
+  {
+   "name": "overruling AutoMix_P 3-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 1.5100484858901533 reported 1.5100484858901533 tol 1e-09"
+  },
+  {
+   "name": "overruling AutoMix_P 3-level: 95% interval end 0",
+   "ok": true,
+   "detail": "recomputed 1.0704737014733783 reported 1.0699638025698763 tol 0.00743372"
+  },
+  {
+   "name": "overruling AutoMix_P 3-level: 95% interval end 1",
+   "ok": true,
+   "detail": "recomputed 1.1423746127902146 reported 1.1431956051390824 tol 0.00743372"
+  },
+  {
+   "name": "overruling MoT-LLM Cascade 2-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 2.6179168002824063 reported 2.6179168002824063 tol 1e-09"
+  },
+  {
+   "name": "overruling MoT-LLM Cascade 2-level: complete point",
+   "ok": true,
+   "detail": "recomputed 0.6928607587091568 reported 0.6928607587091568 tol 1e-09"
+  },
+  {
+   "name": "overruling MoT-LLM Cascade 2-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 0.5676387120800243 reported 0.5676387120800243 tol 1e-09"
+  },
+  {
+   "name": "overruling MoT-LLM Cascade 2-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 0.8889687469698401 reported 0.8889687469698401 tol 1e-09"
+  },
+  {
+   "name": "overruling MoT-LLM Cascade 2-level: 95% interval end 0",
+   "ok": true,
+   "detail": "recomputed 0.6928412915328357 reported 0.6928477804700603 tol 7.18818e-05"
+  },
+  {
+   "name": "overruling MoT-LLM Cascade 2-level: 95% interval end 1",
+   "ok": true,
+   "detail": "recomputed 0.6928802269794706 reported 0.6928737374344721 tol 7.18818e-05"
+  },
+  {
+   "name": "overruling MoT-LLM Cascade 3-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 3.833210867997116 reported 3.833210867997116 tol 1e-09"
+  },
+  {
+   "name": "overruling MoT-LLM Cascade 3-level: complete point",
+   "ok": true,
+   "detail": "recomputed 0.4094128181503506 reported 0.4094128181503506 tol 1e-09"
+  },
+  {
+   "name": "overruling MoT-LLM Cascade 3-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 0.322891473385402 reported 0.322891473385402 tol 1e-09"
+  },
+  {
+   "name": "overruling MoT-LLM Cascade 3-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 0.5592750185777803 reported 0.5592750185777803 tol 1e-09"
+  },
+  {
+   "name": "overruling MoT-LLM Cascade 3-level: 95% interval end 0",
+   "ok": true,
+   "detail": "recomputed 0.39647018282703 reported 0.3962813321236297 tol 0.00275322"
+  },
+  {
+   "name": "overruling MoT-LLM Cascade 3-level: 95% interval end 1",
+   "ok": true,
+   "detail": "recomputed 0.42310004530378237 reported 0.42340411534885425 tol 0.00275322"
+  },
+  {
+   "name": "overruling: delta interval end 0",
+   "ok": true,
+   "detail": "recomputed -0.01656993853646419 reported -0.016925682383478777 tol 0.00338985"
+  },
+  {
+   "name": "overruling: tau1 interval end 0",
+   "ok": true,
+   "detail": "recomputed 0.9999617895930574 reported 0.9999745263953719 tol 0.000105095"
+  },
+  {
+   "name": "overruling: delta interval end 1",
+   "ok": true,
+   "detail": "recomputed 0.016716047748571185 reported 0.016972801876846348 tol 0.00338985"
+  },
+  {
+   "name": "overruling: tau1 interval end 1",
+   "ok": true,
+   "detail": "recomputed 1.0000382104069423 reported 1.0000254736046281 tol 0.000105095"
+  },
+  {
+   "name": "overruling: unanimous calls",
+   "ok": true,
+   "detail": "2533 vs 2533"
+  },
+  {
+   "name": "overruling: not unanimous calls",
+   "ok": true,
+   "detail": "347 vs 347"
+  },
+  {
+   "name": "overruling: unanimous rows",
+   "ok": true,
+   "detail": "892 vs 892"
+  },
+  {
+   "name": "overruling: not unanimous rows",
+   "ok": true,
+   "detail": "170 vs 170"
+  },
+  {
+   "name": "overruling: unanimous accuracy",
+   "ok": true,
+   "detail": "recomputed 0.9763126727200947 reported 0.9763126727200947 tol 1e-12"
+  },
+  {
+   "name": "overruling: not unanimous majority accuracy within tie-break bounds",
+   "ok": true,
+   "detail": "bounds [0.7550432276657061, 0.7550432276657061] reported 0.7550432276657061"
+  },
+  {
+   "name": "overruling: unanimous accuracy interval end 0",
+   "ok": true,
+   "detail": "recomputed 0.9654099966512428 reported 0.9658783201223753 tol 0.01"
+  },
+  {
+   "name": "overruling: not unanimous accuracy interval end 0 within tie-break bounds",
+   "ok": true,
+   "detail": "reported 0.6878565207063109 bounds [0.6751379977981093, 0.7051379977981094]; 0 tied calls"
+  },
+  {
+   "name": "overruling: unanimous accuracy interval end 1",
+   "ok": true,
+   "detail": "recomputed 0.985658367721011 reported 0.9858824912952244 tol 0.01"
+  },
+  {
+   "name": "overruling: not unanimous accuracy interval end 1 within tie-break bounds",
+   "ok": true,
+   "detail": "reported 0.8193041627588196 bounds [0.8034442473952561, 0.8334442473952561]; 0 tied calls"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite|seed11: n",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite|seed11: correct",
+   "ok": true,
+   "detail": "recomputed 583 reported 583"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite|seed11: empty",
+   "ok": true,
+   "detail": "recomputed 1 reported 1"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite|seed11: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite|seed11: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 4000 reported 4000"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite|seed12: n",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite|seed12: correct",
+   "ok": true,
+   "detail": "recomputed 573 reported 573"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite|seed12: empty",
+   "ok": true,
+   "detail": "recomputed 3 reported 3"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite|seed12: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite|seed12: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 4000 reported 4000"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite|seed13: n",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite|seed13: correct",
+   "ok": true,
+   "detail": "recomputed 581 reported 581"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite|seed13: empty",
+   "ok": true,
+   "detail": "recomputed 1 reported 1"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite|seed13: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "headlines Meta-Llama-3-8B-Instruct-Lite|seed13: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 4000 reported 4000"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed11: n",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed11: correct",
+   "ok": true,
+   "detail": "recomputed 567 reported 567"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed11: empty",
+   "ok": true,
+   "detail": "recomputed 2 reported 2"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed11: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed11: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 4020 reported 4020"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed12: n",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed12: correct",
+   "ok": true,
+   "detail": "recomputed 579 reported 579"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed12: empty",
+   "ok": true,
+   "detail": "recomputed 1 reported 1"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed12: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed12: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 4239 reported 4239"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed13: n",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed13: correct",
+   "ok": true,
+   "detail": "recomputed 587 reported 587"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed13: empty",
+   "ok": true,
+   "detail": "recomputed 1 reported 1"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed13: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "headlines Meta-Llama-3.1-8B-Instruct-Turbo|seed13: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 4110 reported 4110"
+  },
+  {
+   "name": "headlines gemma-2-9b-it|seed11: n",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines gemma-2-9b-it|seed11: correct",
+   "ok": true,
+   "detail": "recomputed 611 reported 611"
+  },
+  {
+   "name": "headlines gemma-2-9b-it|seed11: empty",
+   "ok": true,
+   "detail": "recomputed 3 reported 3"
+  },
+  {
+   "name": "headlines gemma-2-9b-it|seed11: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "headlines gemma-2-9b-it|seed11: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 6000 reported 6000"
+  },
+  {
+   "name": "headlines gemma-2-9b-it|seed12: n",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines gemma-2-9b-it|seed12: correct",
+   "ok": true,
+   "detail": "recomputed 610 reported 610"
+  },
+  {
+   "name": "headlines gemma-2-9b-it|seed12: empty",
+   "ok": true,
+   "detail": "recomputed 1 reported 1"
+  },
+  {
+   "name": "headlines gemma-2-9b-it|seed12: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "headlines gemma-2-9b-it|seed12: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 6000 reported 6000"
+  },
+  {
+   "name": "headlines gemma-2-9b-it|seed13: n",
+   "ok": true,
+   "detail": "recomputed 1000 reported 1000"
+  },
+  {
+   "name": "headlines gemma-2-9b-it|seed13: correct",
+   "ok": true,
+   "detail": "recomputed 609 reported 609"
+  },
+  {
+   "name": "headlines gemma-2-9b-it|seed13: empty",
+   "ok": true,
+   "detail": "recomputed 2 reported 2"
+  },
+  {
+   "name": "headlines gemma-2-9b-it|seed13: truncated",
+   "ok": true,
+   "detail": "recomputed 0 reported 0"
+  },
+  {
+   "name": "headlines gemma-2-9b-it|seed13: eval_tokens",
+   "ok": true,
+   "detail": "recomputed 6000 reported 6000"
+  },
+  {
+   "name": "headlines: discordant rows",
+   "ok": true,
+   "detail": "recomputed 106 reported 106"
+  },
+  {
+   "name": "headlines: deferral rate seed 11",
+   "ok": true,
+   "detail": "recomputed 0.227 reported 0.227 tol 1e-12"
+  },
+  {
+   "name": "headlines: deferral rate seed 12",
+   "ok": true,
+   "detail": "recomputed 0.235 reported 0.235 tol 1e-12"
+  },
+  {
+   "name": "headlines: deferral rate seed 13",
+   "ok": true,
+   "detail": "recomputed 0.223 reported 0.223 tol 1e-12"
+  },
+  {
+   "name": "headlines: released deferral share w",
+   "ok": true,
+   "detail": "recomputed 0.3806990974515554 reported 0.3806990974515554 tol 1e-12"
+  },
+  {
+   "name": "headlines FrugalGPT 2-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 2.0678601403100396 reported 2.0678601403100396 tol 1e-09"
+  },
+  {
+   "name": "headlines FrugalGPT 2-level: complete point",
+   "ok": true,
+   "detail": "recomputed 0.7748568482451689 reported 0.7748568482451689 tol 1e-09"
+  },
+  {
+   "name": "headlines FrugalGPT 2-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 0.6524639439518191 reported 0.6524639439518191 tol 1e-09"
+  },
+  {
+   "name": "headlines FrugalGPT 2-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 0.9537705654130075 reported 0.9537705654130075 tol 1e-09"
+  },
+  {
+   "name": "headlines FrugalGPT 2-level: 95% interval end 0",
+   "ok": true,
+   "detail": "recomputed 0.7745563893138011 reported 0.774546192440927 tol 0.000138558"
+  },
+  {
+   "name": "headlines FrugalGPT 2-level: 95% interval end 1",
+   "ok": true,
+   "detail": "recomputed 0.7751537165476731 reported 0.7751569189960114 tol 0.000138558"
+  },
+  {
+   "name": "headlines FrugalGPT 3-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 4.706537692549525 reported 4.706537692549525 tol 1e-09"
+  },
+  {
+   "name": "headlines FrugalGPT 3-level: complete point",
+   "ok": true,
+   "detail": "recomputed 1.4137971800574567 reported 1.4137971800574567 tol 1e-09"
+  },
+  {
+   "name": "headlines FrugalGPT 3-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 1.168540432492615 reported 1.168540432492615 tol 1e-09"
+  },
+  {
+   "name": "headlines FrugalGPT 3-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 1.7893516318014637 reported 1.7893516318014637 tol 1e-09"
+  },
+  {
+   "name": "headlines FrugalGPT 3-level: 95% interval end 0",
+   "ok": true,
+   "detail": "recomputed 1.3873048186778203 reported 1.3870014732494653 tol 0.00554074"
+  },
+  {
+   "name": "headlines FrugalGPT 3-level: 95% interval end 1",
+   "ok": true,
+   "detail": "recomputed 1.4416759263598238 reported 1.4409951041754876 tol 0.00554074"
+  },
+  {
+   "name": "headlines AutoMix_T 2-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 9.947487062213474 reported 9.947487062213474 tol 1e-09"
+  },
+  {
+   "name": "headlines AutoMix_T 2-level: complete point",
+   "ok": true,
+   "detail": "recomputed 3.727466051853325 reported 3.727466051853325 tol 1e-09"
+  },
+  {
+   "name": "headlines AutoMix_T 2-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 3.1386922715423 reported 3.1386922715423 tol 1e-09"
+  },
+  {
+   "name": "headlines AutoMix_T 2-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 4.588134455913164 reported 4.588134455913164 tol 1e-09"
+  },
+  {
+   "name": "headlines AutoMix_T 2-level: 95% interval end 0",
+   "ok": true,
+   "detail": "recomputed 3.726020687500947 reported 3.725971635217859 tol 0.000666538"
+  },
+  {
+   "name": "headlines AutoMix_T 2-level: 95% interval end 1",
+   "ok": true,
+   "detail": "recomputed 3.7288941434059284 reported 3.728909548854678 tol 0.000666538"
+  },
+  {
+   "name": "headlines AutoMix_T 3-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 21.052067400188555 reported 21.052067400188555 tol 1e-09"
+  },
+  {
+   "name": "headlines AutoMix_T 3-level: complete point",
+   "ok": true,
+   "detail": "recomputed 6.3238319692800165 reported 6.3238319692800165 tol 1e-09"
+  },
+  {
+   "name": "headlines AutoMix_T 3-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 5.226812904021197 reported 5.226812904021197 tol 1e-09"
+  },
+  {
+   "name": "headlines AutoMix_T 3-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 8.003665032780443 reported 8.003665032780443 tol 1e-09"
+  },
+  {
+   "name": "headlines AutoMix_T 3-level: 95% interval end 0",
+   "ok": true,
+   "detail": "recomputed 6.205333188692935 reported 6.203976342361209 tol 0.0247834"
+  },
+  {
+   "name": "headlines AutoMix_T 3-level: 95% interval end 1",
+   "ok": true,
+   "detail": "recomputed 6.448531968415105 reported 6.445486690665629 tol 0.0247834"
+  },
+  {
+   "name": "headlines AutoMix_P 2-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 9.782675160912063 reported 9.782675160912063 tol 1e-09"
+  },
+  {
+   "name": "headlines AutoMix_P 2-level: complete point",
+   "ok": true,
+   "detail": "recomputed 3.6657086689886613 reported 3.6657086689886613 tol 1e-09"
+  },
+  {
+   "name": "headlines AutoMix_P 2-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 3.08668980723773 reported 3.08668980723773 tol 1e-09"
+  },
+  {
+   "name": "headlines AutoMix_P 2-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 4.512117351454895 reported 4.512117351454895 tol 1e-09"
+  },
+  {
+   "name": "headlines AutoMix_P 2-level: 95% interval end 0",
+   "ok": true,
+   "detail": "recomputed 3.664287251714123 reported 3.6642390121388058 tol 0.000655495"
+  },
+  {
+   "name": "headlines AutoMix_P 2-level: 95% interval end 1",
+   "ok": true,
+   "detail": "recomputed 3.6671130996425325 reported 3.6671282498508093 tol 0.000655495"
+  },
+  {
+   "name": "headlines AutoMix_P 3-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 12.252772964476605 reported 12.252772964476605 tol 1e-09"
+  },
+  {
+   "name": "headlines AutoMix_P 3-level: complete point",
+   "ok": true,
+   "detail": "recomputed 3.6806113106208773 reported 3.6806113106208773 tol 1e-09"
+  },
+  {
+   "name": "headlines AutoMix_P 3-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 3.0421217367086135 reported 3.0421217367086135 tol 1e-09"
+  },
+  {
+   "name": "headlines AutoMix_P 3-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 4.658311635915656 reported 4.658311635915656 tol 1e-09"
+  },
+  {
+   "name": "headlines AutoMix_P 3-level: 95% interval end 0",
+   "ok": true,
+   "detail": "recomputed 3.611642376240217 reported 3.6108526613996603 tol 0.0144245"
+  },
+  {
+   "name": "headlines AutoMix_P 3-level: 95% interval end 1",
+   "ok": true,
+   "detail": "recomputed 3.7531894925650877 reported 3.7514170729652077 tol 0.0144245"
+  },
+  {
+   "name": "headlines MoT-LLM Cascade 2-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 2.0406096380539056 reported 2.0406096380539056 tol 1e-09"
+  },
+  {
+   "name": "headlines MoT-LLM Cascade 2-level: complete point",
+   "ok": true,
+   "detail": "recomputed 0.7646456942702584 reported 0.7646456942702584 tol 1e-09"
+  },
+  {
+   "name": "headlines MoT-LLM Cascade 2-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 0.643865697953403 reported 0.643865697953403 tol 1e-09"
+  },
+  {
+   "name": "headlines MoT-LLM Cascade 2-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 0.9412016655933495 reported 0.9412016655933495 tol 1e-09"
+  },
+  {
+   "name": "headlines MoT-LLM Cascade 2-level: 95% interval end 0",
+   "ok": true,
+   "detail": "recomputed 0.7643491948217529 reported 0.7643391323244597 tol 0.000136732"
+  },
+  {
+   "name": "headlines MoT-LLM Cascade 2-level: 95% interval end 1",
+   "ok": true,
+   "detail": "recomputed 0.7649386504076265 reported 0.764941810653727 tol 0.000136732"
+  },
+  {
+   "name": "headlines MoT-LLM Cascade 3-level: released ratio",
+   "ok": true,
+   "detail": "recomputed 0.9952802263439171 reported 0.9952802263439171 tol 1e-09"
+  },
+  {
+   "name": "headlines MoT-LLM Cascade 3-level: complete point",
+   "ok": true,
+   "detail": "recomputed 0.29897229540931175 reported 0.29897229540931175 tol 1e-09"
+  },
+  {
+   "name": "headlines MoT-LLM Cascade 3-level: token band end 0",
+   "ok": true,
+   "detail": "recomputed 0.24710843981645866 reported 0.24710843981645866 tol 1e-09"
+  },
+  {
+   "name": "headlines MoT-LLM Cascade 3-level: token band end 1",
+   "ok": true,
+   "detail": "recomputed 0.37838989368499115 reported 0.37838989368499115 tol 1e-09"
+  },
+  {
+   "name": "headlines MoT-LLM Cascade 3-level: 95% interval end 0",
+   "ok": true,
+   "detail": "recomputed 0.293370019351468 reported 0.29330587162200833 tol 0.00117169"
+  },
+  {
+   "name": "headlines MoT-LLM Cascade 3-level: 95% interval end 1",
+   "ok": true,
+   "detail": "recomputed 0.30486774695831953 reported 0.3047237751255222 tol 0.00117169"
+  },
+  {
+   "name": "headlines: delta interval end 0",
+   "ok": true,
+   "detail": "recomputed -0.0166797393595537 reported -0.01629096589402611 tol 0.00329924"
+  },
+  {
+   "name": "headlines: tau1 interval end 0",
+   "ok": true,
+   "detail": "recomputed 0.9993875120810832 reported 0.9993809074635026 tol 0.000226053"
+  },
+  {
+   "name": "headlines: delta interval end 1",
+   "ok": true,
+   "detail": "recomputed 0.0164452799024961 reported 0.016701469117299556 tol 0.00329924"
+  },
+  {
+   "name": "headlines: tau1 interval end 1",
+   "ok": true,
+   "detail": "recomputed 1.0006203740294608 reported 1.000641436516372 tol 0.000226053"
+  },
+  {
+   "name": "headlines: unanimous calls",
+   "ok": true,
+   "detail": "2315 vs 2315"
+  },
+  {
+   "name": "headlines: not unanimous calls",
+   "ok": true,
+   "detail": "685 vs 685"
+  },
+  {
+   "name": "headlines: unanimous rows",
+   "ok": true,
+   "detail": "823 vs 823"
+  },
+  {
+   "name": "headlines: not unanimous rows",
+   "ok": true,
+   "detail": "283 vs 283"
+  },
+  {
+   "name": "headlines: unanimous accuracy",
+   "ok": true,
+   "detail": "recomputed 0.6440604751619871 reported 0.6440604751619871 tol 1e-12"
+  },
+  {
+   "name": "headlines: not unanimous majority accuracy within tie-break bounds",
+   "ok": true,
+   "detail": "bounds [0.4131386861313869, 0.4481751824817518] reported 0.4233576642335766"
+  },
+  {
+   "name": "headlines: unanimous accuracy interval end 0",
+   "ok": true,
+   "detail": "recomputed 0.611537049399199 reported 0.6095764029129757 tol 0.01"
+  },
+  {
+   "name": "headlines: not unanimous accuracy interval end 0 within tie-break bounds",
+   "ok": true,
+   "detail": "reported 0.36787944534034966 bounds [0.34360746185094526, 0.4083412942596339]; 26 tied calls"
+  },
+  {
+   "name": "headlines: unanimous accuracy interval end 1",
+   "ok": true,
+   "detail": "recomputed 0.6774478710685864 reported 0.6766624514304588 tol 0.01"
+  },
+  {
+   "name": "headlines: not unanimous accuracy interval end 1 within tie-break bounds",
+   "ok": true,
+   "detail": "reported 0.4761938921910227 bounds [0.45101953681817364, 0.515728291590786]; 26 tied calls"
+  },
+  {
+   "name": "primary point",
+   "ok": true,
+   "detail": "recomputed 2.761945566673219 reported 2.761945566673219 tol 1e-09"
+  },
+  {
+   "name": "primary interval end 0",
+   "ok": true,
+   "detail": "recomputed 2.6746330726145056 reported 2.6733590642300684 tol 0.0185735"
+  },
+  {
+   "name": "primary interval end 1",
+   "ok": true,
+   "detail": "recomputed 2.854281162142014 reported 2.856332453346668 tol 0.0185735"
+  },
+  {
+   "name": "primary verdict recomputed (supported if inside (1, 12.93))",
+   "ok": true,
+   "detail": "recomputed interval [2.6746330726145056, 2.854281162142014], supported True"
+  },
+  {
+   "name": "primary released ratio",
+   "ok": true,
+   "detail": "recomputed 25.859277710988223 reported 25.859277710988223 tol 1e-09"
+  },
+  {
+   "name": "released headline rounds to 25.86",
+   "ok": true,
+   "detail": "recomputed 25.86 reported 25.86 tol 1e-09"
+  },
+  {
+   "name": "analysis lists the blocks the validator found",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "server check rows_compared",
+   "ok": true,
+   "detail": "recomputed 795 reported 795"
+  },
+  {
+   "name": "server check answer_agree",
+   "ok": true,
+   "detail": "recomputed 795 reported 795"
+  },
+  {
+   "name": "server check content_identical",
+   "ok": true,
+   "detail": "recomputed 795 reported 795"
+  },
+  {
+   "name": "server check eval_count_equal",
+   "ok": true,
+   "detail": "recomputed 795 reported 795"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap two rows in one block",
+   "rejected": true,
+   "failed_checks": [
+    "overruling gemma-2-9b-it seed 13: cohort ids in split order, no duplicates"
+   ]
+  },
+  {
+   "name": "score change: flip one row's correct flag",
+   "rejected": true,
+   "failed_checks": [
+    "overruling gemma-2-9b-it seed 13: correct == (answer matches label)",
+    "overruling gemma-2-9b-it|seed13: correct"
+   ]
+  },
+  {
+   "name": "score change: add 3 completion tokens to one row",
+   "rejected": true,
+   "failed_checks": [
+    "headlines Meta-Llama-3-8B-Instruct-Lite seed 12: total tokens = prompt + completion",
+    "headlines Meta-Llama-3-8B-Instruct-Lite|seed12: eval_tokens"
+   ]
+  },
+  {
+   "name": "membership change: replace one cohort id",
+   "rejected": true,
+   "failed_checks": [
+    "overruling Meta-Llama-3.1-8B-Instruct-Turbo seed 11: cohort ids in split order, no duplicates",
+    "overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed11: correct",
+    "overruling Meta-Llama-3.1-8B-Instruct-Turbo|seed11: eval_tokens",
+    "overruling: discordant rows"
+   ]
+  },
+  {
+   "name": "membership change: drop the last row of one block",
+   "rejected": true,
+   "failed_checks": [
+    "headlines gemma-2-9b-it seed 11: rows",
+    "headlines gemma-2-9b-it seed 11: cohort ids in split order, no duplicates",
+    "headlines gemma-2-9b-it|seed11: n",
+    "headlines gemma-2-9b-it|seed11: correct"
+   ]
+  },
+  {
+   "name": "label flip: flip one label and its correct flag consistently",
+   "rejected": true,
+   "failed_checks": [
+    "overruling gemma-2-9b-it seed 13: labels equal dataset labels",
+    "overruling gemma-2-9b-it|seed13: correct"
+   ]
+  },
+  {
+   "name": "answer change: flip one answer and its correct flag consistently",
+   "rejected": true,
+   "failed_checks": [
+    "overruling Meta-Llama-3-8B-Instruct-Lite seed 11: answer re-extracted from content with upstream regex",
+    "overruling Meta-Llama-3-8B-Instruct-Lite|seed11: correct",
+    "overruling: discordant rows",
+    "overruling: deferral rate seed 11"
+   ]
+  },
+  {
+   "name": "seed swap: seed 12 block under the seed 13 name",
+   "rejected": true,
+   "failed_checks": [
+    "headlines gemma-2-9b-it seed 13: base_seed and model match file name",
+    "headlines gemma-2-9b-it|seed13: correct",
+    "headlines gemma-2-9b-it|seed13: empty",
+    "headlines: discordant rows"
+   ]
+  },
+  {
+   "name": "analysis: primary point +0.01",
+   "rejected": true,
+   "failed_checks": [
+    "primary point"
+   ]
+  },
+  {
+   "name": "analysis: primary interval upper end +0.2",
+   "rejected": true,
+   "failed_checks": [
+    "overruling FrugalGPT 3-level: 95% interval end 1"
+   ]
+  },
+  {
+   "name": "analysis: one released ratio x 1.001",
+   "rejected": true,
+   "failed_checks": [
+    "headlines AutoMix_T 3-level: released ratio"
+   ]
+  },
+  {
+   "name": "analysis: unanimous call count +1",
+   "rejected": true,
+   "failed_checks": [
+    "headlines: unanimous calls"
+   ]
+  },
+  {
+   "name": "released CSV: ABC 3-level cost x 1.05",
+   "rejected": true,
+   "failed_checks": [
+    "overruling FrugalGPT 3-level: released ratio",
+    "overruling FrugalGPT 3-level: complete point",
+    "overruling FrugalGPT 3-level: token band end 0",
+    "overruling FrugalGPT 3-level: token band end 1"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 2.761945566673219,
+  "primary_ci95": [
+   2.6746330726145056,
+   2.854281162142014
+  ],
+  "primary_released": 25.859277710988223,
+  "resampling_stream": 295,
+  "draws": 20000,
+  "comparisons": {
+   "overruling": {
+    "FrugalGPT": {
+     "2": {
+      "point": 0.8214281997672158,
+      "ci95": [
+       0.8214051202560745,
+       0.8214512805753514
+      ]
+     },
+     "3": {
+      "point": 2.761945566673219,
+      "ci95": [
+       2.6746330726145056,
+       2.854281162142014
+      ]
+     }
+    },
+    "AutoMix_T": {
+     "2": {
+      "point": 3.0272579079707658,
+      "ci95": [
+       3.027172851683881,
+       3.0273429690375404
+      ]
+     },
+     "3": {
+      "point": 1.675118366991067,
+      "ci95": [
+       1.6221633905315855,
+       1.7311198515109594
+      ]
+     }
+    },
+    "AutoMix_P": {
+     "2": {
+      "point": 1.8946527957804187,
+      "ci95": [
+       1.8945995620829128,
+       1.8947060324694869
+      ]
+     },
+     "3": {
+      "point": 1.1054189542098736,
+      "ci95": [
+       1.0704737014733783,
+       1.1423746127902146
+      ]
+     }
+    },
+    "MoT-LLM Cascade": {
+     "2": {
+      "point": 0.6928607587091568,
+      "ci95": [
+       0.6928412915328357,
+       0.6928802269794706
+      ]
+     },
+     "3": {
+      "point": 0.4094128181503506,
+      "ci95": [
+       0.39647018282703,
+       0.42310004530378237
+      ]
+     }
+    }
+   },
+   "headlines": {
+    "FrugalGPT": {
+     "2": {
+      "point": 0.7748568482451689,
+      "ci95": [
+       0.7745563893138011,
+       0.7751537165476731
+      ]
+     },
+     "3": {
+      "point": 1.4137971800574567,
+      "ci95": [
+       1.3873048186778203,
+       1.4416759263598238
+      ]
+     }
+    },
+    "AutoMix_T": {
+     "2": {
+      "point": 3.727466051853325,
+      "ci95": [
+       3.726020687500947,
+       3.7288941434059284
+      ]
+     },
+     "3": {
+      "point": 6.3238319692800165,
+      "ci95": [
+       6.205333188692935,
+       6.448531968415105
+      ]
+     }
+    },
+    "AutoMix_P": {
+     "2": {
+      "point": 3.6657086689886613,
+      "ci95": [
+       3.664287251714123,
+       3.6671130996425325
+      ]
+     },
+     "3": {
+      "point": 3.6806113106208773,
+      "ci95": [
+       3.611642376240217,
+       3.7531894925650877
+      ]
+     }
+    },
+    "MoT-LLM Cascade": {
+     "2": {
+      "point": 0.7646456942702584,
+      "ci95": [
+       0.7643491948217529,
+       0.7649386504076265
+      ]
+     },
+     "3": {
+      "point": 0.29897229540931175,
+      "ci95": [
+       0.293370019351468,
+       0.30486774695831953
+      ]
+     }
+    }
+   }
+  },
+  "agreement": {
+   "overruling": {
+    "unanimous": {
+     "calls": 2533,
+     "rows": 892,
+     "accuracy": 0.9763126727200947,
+     "ci95": [
+      0.9654099966512428,
+      0.985658367721011
+     ]
+    },
+    "not_unanimous": {
+     "calls": 347,
+     "rows": 170,
+     "accuracy_low": 0.7550432276657061,
+     "accuracy_high": 0.7550432276657061,
+     "ci95_ties_correct": [
+      0.6901379977981094,
+      0.8184442473952561
+     ],
+     "ci95_ties_wrong": [
+      0.6901379977981094,
+      0.8184442473952561
+     ],
+     "tied_calls": 0
+    }
+   },
+   "headlines": {
+    "unanimous": {
+     "calls": 2315,
+     "rows": 823,
+     "accuracy": 0.6440604751619871,
+     "ci95": [
+      0.611537049399199,
+      0.6774478710685864
+     ]
+    },
+    "not_unanimous": {
+     "calls": 685,
+     "rows": 283,
+     "accuracy_low": 0.4131386861313869,
+     "accuracy_high": 0.4481751824817518,
+     "ci95_ties_correct": [
+      0.3933412942596339,
+      0.500728291590786
+     ],
+     "ci95_ties_wrong": [
+      0.3586074618509453,
+      0.46601953681817365
+     ],
+     "tied_calls": 26
+    }
+   }
+  }
+ }
+}

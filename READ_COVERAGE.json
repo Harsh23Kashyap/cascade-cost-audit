@@ -1,0 +1,166 @@
+{
+ "paper": {
+  "title": "Agreement-Based Cascading for Efficient Inference",
+  "version": "arXiv 2407.02348v4 (24 Sep 2025); TMLR 07/2025, OpenReview jn9B7LMlzk",
+  "url": "https://arxiv.org/abs/2407.02348v4",
+  "pdf_sha256": "3ea8ddc85fdcab2b0c2b9660d9752fde231f514024cd9289b284a7db9e45e525"
+ },
+ "pages_total": 27,
+ "pages_read": 27,
+ "figures_total": 8,
+ "figures_inspected": [
+  "Figure 1 (p2, method diagram and ImageNet-1K accuracy vs FLOPs)",
+  "Figure 2 (p8, Pareto curves ABC vs WoC on CIFAR-10, ImageNet-1K, SWAG, SST-2)",
+  "Figure 3 (p9, fraction of cost saved vs relative cost)",
+  "Figure 4 (p10, edge-to-cloud latency and GPU cost bars)",
+  "Figure 5 (p12, API-based accuracy vs cost on GSM8K, HEADLINES, OVERRULING, CoQA; values match released CSV cost x 1000)",
+  "Figure 6 (p23, threshold estimate vs samples)",
+  "Figure 7 (p24, selection rate vs accuracy and FLOPs)",
+  "Figure 8 (p26, parallel vs sequential on CIFAR-10)"
+ ],
+ "tables_total": 5,
+ "tables_read": [
+  "Table 1 (p12, API tiers and prices)",
+  "Table 2 (p24, datasets)",
+  "Table 3 (p25, models)",
+  "Table 4 (p27, GPU prices)",
+  "Table 5 (p27, per-tier cost breakdown)"
+ ],
+ "source_bundle": {
+  "url": "https://arxiv.org/e-print/2407.02348v4",
+  "sha256": "8e721c5987c5bead526fdf4169b27e5056da73e85fbb2dac8cd1671a4accc080",
+  "used_for": "exact formulas (Eq. 1, Proposition 4.1) and Table 1 values"
+ },
+ "code": {
+  "repo": "https://github.com/stevenkolawole/Agreement-Based-Cascading",
+  "commit": "4c44c6110a92aef067df0006253b7ae20dea3ae4",
+  "license": "MIT",
+  "files_read": [
+   {
+    "path": "run.py",
+    "lines": 107
+   },
+   {
+    "path": "run.ipynb",
+    "lines": 452
+   },
+   {
+    "path": "src/api_service.py",
+    "lines": 122
+   },
+   {
+    "path": "src/dataloaders.py",
+    "lines": 73
+   },
+   {
+    "path": "src/methods/__init__.py",
+    "lines": 3
+   },
+   {
+    "path": "src/methods/base_cascade.py",
+    "lines": 79
+   },
+   {
+    "path": "src/methods/coe.py",
+    "lines": 73
+   },
+   {
+    "path": "src/methods/utils.py",
+    "lines": 36
+   },
+   {
+    "path": "src/methods/llm_mot_cascade.py",
+    "lines": 38
+   },
+   {
+    "path": "src/methods/frugalgpt.py",
+    "lines": 144
+   },
+   {
+    "path": "src/methods/frugalgpt_scorer.py",
+    "lines": 155
+   },
+   {
+    "path": "src/methods/automix.py",
+    "lines": 240
+   },
+   {
+    "path": "src/prompt_templates/automix_self_verifier.txt",
+    "lines": 50
+   },
+   {
+    "path": "src/prompt_templates/coqa.txt",
+    "lines": 21
+   },
+   {
+    "path": "src/prompt_templates/gsm8k.txt",
+    "lines": 21
+   },
+   {
+    "path": "src/prompt_templates/headlines.txt",
+    "lines": 17
+   },
+   {
+    "path": "src/prompt_templates/overruling.txt",
+    "lines": 17
+   },
+   {
+    "path": "requirements.txt",
+    "lines": 13
+   },
+   {
+    "path": "results/single_models_gsm8k.csv",
+    "lines": 18
+   },
+   {
+    "path": "results/single_models_coqa.csv",
+    "lines": 18
+   },
+   {
+    "path": "results/single_models_headlines.csv",
+    "lines": 18
+   },
+   {
+    "path": "results/single_models_overruling.csv",
+    "lines": 18
+   },
+   {
+    "path": "README.md",
+    "lines": 266
+   },
+   {
+    "path": "CITATION.cff",
+    "lines": 12
+   },
+   {
+    "path": "LICENSE",
+    "lines": 21
+   },
+   {
+    "path": ".gitignore",
+    "lines": 3
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "path": "src/.DS_Store",
+   "reason": "macOS Finder metadata, not code"
+  },
+  {
+   "path": "src/methods/.DS_Store",
+   "reason": "macOS Finder metadata, not code"
+  },
+  {
+   "path": "run.ipynb outputs",
+   "reason": "cell outputs are earlier test runs (len_data=50, other model lists); read but not used as paper numbers"
+  }
+ ],
+ "open_questions": [
+  "Is the per-model API cost of ensemble tiers meant to be counted? base_cascade._process_in_parallel consumes the zip in len(list(items)) before executor.map, so ensemble-tier cost_list is empty at this commit.",
+  "Eq. 1 uses k^(1-rho) while Proposition 4.1 writes k^rho; which exponent is intended?",
+  "run.py passes four arguments to the three-parameter evaluate_models; which script produced the released CSVs?",
+  "The OVERRULING test split is drawn with train_test_split(test_size=.4) and no seed; which 960 rows were used?",
+  "The API runs use agreement_threshold=1.0 by default; was theta estimated per Appendix B for these runs?"
+ ]
+}

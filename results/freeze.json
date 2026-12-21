@@ -1,0 +1,26 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-09T01:51:58+0530",
+ "files": {
+  "PROTOCOL.md": "e29e592c541bd8e70f0361dfca9b3eb1edb30ff079e7db67e319b283cb5ce669",
+  "environment/pyproject.toml": "e9ba032f454e0e00dbaf0bf26d4151f28c2ee539d08e63f8dda53a72c01ed81f",
+  "environment/uv.lock": "c6ec8f45e5bdad26d2d3df560c451f3d3ba4ce370be02973f8bf8942f104e169",
+  "scripts/analyze_extension.py": "0f1f53e8999940b8434d5cf5c57a7b4bef1a9e40e907d5e3ac83bc82e129e29f",
+  "scripts/power_check.py": "de97fe4e8f805bc1288d0f27d33a585575770f50a78343d6708423091a4ff147",
+  "scripts/run_baseline.py": "40a3696d3f05972a34366ed565106ff62732ba262c7bc1028868298e433a6d21",
+  "scripts/run_extension.py": "28b0a2705a68dc759700141a4b31638f4c97a92ade7520fa18afa192c86ed04d",
+  "scripts/tier1_block.py": "f117652d008981e77209c8d1fcdcba20dbf2e6b9d08173551ff43cc70cb56d56",
+  "src/abc_audit/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/abc_audit/accounting.py": "9d9eb4259c97f08d2f0d524edaa3cf3c4d436c8ced4c494d941f3c47e6c2def0",
+  "src/abc_audit/analysis.py": "64b8f14868c6bdd145948051935dce3403108117f947d731a9323b5a0128b43f",
+  "src/abc_audit/data.py": "fbd6cc2eb011d11320c45fb73d1d69f6e4b6722ef6ab7909a1ff7a75303a6465",
+  "src/abc_audit/providers.py": "6ecc63e3868623c9c3cf0d3b83415479179e452aa815570f0dcb6648a3d62cf3",
+  "src/abc_audit/tier1.py": "4c72ae1e9090200be80d5d76ddce5d76517eb7608ffe8357143d17297192fb42",
+  "src/abc_audit/upstream.py": "d3d905bacc5ebc3f63695fd1070afc3a79f77c64a47b42b332feefba7821ec20",
+  "tests/conftest.py": "8baefecc2be53bc898482311442c334c39f21b0708d720b62869f0954b758ff9",
+  "tests/test_accounting.py": "cc5bfbb4f690a08b3003efffd7488809806f72baa042b914f9d3f925316040f6",
+  "tests/test_analysis.py": "ad9ef95af6f938dc153e2cb471e143df28a77817b9d2ea17d951a6d71ddb2dea",
+  "tests/test_cost_path.py": "c797db1faafcff74becd29992f77fae245d9aab69ed333b1e99da3ad66251479",
+  "tests/test_runner_guards.py": "6215f4754da99425573a8f3f3ea1ec76cb60982d2de34bf060c0da3dcc7e0fd6"
+ }
+}

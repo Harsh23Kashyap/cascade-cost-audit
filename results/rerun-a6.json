@@ -1,0 +1,137 @@
+{
+ "label": "clean rerun",
+ "scope": "AMENDMENT-6 comparison (per-block agreement, the sealed analysis on the regenerated blocks, the tolerance verdict) and its second implementation; the model calls are not repeated, the 18 regenerated blocks are the generation rerun",
+ "environment": "fresh venv from environment/uv.lock (uv sync --frozen --no-cache, Python 3.12) in results/rerun-a6/workspace; HF offline, fresh HF_HOME, no bytecode, pytest cache off; inputs copied, producer run unchanged as a subprocess",
+ "commands": [
+  {
+   "cmd": "uv sync --frozen --python 3.12 --no-cache",
+   "cwd": "results/rerun-a6/workspace/environment",
+   "exit_code": 0,
+   "seconds": 18.1,
+   "log": "results/rerun-a6/logs/uv-sync.log"
+  },
+  {
+   "cmd": "./results/rerun-a6/workspace/.venv/bin/python -m pytest -q -p no:cacheprovider tests",
+   "cwd": "results/rerun-a6/workspace",
+   "exit_code": 0,
+   "seconds": 108.3,
+   "log": "results/rerun-a6/logs/pytest.log"
+  },
+  {
+   "cmd": "./results/rerun-a6/workspace/.venv/bin/python scripts/compare_a6.py --command clean rerun (AMENDMENT-6 comparison)",
+   "cwd": "results/rerun-a6/workspace",
+   "exit_code": 0,
+   "seconds": 13.2,
+   "log": "results/rerun-a6/logs/compare.log"
+  },
+  {
+   "cmd": "./results/rerun-a6/workspace/.venv/bin/python validate/validate_a6.py --out results/regen-a6-validation.json",
+   "cwd": "results/rerun-a6/workspace",
+   "exit_code": 0,
+   "seconds": 15.3,
+   "log": "results/rerun-a6/logs/validator.log"
+  }
+ ],
+ "compared": [
+  "results/regen-a6/analysis.json",
+  "results/regen-a6/compare.json",
+  "results/regen-a6/rerun-generation.json",
+  "results/regen-a6/run-record.json",
+  "results/regen-a6-validation.json#/recomputed"
+ ],
+ "comparisons": [
+  {
+   "file": "results/regen-a6/analysis.json",
+   "fields_compared": 382,
+   "tolerance": 1e-09,
+   "differences": 3
+  },
+  {
+   "file": "results/regen-a6/compare.json",
+   "fields_compared": 384,
+   "tolerance": 1e-09,
+   "differences": 0
+  },
+  {
+   "file": "results/regen-a6/rerun-generation.json",
+   "fields_compared": 12,
+   "tolerance": 1e-09,
+   "differences": 0
+  },
+  {
+   "file": "results/regen-a6/run-record.json",
+   "fields_compared": 27,
+   "tolerance": 1e-09,
+   "differences": 0
+  },
+  {
+   "file": "results/regen-a6-validation.json (second implementation rerun)",
+   "passed": true,
+   "recomputed_fields": 222,
+   "recomputed_differences": 0,
+   "checks_identical": true,
+   "corruption_results_identical": true
+  }
+ ],
+ "excluded_fields": [
+  "command",
+  "commands",
+  "finished",
+  "seconds",
+  "started"
+ ],
+ "tolerances": {
+  "results/regen-a6/analysis.json": 1e-09,
+  "results/regen-a6/compare.json": 1e-09,
+  "results/regen-a6/rerun-generation.json": 1e-09,
+  "results/regen-a6/run-record.json": 1e-09,
+  "results/regen-a6-validation.json#/recomputed": 1e-09,
+  "rule": "PROTOCOL.md Rerun tolerance: an analysis rerun from the same blocks gives identical output, compared to 1e-9"
+ },
+ "matched": false,
+ "differences": [
+  {
+   "file": "results/regen-a6/analysis.json",
+   "field": "/tasks/headlines/agreement_accuracy/not_unanimous_majority/accuracy",
+   "first": 0.4233576642335766,
+   "rerun": 0.4291970802919708,
+   "abs_diff": 0.0058394160583941646
+  },
+  {
+   "file": "results/regen-a6/analysis.json",
+   "field": "/tasks/headlines/agreement_accuracy/not_unanimous_majority/ci95/0",
+   "first": 0.36787944534034966,
+   "rerun": 0.37518037518037517,
+   "abs_diff": 0.007300929840025505
+  },
+  {
+   "file": "results/regen-a6/analysis.json",
+   "field": "/tasks/headlines/agreement_accuracy/not_unanimous_majority/ci95/1",
+   "first": 0.4761938921910227,
+   "rerun": 0.48358331112295666,
+   "abs_diff": 0.007389418931933955
+  }
+ ],
+ "input_sha256": {
+  "results/regen-a6/raw/attempt-1/headlines__gemma-2-9b-it__seed11.jsonl": "95414482bc8b499b2aba6ff6a450be1dbbd4167c364f903d690b4e83be80a227",
+  "results/regen-a6/raw/attempt-1/headlines__gemma-2-9b-it__seed12.jsonl": "1bf5f7d9c50dcd47430e84dc9926be799286ee706cc1be4435d89a601e108f9d",
+  "results/regen-a6/raw/attempt-1/headlines__gemma-2-9b-it__seed13.jsonl": "41ed9816a8724a78a57d045533bdd715e56435ee95670389aca8efca4511ab54",
+  "results/regen-a6/raw/attempt-1/overruling__gemma-2-9b-it__seed11.jsonl": "70c7615a5c756c687a39b6edc6e47b0f1bdb2c11284bcf16dcd155d9174c567d",
+  "results/regen-a6/raw/attempt-1/overruling__gemma-2-9b-it__seed12.jsonl": "77cfda630d57d68dddfd1a935ed46f3ca906bee88a4ced381c4cdac38081afeb",
+  "results/regen-a6/raw/attempt-1/overruling__gemma-2-9b-it__seed13.jsonl": "cfbf4f29e62b89a9f36b16386358d998fe6f87fb199fb1883f212a2e9aa78856",
+  "results/regen-a6/raw/attempt-2/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl": "475c497f28694aa0d8bfd1024399b15e0cf8702c35837e6a0389d4ae8432d92a",
+  "results/regen-a6/raw/attempt-2/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl": "56c6586b99ff5be22e467d305cb971e0b4482a1cee6ba0a7049f9ac52838b2b8",
+  "results/regen-a6/raw/attempt-2/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl": "521ce54824aa9eb5f03f12825d3888c7a7b207a6552928b0e403d6873ae45310",
+  "results/regen-a6/raw/attempt-2/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl": "cf6d9d9c673e85c82ce54aa7d0209621aee245a39c3e139b40674a2f58b573fd",
+  "results/regen-a6/raw/attempt-2/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl": "7b805ca2667b8d8e6f96d3967d423dded9deaa898c7dc7ee6aa49b673aba6145",
+  "results/regen-a6/raw/attempt-2/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl": "8bbabb135bee4860ac276b8d49cc26afbde5e6fba8bfa639d7b7e748fdd2317a",
+  "results/regen-a6/raw/attempt-3/headlines__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl": "ef7bdaceca58e1b9db680bc4d82defd66ea119f97f5f3b681bbfdaaaa74989d9",
+  "results/regen-a6/raw/attempt-3/headlines__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl": "bdfd4318f901cf4f150c84a6b3c9a9dac3a619226a4b7ab535887296e2fde310",
+  "results/regen-a6/raw/attempt-3/headlines__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl": "991ca6ea4ee7c73fd51523a12917dc952d1fb2946436fc4fe5abed907a85bdf2",
+  "results/regen-a6/raw/attempt-3/overruling__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl": "edc6c4ae5282cfcc5fd5759d0f6104f105203d140c62747de137572690da96b7",
+  "results/regen-a6/raw/attempt-3/overruling__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl": "9013b7377352bb865770fc1108c13eb6235f9b1637b2a9ce00bc615bdf09465c",
+  "results/regen-a6/raw/attempt-3/overruling__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl": "9fc893357827a3a1cc60280b79afbeb885fcae319251ca9b172b5916fab1e018"
+ },
+ "venv_deleted_after_run_mb": 373,
+ "first_rerun_record": "results/rerun.json (analysis and controls, AMENDMENT-4; unchanged)"
+}

@@ -1,0 +1,22 @@
+{
+  "scope": "Public aggregate/code-release inputs only. These hashes do not claim full raw model-output or timeline validation. Dataset rows, gold labels and model responses are excluded. Full recorded-input integrity uses --validated-input-root explicitly.",
+  "inputs": {
+    "claims.json": "d4623fd0c5a3412b39628c55e4b9bbca6d7a0adaff5357302540cdf5a0b2797d",
+    "results/amendment-5-validation.json": "d980a502f1f7abe560223d4f21547f61521d1570d876bc231aac2ddc76585300",
+    "results/amendment-5/dominance.json": "797ffe6736b31e844f5a031ed5092a679d1371e025235fb869547154ae7689d2",
+    "results/baseline/b1b2.json": "8fa3b29c79f47667da8021a3787af4217e3dd79e1c08f4f10834efb844e1e70e",
+    "results/baseline/discriminating_power.json": "6b90c3e6d6fb95dc09a043b66f682e5a0d2f7e192a4f6b7d5f11c36cf53bd87f",
+    "results/baseline/released_gsm8k_llama31_70b.json": "7e6792449667d0181f0716d58a800fffa9ce89e51ebf134d2b7d6bb425bdd7c7",
+    "results/extension-a3/analysis.json": "7ee3eb09908391ec24be082202109553a0155af4fd09743ab97ee540af08c999",
+    "results/extension-validation.json": "4f2c555b1f821a489a54b690e1d46917a202bb6809bf8133e55cbe9e843b17da",
+    "results/regen-a6-validation.json": "9896ac189bd0bf535f959d71d8b3ad228e347e61a44952d3e979dfb7d60ec9d1",
+    "results/regen-a6/analysis.json": "18f3bde4d555fbf6c9402a2afba51126e075ef2ba741e895901b99fcc323a649",
+    "results/regen-a6/compare.json": "b95c55bbe735f178cd42e719907a0fe7a0c1772356c8b0c5f7ee9fe548c2219f",
+    "results/rerun-a5.json": "f3acbd719f91d39c0c3acd505440cd0ac0b040491372c071dbd05fe6096b741f",
+    "results/rerun.json": "bea5c9f421bdaddb585a3055382b7f7d869f10d508106deda118f07457078aa1",
+    "vendor/released-results/single_models_coqa.csv": "adc0f58e9de4af75f3f01fcfcf3ae894555f402147d6a2041017895b65eaa0c2",
+    "vendor/released-results/single_models_gsm8k.csv": "2fd4e67624b379f11106c2d9ebb9185af705eedf5096a778a1b580a8760e816d",
+    "vendor/released-results/single_models_headlines.csv": "90b4aaa7e21107c53d5e961cdc9e2ec560050b0ee4a5ab750792b8e14d36863e",
+    "vendor/released-results/single_models_overruling.csv": "7a29f59e250245b7aa94d22a633fcef610f244062768fae6590eb715718f661c"
+  }
+}

@@ -1,0 +1,7 @@
+Third-party website notices
+
+Bricolage Grotesque and Figtree fonts: SIL Open Font License 1.1; full text and copyright in the matching OFL files.
+Taste motion/interface assets: MIT; full text in Taste-MIT.txt.
+Lucide icons: ISC including Feather MIT attribution; full text in Lucide-ISC-MIT.txt.
+
+This site shows derived aggregate measurements and historical released cost/accuracy points. Dataset rows, gold labels, model response text and rerun workspaces are not published. The four released aggregate CSVs are MIT and included with the upstream license in the source repository.
