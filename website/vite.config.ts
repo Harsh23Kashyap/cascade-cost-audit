@@ -16,9 +16,8 @@ function preloadFonts(): Plugin {
   };
 }
 
-// SITE_BASE is the path the host serves the site under; SITE_URL is the proposed production address used for the
-// share card and canonical link (deployment/DEPLOYMENT_HANDOFF.md says to rebuild when the real address differs).
-process.env.VITE_SITE_URL ??= process.env.SITE_URL ?? "https://abc-cost-recount.pages.dev/";
+// Normalize the address before templates append image paths.
+process.env.VITE_SITE_URL = (process.env.VITE_SITE_URL ?? process.env.SITE_URL ?? "https://harsh-cascade-cost-audit.dhruv249983.chatgpt.site/").replace(/\/?$/, "/");
 
 export default defineConfig({
   plugins: [preloadFonts(), { name: "crawler-policy", generateBundle() { this.emitFile({ type: "asset", fileName: "robots.txt", source: "User-agent: *\nDisallow: /\n" }); } }],
