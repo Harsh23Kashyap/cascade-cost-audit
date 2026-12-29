@@ -1,5 +1,9 @@
 # ABC cost recount
 
+[Open the website](https://harsh-cascade-cost-audit.dhruv249983.chatgpt.site) · [Browse the source](https://github.com/Harsh23Kashyap/cascade-cost-audit)
+
+**Project guide:** [Results and limitations](FINDINGS.md) · [Study plan](PROTOCOL.md) · [Website setup](website/README.md)
+
 A reproduction and cost audit of "Agreement-Based Cascading for Efficient Inference" (Kolawole, Dennis, Talwalkar, Smith; TMLR 2025; arXiv 2407.02348v4), run on one laptop from the authors' released code and results at commit 4c44c61 (MIT).
 
 ## The question
