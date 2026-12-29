@@ -170,7 +170,7 @@
         </div>
         <figure class="span-6 start-7 code-card ui ui-code">
           <p class="code-card__file">src/methods/base_cascade.py, commit 4c44c61 (MIT)</p>
-<pre class="code-card__code" tabindex="0" aria-label="Excerpt of the released cost code"><code>cost_list = self._process_in_parallel(
+<pre class="code-card__code" role="region" tabindex="0" aria-label="Excerpt of the released cost code"><code>cost_list = self._process_in_parallel(
     zip(models, tokens_list), ...)
 
 def _process_in_parallel(self, items, func):
@@ -179,7 +179,7 @@ def _process_in_parallel(self, items, func):
         results = list(ex.map(func, items))
     return results</code></pre>
           <p class="code-card__file">tests/test_cost_path.py, the same call on a zip and on a list</p>
-<pre class="code-card__code" tabindex="0" aria-label="Result of the cost path test"><code>on a zip:   _process_in_parallel returns an empty list
+<pre class="code-card__code" role="region" tabindex="0" aria-label="Result of the cost path test"><code>on a zip:   _process_in_parallel returns an empty list
 on a list:  _process_in_parallel returns 1, 2, 3</code></pre>
         </figure>
       </div>
