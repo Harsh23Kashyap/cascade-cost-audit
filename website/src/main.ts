@@ -213,7 +213,7 @@ function select(id: string): void {
   row(dl, "ABC, as released", `${r.abc_released_cost} USD`);
   row(dl, "ABC, every tier billed", `${r.abc_complete_cost} USD`);
   row(dl, `${r.baseline}, as released`, `${r.baseline_cost} USD`);
-  const verdict = r.side === "above" ? "ABC cheaper" : r.side === "below" ? "ABC dearer" : "no clear side";
+  const verdict = r.side === "above" ? "ABC cheaper" : r.side === "below" ? "ABC costs more" : "cost difference unresolved";
   row(dl, "Ratio as released, then every tier billed", `${r.released_ratio}, then ${r.complete_ratio} (${verdict})`);
   row(dl, "Conditional interval; 30% token band", r.ci95 ? `${r.ci95[0]} to ${r.ci95[1]}; ${r.band30![0]} to ${r.band30![1]}` : "point replay only, no interval");
   const th = r.thresholds;
@@ -240,7 +240,7 @@ function drawDominance(r: Comparison): void {
   const parts = RULE_NAMES.map(([rule, name]) => {
     const by = c.dominated_by[rule];
     return by.length ? `${name} (${c.cost[rule]} USD) it is beaten by ${by.map((b) => `${b.name}, ${b.cost} USD at ${b.accuracy}`).join("; ")}`
-      : `${name} (${c.cost[rule]} USD) nothing beats it`;
+      : `${name} (${c.cost[rule]} USD) no released configuration dominates it`;
   });
   document.querySelector("#case-dom")!.textContent = `ABC at ${c.level} levels on ${c.task_label} scores ${c.accuracy} (${c.metric}). ${parts.join(". ")}.`;
 }
@@ -368,7 +368,7 @@ async function start(): Promise<void> {
     status.setAttribute("aria-busy", "false");
     status.textContent = "";
     errorBox.hidden = false;
-    appWait.textContent = "The comparison tool needs the saved results, which did not load. Press Retry in the section above.";
+    appWait.textContent = "The saved comparisons could not load. Use Retry in the section above.";
   }
 }
 
