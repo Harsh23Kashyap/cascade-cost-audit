@@ -4,11 +4,13 @@
   "type": "module",
   "scripts": {
     "data": "python3 build/project_data.py && python3 build/render_static.py",
-    "build": "npm run data && vite build",
-    "check": "python3 build/check_projection.py",
+    "build": "python3 build/check_public_viewer.py && vite build",
+    "check": "python3 build/check_public_viewer.py",
     "preview": "vite preview --host 127.0.0.1",
     "data:public": "python3 build/project_data.py --public-aggregates && python3 build/render_static.py",
-    "build:public": "npm run data:public && vite build"
+    "build:public": "npm run data:public && vite build",
+    "build:research": "npm run data && vite build",
+    "check:research": "python3 build/check_projection.py"
   },
   "devDependencies": {
     "typescript": "^5.9.0",

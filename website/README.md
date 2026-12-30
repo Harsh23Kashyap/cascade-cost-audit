@@ -22,3 +22,7 @@ With access to the complete original package and its matching relative cache lay
 The current extracted-archive audit remains partial: 865 of 883 A6 checks pass, and 18 modification-time checks remain failed. The original saved 883/883 record is kept as historical evidence. The current status is shown on the page and served under verification/current-a6-status.json.
 
 The noindex/robots policy is retained. Font, icon and motion licenses are served under licenses/. Released prices and accuracies are historical points, not current provider quotes. Public-source and hosting proofs are recorded separately.
+
+## Public viewer build
+
+See [PUBLIC_BUILD.md](PUBLIC_BUILD.md) for the saved-viewer build and the separate research regeneration commands.
