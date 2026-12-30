@@ -670,7 +670,7 @@ on a list:  _process_in_parallel returns 1, 2, 3</code></pre>
       </div>
       <div class="section-head" data-archive-status="current">
         <h3>Current extracted-archive check</h3>
-        <p>The retained audit passes 865 of 883 A6 checks. The other 18 compare copied file modification times with the recorded generation window and remain failed. No timestamps were rewritten. This release runs no new generation; the public viewer verifies aggregates, while raw-output validation requires the complete original inputs. <a href="verification/current-a6-status.json">Read the current check status</a>.</p>
+        <p>The extracted-archive validator passes 865 of 883 A6 checks. The other 18 compare copied file modification times with the recorded generation window. A separate check found that all 18 blocks match the supplied ZIP bytes and that their ZIP wall times fall within the logged window when interpreted in the log's +05:30 time zone. ZIP timestamps have no embedded time zone and do not independently prove execution. The original validator remains failed on those 18 checks. No timestamps were rewritten. <a href="verification/current-a6-status.json">Original check status</a> · <a href="verification/archive-zip-provenance.json">ZIP provenance</a>.</p>
       </div>
       <div class="ledger ui ui-ledger">
         <p class="ledger__head">The 20 planted corruptions the second dominance analysis had to reject, by kind</p>
