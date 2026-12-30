@@ -1,0 +1,265 @@
+{
+  "scope": "Original supplied nested ZIP metadata; timestamps have no embedded time zone. Log time zone assumed. This does not independently establish execution.",
+  "source_archive": "batch-21.zip",
+  "source_archive_sha256": "6a8c84572c4fb541253e2ae68bf40cefaf49e86755326e851af87758ff157fbb",
+  "chain_start": "2026-12-14T04:09:39+05:30",
+  "chain_end": "2026-12-14T09:21:07+05:30",
+  "blocks": 18,
+  "bytes_match": 18,
+  "zip_times_in_window_assuming_log_zone": 18,
+  "extracted_times_in_window": 0,
+  "entries": [
+    {
+      "path": "results/regen-a6/raw/attempt-1/headlines__gemma-2-9b-it__seed11.jsonl",
+      "zip_sha256": "95414482bc8b499b2aba6ff6a450be1dbbd4167c364f903d690b4e83be80a227",
+      "extracted_sha256": "95414482bc8b499b2aba6ff6a450be1dbbd4167c364f903d690b4e83be80a227",
+      "zip_wall_time": [
+        2026,
+        12,
+        14,
+        6,
+        4,
+        46
+      ],
+      "zip_time_in_chain_window_assuming_log_zone": true
+    },
+    {
+      "path": "results/regen-a6/raw/attempt-1/headlines__gemma-2-9b-it__seed12.jsonl",
+      "zip_sha256": "1bf5f7d9c50dcd47430e84dc9926be799286ee706cc1be4435d89a601e108f9d",
+      "extracted_sha256": "1bf5f7d9c50dcd47430e84dc9926be799286ee706cc1be4435d89a601e108f9d",
+      "zip_wall_time": [
+        2026,
+        12,
+        14,
+        6,
+        32,
+        16
+      ],
+      "zip_time_in_chain_window_assuming_log_zone": true
+    },
+    {
+      "path": "results/regen-a6/raw/attempt-1/headlines__gemma-2-9b-it__seed13.jsonl",
+      "zip_sha256": "41ed9816a8724a78a57d045533bdd715e56435ee95670389aca8efca4511ab54",
+      "extracted_sha256": "41ed9816a8724a78a57d045533bdd715e56435ee95670389aca8efca4511ab54",
+      "zip_wall_time": [
+        2026,
+        12,
+        14,
+        6,
+        59,
+        0
+      ],
+      "zip_time_in_chain_window_assuming_log_zone": true
+    },
+    {
+      "path": "results/regen-a6/raw/attempt-1/overruling__gemma-2-9b-it__seed11.jsonl",
+      "zip_sha256": "70c7615a5c756c687a39b6edc6e47b0f1bdb2c11284bcf16dcd155d9174c567d",
+      "extracted_sha256": "70c7615a5c756c687a39b6edc6e47b0f1bdb2c11284bcf16dcd155d9174c567d",
+      "zip_wall_time": [
+        2026,
+        12,
+        14,
+        4,
+        40,
+        14
+      ],
+      "zip_time_in_chain_window_assuming_log_zone": true
+    },
+    {
+      "path": "results/regen-a6/raw/attempt-1/overruling__gemma-2-9b-it__seed12.jsonl",
+      "zip_sha256": "77cfda630d57d68dddfd1a935ed46f3ca906bee88a4ced381c4cdac38081afeb",
+      "extracted_sha256": "77cfda630d57d68dddfd1a935ed46f3ca906bee88a4ced381c4cdac38081afeb",
+      "zip_wall_time": [
+        2026,
+        12,
+        14,
+        5,
+        8,
+        50
+      ],
+      "zip_time_in_chain_window_assuming_log_zone": true
+    },
+    {
+      "path": "results/regen-a6/raw/attempt-1/overruling__gemma-2-9b-it__seed13.jsonl",
+      "zip_sha256": "cfbf4f29e62b89a9f36b16386358d998fe6f87fb199fb1883f212a2e9aa78856",
+      "extracted_sha256": "cfbf4f29e62b89a9f36b16386358d998fe6f87fb199fb1883f212a2e9aa78856",
+      "zip_wall_time": [
+        2026,
+        12,
+        14,
+        5,
+        37,
+        58
+      ],
+      "zip_time_in_chain_window_assuming_log_zone": true
+    },
+    {
+      "path": "results/regen-a6/raw/attempt-2/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl",
+      "zip_sha256": "475c497f28694aa0d8bfd1024399b15e0cf8702c35837e6a0389d4ae8432d92a",
+      "extracted_sha256": "475c497f28694aa0d8bfd1024399b15e0cf8702c35837e6a0389d4ae8432d92a",
+      "zip_wall_time": [
+        2026,
+        12,
+        14,
+        7,
+        54,
+        58
+      ],
+      "zip_time_in_chain_window_assuming_log_zone": true
+    },
+    {
+      "path": "results/regen-a6/raw/attempt-2/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl",
+      "zip_sha256": "56c6586b99ff5be22e467d305cb971e0b4482a1cee6ba0a7049f9ac52838b2b8",
+      "extracted_sha256": "56c6586b99ff5be22e467d305cb971e0b4482a1cee6ba0a7049f9ac52838b2b8",
+      "zip_wall_time": [
+        2026,
+        12,
+        14,
+        8,
+        6,
+        12
+      ],
+      "zip_time_in_chain_window_assuming_log_zone": true
+    },
+    {
+      "path": "results/regen-a6/raw/attempt-2/headlines__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl",
+      "zip_sha256": "521ce54824aa9eb5f03f12825d3888c7a7b207a6552928b0e403d6873ae45310",
+      "extracted_sha256": "521ce54824aa9eb5f03f12825d3888c7a7b207a6552928b0e403d6873ae45310",
+      "zip_wall_time": [
+        2026,
+        12,
+        14,
+        8,
+        17,
+        0
+      ],
+      "zip_time_in_chain_window_assuming_log_zone": true
+    },
+    {
+      "path": "results/regen-a6/raw/attempt-2/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed11.jsonl",
+      "zip_sha256": "cf6d9d9c673e85c82ce54aa7d0209621aee245a39c3e139b40674a2f58b573fd",
+      "extracted_sha256": "cf6d9d9c673e85c82ce54aa7d0209621aee245a39c3e139b40674a2f58b573fd",
+      "zip_wall_time": [
+        2026,
+        12,
+        14,
+        7,
+        17,
+        6
+      ],
+      "zip_time_in_chain_window_assuming_log_zone": true
+    },
+    {
+      "path": "results/regen-a6/raw/attempt-2/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed12.jsonl",
+      "zip_sha256": "7b805ca2667b8d8e6f96d3967d423dded9deaa898c7dc7ee6aa49b673aba6145",
+      "extracted_sha256": "7b805ca2667b8d8e6f96d3967d423dded9deaa898c7dc7ee6aa49b673aba6145",
+      "zip_wall_time": [
+        2026,
+        12,
+        14,
+        7,
+        29,
+        32
+      ],
+      "zip_time_in_chain_window_assuming_log_zone": true
+    },
+    {
+      "path": "results/regen-a6/raw/attempt-2/overruling__Meta-Llama-3.1-8B-Instruct-Turbo__seed13.jsonl",
+      "zip_sha256": "8bbabb135bee4860ac276b8d49cc26afbde5e6fba8bfa639d7b7e748fdd2317a",
+      "extracted_sha256": "8bbabb135bee4860ac276b8d49cc26afbde5e6fba8bfa639d7b7e748fdd2317a",
+      "zip_wall_time": [
+        2026,
+        12,
+        14,
+        7,
+        43,
+        0
+      ],
+      "zip_time_in_chain_window_assuming_log_zone": true
+    },
+    {
+      "path": "results/regen-a6/raw/attempt-3/headlines__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl",
+      "zip_sha256": "ef7bdaceca58e1b9db680bc4d82defd66ea119f97f5f3b681bbfdaaaa74989d9",
+      "extracted_sha256": "ef7bdaceca58e1b9db680bc4d82defd66ea119f97f5f3b681bbfdaaaa74989d9",
+      "zip_wall_time": [
+        2026,
+        12,
+        14,
+        9,
+        3,
+        42
+      ],
+      "zip_time_in_chain_window_assuming_log_zone": true
+    },
+    {
+      "path": "results/regen-a6/raw/attempt-3/headlines__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl",
+      "zip_sha256": "bdfd4318f901cf4f150c84a6b3c9a9dac3a619226a4b7ab535887296e2fde310",
+      "extracted_sha256": "bdfd4318f901cf4f150c84a6b3c9a9dac3a619226a4b7ab535887296e2fde310",
+      "zip_wall_time": [
+        2026,
+        12,
+        14,
+        9,
+        12,
+        10
+      ],
+      "zip_time_in_chain_window_assuming_log_zone": true
+    },
+    {
+      "path": "results/regen-a6/raw/attempt-3/headlines__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl",
+      "zip_sha256": "991ca6ea4ee7c73fd51523a12917dc952d1fb2946436fc4fe5abed907a85bdf2",
+      "extracted_sha256": "991ca6ea4ee7c73fd51523a12917dc952d1fb2946436fc4fe5abed907a85bdf2",
+      "zip_wall_time": [
+        2026,
+        12,
+        14,
+        9,
+        20,
+        44
+      ],
+      "zip_time_in_chain_window_assuming_log_zone": true
+    },
+    {
+      "path": "results/regen-a6/raw/attempt-3/overruling__Meta-Llama-3-8B-Instruct-Lite__seed11.jsonl",
+      "zip_sha256": "edc6c4ae5282cfcc5fd5759d0f6104f105203d140c62747de137572690da96b7",
+      "extracted_sha256": "edc6c4ae5282cfcc5fd5759d0f6104f105203d140c62747de137572690da96b7",
+      "zip_wall_time": [
+        2026,
+        12,
+        14,
+        8,
+        34,
+        30
+      ],
+      "zip_time_in_chain_window_assuming_log_zone": true
+    },
+    {
+      "path": "results/regen-a6/raw/attempt-3/overruling__Meta-Llama-3-8B-Instruct-Lite__seed12.jsonl",
+      "zip_sha256": "9013b7377352bb865770fc1108c13eb6235f9b1637b2a9ce00bc615bdf09465c",
+      "extracted_sha256": "9013b7377352bb865770fc1108c13eb6235f9b1637b2a9ce00bc615bdf09465c",
+      "zip_wall_time": [
+        2026,
+        12,
+        14,
+        8,
+        44,
+        50
+      ],
+      "zip_time_in_chain_window_assuming_log_zone": true
+    },
+    {
+      "path": "results/regen-a6/raw/attempt-3/overruling__Meta-Llama-3-8B-Instruct-Lite__seed13.jsonl",
+      "zip_sha256": "9fc893357827a3a1cc60280b79afbeb885fcae319251ca9b172b5916fab1e018",
+      "extracted_sha256": "9fc893357827a3a1cc60280b79afbeb885fcae319251ca9b172b5916fab1e018",
+      "zip_wall_time": [
+        2026,
+        12,
+        14,
+        8,
+        54,
+        56
+      ],
+      "zip_time_in_chain_window_assuming_log_zone": true
+    }
+  ]
+}
